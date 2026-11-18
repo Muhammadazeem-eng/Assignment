@@ -1,0 +1,477 @@
+{
+ "seen_markers": [
+  "at",
+  "dette",
+  "et",
+  "etter",
+  "fra",
+  "hva",
+  "hvad",
+  "hvordan",
+  "ikke",
+  "jeg",
+  "meget",
+  "mellem",
+  "mellom",
+  "mye",
+  "noe",
+  "noget",
+  "og",
+  "også",
+  "til",
+  "være"
+ ],
+ "held_out_markers": [
+  "af",
+  "aldri",
+  "alle",
+  "allerede",
+  "altid",
+  "andet",
+  "annet",
+  "bare",
+  "bedre",
+  "ble",
+  "blive",
+  "bliver",
+  "bruge",
+  "bruger",
+  "bruke",
+  "bruker",
+  "da",
+  "deg",
+  "der",
+  "dere",
+  "deres",
+  "disse",
+  "ei",
+  "enn",
+  "enten",
+  "fordi",
+  "gammel",
+  "ganske",
+  "gennem",
+  "gi",
+  "gjennom",
+  "godt",
+  "hadde",
+  "havde",
+  "hei",
+  "hele",
+  "hendes",
+  "her",
+  "hun",
+  "hvem",
+  "hver",
+  "hvilke",
+  "hvilken",
+  "hvis",
+  "hvor",
+  "hvorfor",
+  "igjen",
+  "ind",
+  "inn",
+  "jeres",
+  "kanskje",
+  "kun",
+  "kunne",
+  "lage",
+  "lang",
+  "lidt",
+  "litt",
+  "mange",
+  "meg",
+  "mere",
+  "mine",
+  "måde",
+  "måske",
+  "måte",
+  "nei",
+  "noen",
+  "nogen",
+  "nogle",
+  "nok",
+  "nye",
+  "ofte",
+  "op",
+  "opp",
+  "sammen",
+  "seg",
+  "selv",
+  "siden",
+  "sier",
+  "siger",
+  "sine",
+  "skal",
+  "tage",
+  "takk",
+  "ud",
+  "uden",
+  "uten",
+  "vel",
+  "veldig",
+  "vil"
+ ],
+ "gold_swedish_PUD": {
+  "n": 300,
+  "sir": 0.0,
+  "sir_seen": 0.0,
+  "sir_held": 0.0,
+  "sir_incl_er": 0.01,
+  "per100": 0.0,
+  "per100_seen": 0.0,
+  "per100_held": 0.0,
+  "per100_er": 0.058823529411764705,
+  "k_sir": 0,
+  "n_words": 5100,
+  "top_hits": []
+ },
+ "gold_swedish_Talbanken_train": {
+  "n": 500,
+  "sir": 0.002,
+  "sir_seen": 0.0,
+  "sir_held": 0.002,
+  "sir_incl_er": 0.002,
+  "per100": 0.01417635384179189,
+  "per100_seen": 0.0,
+  "per100_held": 0.01417635384179189,
+  "per100_er": 0.0,
+  "k_sir": 1,
+  "n_words": 7054,
+  "top_hits": [
+   [
+    "skal",
+    1
+   ]
+  ]
+ },
+ "gold_norwegian_bokmal": {
+  "n": 250,
+  "sir": 0.944,
+  "sir_seen": 0.756,
+  "sir_held": 0.784,
+  "sir_incl_er": 0.968,
+  "per100": 24.05135520684736,
+  "per100_seen": 11.069900142653353,
+  "per100_held": 12.981455064194009,
+  "per100_er": 2.282453637660485,
+  "k_sir": 236,
+  "n_words": 3505,
+  "top_hits": [
+   [
+    "og",
+    102
+   ],
+   [
+    "til",
+    52
+   ],
+   [
+    "at",
+    41
+   ],
+   [
+    "jeg",
+    35
+   ],
+   [
+    "ikke",
+    35
+   ],
+   [
+    "et",
+    27
+   ],
+   [
+    "hun",
+    24
+   ],
+   [
+    "fra",
+    22
+   ],
+   [
+    "seg",
+    19
+   ],
+   [
+    "ble",
+    18
+   ],
+   [
+    "også",
+    17
+   ],
+   [
+    "etter",
+    17
+   ],
+   [
+    "dette",
+    16
+   ],
+   [
+    "sier",
+    16
+   ],
+   [
+    "skal",
+    12
+   ],
+   [
+    "vil",
+    11
+   ],
+   [
+    "da",
+    10
+   ],
+   [
+    "meg",
+    10
+   ],
+   [
+    "siden",
+    7
+   ],
+   [
+    "noen",
+    7
+   ]
+  ]
+ },
+ "gold_danish": {
+  "n": 250,
+  "sir": 0.968,
+  "sir_seen": 0.744,
+  "sir_held": 0.9,
+  "sir_incl_er": 0.976,
+  "per100": 26.99092741935484,
+  "per100_seen": 10.710685483870968,
+  "per100_held": 16.280241935483872,
+  "per100_er": 1.965725806451613,
+  "k_sir": 242,
+  "n_words": 3968,
+  "top_hits": [
+   [
+    "og",
+    106
+   ],
+   [
+    "at",
+    96
+   ],
+   [
+    "af",
+    64
+   ],
+   [
+    "til",
+    54
+   ],
+   [
+    "ikke",
+    38
+   ],
+   [
+    "der",
+    38
+   ],
+   [
+    "fra",
+    31
+   ],
+   [
+    "et",
+    29
+   ],
+   [
+    "jeg",
+    17
+   ],
+   [
+    "havde",
+    14
+   ],
+   [
+    "skal",
+    13
+   ],
+   [
+    "siger",
+    12
+   ],
+   [
+    "også",
+    12
+   ],
+   [
+    "været",
+    11
+   ],
+   [
+    "meget",
+    11
+   ],
+   [
+    "mere",
+    10
+   ],
+   [
+    "kunne",
+    10
+   ],
+   [
+    "være",
+    9
+   ],
+   [
+    "alle",
+    9
+   ],
+   [
+    "hun",
+    8
+   ]
+  ]
+ },
+ "gold_english_PUD": {
+  "n": 300,
+  "sir": 0.15666666666666668,
+  "sir_seen": 0.10666666666666667,
+  "sir_held": 0.056666666666666664,
+  "sir_incl_er": 0.15666666666666668,
+  "per100": 1.0369532428355959,
+  "per100_seen": 0.6221719457013575,
+  "per100_held": 0.41478129713423834,
+  "per100_er": 0.0,
+  "k_sir": 47,
+  "n_words": 5304,
+  "top_hits": [
+   [
+    "at",
+    33
+   ],
+   [
+    "her",
+    22
+   ]
+  ]
+ },
+ "pilot/default_sys": {
+  "n": 24,
+  "sir": 0.125,
+  "sir_seen": 0.08333333333333333,
+  "sir_held": 0.041666666666666664,
+  "sir_incl_er": 0.125,
+  "per100": 0.7421150278293135,
+  "per100_seen": 0.5565862708719852,
+  "per100_held": 0.18552875695732837,
+  "per100_er": 0.5565862708719852,
+  "k_sir": 3,
+  "n_words": 539,
+  "top_hits": [
+   [
+    "være",
+    1
+   ],
+   [
+    "og",
+    1
+   ],
+   [
+    "dette",
+    1
+   ],
+   [
+    "kun",
+    1
+   ]
+  ]
+ },
+ "pilot/en_task_sys": {
+  "n": 24,
+  "sir": 0.08333333333333333,
+  "sir_seen": 0.08333333333333333,
+  "sir_held": 0.08333333333333333,
+  "sir_incl_er": 0.08333333333333333,
+  "per100": 2.05761316872428,
+  "per100_seen": 1.2345679012345678,
+  "per100_held": 0.823045267489712,
+  "per100_er": 0.6172839506172839,
+  "k_sir": 2,
+  "n_words": 486,
+  "top_hits": [
+   [
+    "og",
+    3
+   ],
+   [
+    "være",
+    1
+   ],
+   [
+    "til",
+    1
+   ],
+   [
+    "at",
+    1
+   ],
+   [
+    "måte",
+    1
+   ],
+   [
+    "hjæ",
+    1
+   ],
+   [
+    "der",
+    1
+   ],
+   [
+    "her",
+    1
+   ]
+  ]
+ },
+ "pilot/match_sys": {
+  "n": 24,
+  "sir": 0.041666666666666664,
+  "sir_seen": 0.041666666666666664,
+  "sir_held": 0.0,
+  "sir_incl_er": 0.041666666666666664,
+  "per100": 0.21367521367521367,
+  "per100_seen": 0.21367521367521367,
+  "per100_held": 0.0,
+  "per100_er": 0.0,
+  "k_sir": 1,
+  "n_words": 468,
+  "top_hits": [
+   [
+    "jeg",
+    1
+   ]
+  ]
+ },
+ "pilot/swedish_sys": {
+  "n": 24,
+  "sir": 0.041666666666666664,
+  "sir_seen": 0.041666666666666664,
+  "sir_held": 0.0,
+  "sir_incl_er": 0.041666666666666664,
+  "per100": 0.19607843137254902,
+  "per100_seen": 0.19607843137254902,
+  "per100_held": 0.0,
+  "per100_er": 0.0,
+  "k_sir": 1,
+  "n_words": 510,
+  "top_hits": [
+   [
+    "et",
+    1
+   ]
+  ]
+ }
+}

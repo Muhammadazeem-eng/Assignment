@@ -1,0 +1,66 @@
+=== 04b_steer_as_bias.py ===
+[steer-as-bias test] 86.5s
+outputs identical to the hook version: 80/80
+[steer-as-bias regress] 411.5s
+REGRESS steer gender=0.687 v2=0.635 nll sv=5.141 en=4.149 nb=6.100 da=5.771 en2sv chrF=27.5
+=== 04c_ablation_ett.py ===
+{'cos_full_vs_ablated': 0.9861435890197754, 'ett_minus_en_logit_per_unit_step_along_full_direction': -0.7835710644721985, 'ett_minus_en_logit_per_unit_step_along_ablated_direction': -0.40615126490592957, 'neuron_overlap_with_selected_edit': 228, 'k': 256, 'pairs_used': [('är', 'er'), ('och', 'og'), ('vara', 'være'), ('detta', 'dette'), ('inte', 'ikke'), ('jag', 'jeg'), ('Jag', 'Jeg'), ('från', 'fra'), ('också', 'også'), ('mycket', 'meget'), ('efter', 'etter'), ('till', 'til'), ('Till', 'Til'), ('att', 'at'), ('Att', 'At'), ('vad', 'hva'), ('vad', 'hvad'), ('hur', 'hvordan')]}
+[ablation test] 82.1s
+[ablation minimal pairs] 227.7s
+TEST A_no_ett per100=6.8 sir=0.49 sv=0.55 chrF=36.9 | gender=0.630 v2=0.644
+=== 04_lora.py ===
+train pairs: 158
+python.exe : D:\Cybergen Proj\Assignment\.venv\Lib\site-packages\transformers\modeling_utils.py:3303: FutureWarning: 
+`is_gradient_checkpointing` is deprecated and will be removed in v6. Use `is_activation_checkpointing` instead.
++ ...  "=== $s ==="; & .\.venv\Scripts\python.exe "scripts\$s" 2>&1 | Where ...
++                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  warnings.warn(
+trainable params: 540672
+scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at 
+C:\actions-runner\_work\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:821.)
+  losses.append(float(loss))
+epoch 0 step 1 loss 3.161 (17s)
+epoch 0 step 2 loss 2.949 (34s)
+epoch 0 step 3 loss 2.959 (51s)
+epoch 0 step 4 loss 2.800 (65s)
+epoch 0 step 5 loss 2.805 (81s)
+epoch 0 step 6 loss 2.929 (98s)
+epoch 0 step 7 loss 2.494 (113s)
+epoch 0 step 8 loss 2.497 (130s)
+epoch 0 step 9 loss 3.219 (144s)
+epoch 0 step 10 loss 3.281 (160s)
+epoch 0 step 11 loss 3.155 (174s)
+epoch 0 step 12 loss 3.009 (187s)
+epoch 0 step 13 loss 2.660 (201s)
+epoch 0 step 14 loss 2.838 (217s)
+epoch 0 step 15 loss 2.501 (232s)
+epoch 0 step 16 loss 2.938 (249s)
+epoch 0 step 17 loss 2.456 (263s)
+epoch 0 step 18 loss 2.573 (279s)
+epoch 0 step 19 loss 2.582 (291s)
+epoch 0 step 20 loss 2.782 (303s)
+epoch 1 step 21 loss 3.035 (316s)
+epoch 1 step 22 loss 2.173 (331s)
+epoch 1 step 23 loss 2.382 (346s)
+epoch 1 step 24 loss 2.466 (361s)
+epoch 1 step 25 loss 2.465 (377s)
+epoch 1 step 26 loss 2.759 (393s)
+epoch 1 step 27 loss 2.734 (408s)
+epoch 1 step 28 loss 2.705 (425s)
+epoch 1 step 29 loss 2.423 (441s)
+epoch 1 step 30 loss 2.284 (455s)
+epoch 1 step 31 loss 2.883 (470s)
+epoch 1 step 32 loss 2.371 (486s)
+epoch 1 step 33 loss 2.611 (498s)
+epoch 1 step 34 loss 2.760 (514s)
+epoch 1 step 35 loss 2.820 (530s)
+epoch 1 step 36 loss 2.298 (547s)
+epoch 1 step 37 loss 2.713 (563s)
+epoch 1 step 38 loss 2.867 (578s)
+epoch 1 step 39 loss 2.612 (593s)
+epoch 1 step 40 loss 2.237 (604s)
+[lora test] 80.2s
+TEST lora per100=2.1 sir=0.25 sv=0.79 chrF=38.8 copy=0.49 rep=0.01
+[lora regress] 494.8s
+REGRESS lora gender=0.677 v2=0.654 nll sv=5.039 en=4.092 nb=5.819 da=5.478 en2sv chrF=28.1

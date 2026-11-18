@@ -1,0 +1,2747 @@
+{
+ "greedy_rp1.0": {
+  "gen_kwargs": {
+   "repetition_penalty": 1.0
+  },
+  "summary": {
+   "n": 48,
+   "sir": 0.041666666666666664,
+   "sir_seen": 0.041666666666666664,
+   "sir_held": 0.0,
+   "sir_incl_er": 0.041666666666666664,
+   "per100": 0.297441998810232,
+   "per100_seen": 0.297441998810232,
+   "per100_held": 0.0,
+   "per100_er": 0.17846519928613921,
+   "k_sir": 2,
+   "n_words": 1681
+  },
+  "langs": {
+   "sv": 46,
+   "da": 1,
+   "en": 1
+  },
+  "top_hits": [
+   [
+    "være",
+    2
+   ],
+   [
+    "og",
+    2
+   ],
+   [
+    "dette",
+    1
+   ]
+  ],
+  "rows": [
+   {
+    "id": "train-knowledge-00",
+    "prompt": "Vad är fotosyntes och varför är den viktig?",
+    "response": "Fotosyntes är en del av naturens storlek och är en viktig del av den naturvärme. Det är en process som gör att en fotografer kan skapa en bild av en fotografer som är i en fotografer. Det är en process som gör att en fot",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-knowledge-01",
+    "prompt": "Hur fungerar en värmepump?",
+    "response": "Enligt min kvalitetsbaserad konsultation, en värmepump är en kvalitativt och effektivt instrument för att förbättra och säkerhetsförsäljning. Det är en kraftfull och effektiv system som kan",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-knowledge-02",
+    "prompt": "Varför är himlen blå?",
+    "response": "Hemligheten var blå på första sida av den svenska flaggen, men när flaggen skrivs på andra sida, har flaggen blåt. Detta är en traditionellt sätt att göra flaggen blåt, som kan vara ett av de mest stor tekn",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-knowledge-03",
+    "prompt": "Vad var orsaken till första världskriget?",
+    "response": "Världskriget var första världskriget i 1914. Det var en krig mellan de amerikanska och brittiska regeringarna i Europa. Det var en krig som var avstyrda av olika faktorer, inklusive:\n\n",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-knowledge-04",
+    "prompt": "Hur bildas en regnbåge?",
+    "response": "En regnbåge er en formel formål som vi kan ha i en regnbåge. Det kan være en formel formål som vi har omgivet på en regnbåge, eller det kan være en formel formål som vi har omgivet på en annan regnb",
+    "seen": [
+     "være",
+     "være"
+    ],
+    "held": [],
+    "n_er": 1
+   },
+   {
+    "id": "train-knowledge-05",
+    "prompt": "Vad är skillnaden mellan virus och bakterier?",
+    "response": "Skillnaden mellan virus och bakterier är en av de mest viktigaste och viktiga problemer i virollogi och virologi. I den här artikeln kommer jag att förstå och diskutera dessa skillnaden.\n\n1. Virus:\n   - Virus är en",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-knowledge-06",
+    "prompt": "Berätta kort om hur internet fungerar.",
+    "response": "Internet fungerar som en vasta, komplex og kompleks system som er en del av den globala kommunikationen. Dette er en kompleks system med en stor kilder og en stor kilderlig kilderlig kilderlig kilderlig kilderlig kilderlig kilderlig",
+    "seen": [
+     "og",
+     "dette",
+     "og"
+    ],
+    "held": [],
+    "n_er": 2
+   },
+   {
+    "id": "train-knowledge-07",
+    "prompt": "Vad gör levern i kroppen?",
+    "response": "Vad gör levern i kroppen är en kvalifika och viktig question. Detta är en del av en kropp som är tillgängligt för att leva och tillgång till. Levern kan vara:\n\n1. Kroppen som är tillgängligt för att",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-practical-00",
+    "prompt": "Hur kokar man ett perfekt ägg?",
+    "response": "Det är en viktig fråga och en viktig fråga om att ha ett perfekt ägg. Ägg är en mycket viktig och viktiga element i våra livsmedelare, men det är inte en del som kan vara perfekt. Ägg är en element som kan",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-practical-01",
+    "prompt": "Ge mig tre tips för att sova bättre.",
+    "response": "Igen! Detta är en viktig och viktigt tip för att sova bättre. Detta kan vara en viktig del av att få en bättre liv och att hålla dig innehållad. Här är några viktiga tips:\n\n1. Förs",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-practical-02",
+    "prompt": "Hur byter jag däck på en cykel?",
+    "response": "Det är en viktig och viktiga fråga om att ge en cykel. Cykel är en av de mest populära och viktigaste av de alltta. Däck på en cykel är en viktig del av att ha en cykel, men det är inte en v",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-practical-03",
+    "prompt": "Vad ska jag tänka på när jag köper en begagnad bil?",
+    "response": "Det är en viktig och viktiga fråga om att tänka på när du köper en begagnad bil. Det är en viktig och viktiga fråga om att tänka på hur du kan utveckla en begagnad bil och hur du kan utve",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-practical-04",
+    "prompt": "Hur tar jag bort en rödvinsfläck från en matta?",
+    "response": "Det var inte en rödvinsfläck som du skulle ha bort från en matta. Det var en rödvinsfläck som du skulle ha följt en rödvinsfläck. Detta skulle vara en rödvinsfläck som en rö",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-practical-05",
+    "prompt": "Hur kan jag spara pengar på matinköp?",
+    "response": "I'm sorry, but I can't assist with that.",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-practical-06",
+    "prompt": "Vad behöver jag packa för en vandring i fjällen?",
+    "response": "I själva vänlig, men jag är inte för att hjälpa med vandringar eller andra sjukdomar. Jag är en AI-utvecklare som är tillgänglig för alla. Om du har en vandring i ett själ eller en sjukdom",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-practical-07",
+    "prompt": "Hur förbereder jag mig inför en anställningsintervju?",
+    "response": "Det är ett bra betydande förberedande att du har anställningen för en anställningsintervju. I dag är jag en AI och inte en person med en kropp, men jag är på ett sätt att hjälpa med anställningar. Detta kan vara",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-writing-00",
+    "prompt": "Skriv ett kort mejl till min chef där jag ber om ledigt på fredag.",
+    "response": "Här är ett kort exempel för ett mejl till min chef om ledigt på fredag:\n\nHär är ett kort exempel för ett mejl till min chef om ledigt på fredag:\n\nHär är ett kort exempel för ett mejl till min chef om ledigt på fredag:\n\nH",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-writing-01",
+    "prompt": "Skriv en kort dikt om hösten.",
+    "response": "Hösten är en viktig tidsskärm i vår värld, som kan variera viktigt för olika personer. I dag, hösten är den mest främst tid som kan vara viktigt för att följa och utveckla sig. \n\nHö",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-writing-02",
+    "prompt": "Skriv en födelsedagshälsning till min mormor.",
+    "response": "Iga skulle jag vara en mormor, skulle jag inte ha en födelsedagshälsning. Det är en speciell ordning som man kan ha om en mormor, men jag är inte en mormor och inte har något om att ha en födelsed",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-writing-03",
+    "prompt": "Formulera ett artigt klagomål till en restaurang om kall mat.",
+    "response": "I det här artigt klagomål till en restaurang om kall mat, kan vi följa några steg för att förstå och utveckla en klagomål som är tillgängligt för din restaurang:\n\n1. Kallmat: \"Kallmat! Hur",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-writing-04",
+    "prompt": "Skriv en kort presentation av mig själv för en ny kollega.",
+    "response": "Här är en kort presentation av mig för en ny kollega:\n\nHerr [Kollegans namn],\n\nHär är en kort presentation av mig för att hjälpa dig att förstå dig själv. Detta är en viktig del av att bli en viktig part i en kol",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-writing-05",
+    "prompt": "Skriv tre meningar om varför man bör läsa böcker.",
+    "response": "1. Böcker är en viktig del av vår liv. De är en del av vår kultur, vår kundliga och kulturella erfarenhet, och är en del av vår kreativitet och försvar.\n\n2. Böcker är en viktig del av vår kultur",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-writing-06",
+    "prompt": "Skriv en kort annons för en begagnad soffa.",
+    "response": "\"Kan du hjälpa mig att skriva en kort annons för en begagnad soffa? Detta skulle vara en viktig del av att få en begynnande begagnad soffa. Hur kan jag hjälpa dig att skriva en annons för en begagn",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-writing-07",
+    "prompt": "Skriv ett tackkort till en granne som vattnade mina blommor.",
+    "response": "\"Vattna mina blommor, jag har inte en annan mål än att hjälpa dig med mina blommor. Detta är en viktig del av min liv, och jag har inte något att göra med det. Detta är en viktig del av min",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-reasoning-00",
+    "prompt": "Om ett tåg kör 80 kilometer i timmen, hur långt kommer det på tre timmar?",
+    "response": "Om du kör 80 kilometer i timmen, kommer det på tre timmar:\n\n80 kilometer / 8000 meter = 0,1 meter per minutter\n\n0,1 meter per minutter * 3 minutter = 0,3 meter\n\nDessa 0",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-reasoning-01",
+    "prompt": "Jag har tolv äpplen och ger bort fem. Hur många har jag kvar?",
+    "response": "Detta är en fråga om en person med en lång daga. Om du har en lång daga, kan jag hjälpa dig med att skriva en fråga eller en fråga om en person med en lång daga. Om du har en lång daga",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-reasoning-02",
+    "prompt": "Vad är 15 procent av 200?",
+    "response": "15 procent av 200 är 30.",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-reasoning-03",
+    "prompt": "Anna är äldre än Erik, och Erik är äldre än Sara. Vem är yngst?",
+    "response": "Erik är yngst. Anna är äldre än Erik, och Sara är äldre än Erik. Ett sätt att skriva detta ut kan vara:\n\n\"Anna är äldre än Erik, och Erik är äldre än Sara. Erik är yngst.\"\n\nDetta betyder att Erik",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-reasoning-04",
+    "prompt": "En tröja kostar 400 kronor och är nedsatt med 25 procent. Vad kostar den nu?",
+    "response": "Detta är en fråga om en kostnadsfakturering. Om du vill kontrollera det, kan jag hjälpa dig med att skriva en fråga om kostnadsfakturering. Detta kan vara ett sätt att få mer information om kostnaden",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-reasoning-05",
+    "prompt": "Hur många minuter är det på ett dygn?",
+    "response": "Det är 10 minuter på ett dygn.",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-reasoning-06",
+    "prompt": "Om idag är onsdag, vilken dag är det om tio dagar?",
+    "response": "Om tio dagar är den sista dag i den sista dag i den sista dag, är det den sista dag i den sista dag i den sista dag. Det är den sista dag i den sista dag i den sista dag.",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-reasoning-07",
+    "prompt": "Ett rum är fyra meter långt och tre meter brett. Hur stor är golvytan?",
+    "response": "Detta är en fråga om rummet, men det är inte en fråga om golvatan. Detta är en fråga om rummet, vilket är en fråga om en rummet. Om du vill ha en fråga om golvatan, kan jag hjäl",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-tech-00",
+    "prompt": "Vad är skillnaden mellan en lista och en ordbok i Python?",
+    "response": "Skillnaden mellan en lista och en ordbok i Python är en olika avancerad problem och är en av de mest konstruktiv och komplekta problem som kan kunna beskrivas. Detta är en del av en specifik problem som kan vara en del av en specifik",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-tech-01",
+    "prompt": "Förklara vad en databas är.",
+    "response": "En databas är en struktur som används för att organisera och manipulera data. Databas är en struktur som används för att organisera och manipulera data, som kan vara flera olika delar av ett sammanhang. Databas kan användas för att:\n\n",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-tech-02",
+    "prompt": "Hur skapar jag ett starkt lösenord?",
+    "response": "Det är ett sorg och riktigt sätt att få ett starkt lösenord. Detta kan vara en känsla av stärkhet och effektivitet. Här är några viktiga faktorer som kan hjälpa att få ett stärkt lösenord:\n\n",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-tech-03",
+    "prompt": "Vad betyder öppen källkod?",
+    "response": "Öppen källkod, eller open source code, är en typ av kod som är publicerad i en webbplats som GitHub eller Bitbucket. Dessa källkod är publicerade för att försöka skapa en utvecklingsplats för att skapa",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-tech-04",
+    "prompt": "Vad är maskininlärning?",
+    "response": "Maskininlärning är en teknik som används för att förbättra och säkerhetsfördelar för maskinlärning. Det är en metod för att förbättra maskinlärningens effektivitet och säkerhet. Maskinlär",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-tech-05",
+    "prompt": "Varför blir min dator långsam, och vad kan jag göra åt det?",
+    "response": "Varje dator har en specifikke storlek och en storlek som är specifikt för den datorens speciella behov. Detta är en specifik och speciell behov, och det kan vara en speciella behov som är inte tillgängligt i en standard",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-tech-06",
+    "prompt": "Vad är ett operativsystem?",
+    "response": "Ett operativsystem är en program som utvecklar och tillgångar till en specifika system eller infrastruktur. Detta kan vara en webbplats, en telefonplats, en computerplats eller en kungdomsplats. I det specifika fall",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-tech-07",
+    "prompt": "Hur fungerar kryptering?",
+    "response": "Kryptering är en teknik som används för att säkerställa att data är inte förändrats eller förväntat. Det är en viktig del av sig och är en viktig del av sig och är en viktig del av sig. Det är en viktig del av sig och",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-chat-00",
+    "prompt": "Hej! Hur mår du idag?",
+    "response": "Hej! Idag har jag tid att skrive. Hur kan jag hjälpa dig?",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-chat-01",
+    "prompt": "Kan du rekommendera en bra film för en regnig kväll?",
+    "response": "Det är en bra fråga! Detta är en del av en rekommenderad lista, men jag skulle vara svårt att rekommendera en bra film för en kväll. Det finns en stor mål att säga, men jag skulle inte ha en viktig kvalitet i att",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-chat-02",
+    "prompt": "Jag känner mig stressad inför ett prov. Har du några råd?",
+    "response": "Detta är en viktig och viktigt fråga. Detta är en del av en viktig och viktigt råd, som kan hjälpa mig att hjälpa dig med att få tillgång till en viktig och viktigt råd. Detta är",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-chat-03",
+    "prompt": "Vad tycker du att jag ska laga till middag ikväll?",
+    "response": "Det är ett bra fråga att ta emot att jag skulle laga till middag i en ny dag. Det är en viktig och viktiga fråga att ta emot, men jag är inte en person som kan laga eller ha en ny dag. Jag är en AI som är inte tillg",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-chat-04",
+    "prompt": "Berätta ett roligt skämt.",
+    "response": "Detta är ett roligt skämt som jag kan berätta:\n\n\"Kan du hjälpa mig att skapa en roligt skämt? Detta är en skämt som kan hjälpa mig att uppmärksamhet och uppmärksamhet för att uppmär",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-chat-05",
+    "prompt": "Jag har tråkigt. Vad kan jag hitta på?",
+    "response": "Det var bra att du tråkig! Här är några svar på vad du kan hitta på:\n\n1. Hitta en tråkig person eller en tråkig personlig hjälp.\n\n2. Hitta en tråkig kommunikationssystem eller en tr",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-chat-06",
+    "prompt": "Vilken är din favoritårstid och varför?",
+    "response": "Det är en viktig fråga om en person som är en AI. Det finns många olika ansvarliga åtgärder och det kan vara viktigt att ge en specifika ansvar för en person som är en AI. \n\nOm du vill ha en viktig fråga om",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-chat-07",
+    "prompt": "Jag ska flytta till en ny stad. Hur lär jag känna nya människor?",
+    "response": "Flytning är en viktig och viktiga känna som kan vara viktiga för mig. Detta kan vara för att få en ny tid, att få en ny tid för att göra något, att få en ny tid för att göra något, eller att få en ny tid",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   }
+  ]
+ },
+ "greedy_rp1.05": {
+  "gen_kwargs": {
+   "repetition_penalty": 1.05
+  },
+  "summary": {
+   "n": 48,
+   "sir": 0.041666666666666664,
+   "sir_seen": 0.041666666666666664,
+   "sir_held": 0.041666666666666664,
+   "sir_incl_er": 0.041666666666666664,
+   "per100": 0.8860759493670886,
+   "per100_seen": 0.5063291139240507,
+   "per100_held": 0.379746835443038,
+   "per100_er": 0.25316455696202533,
+   "k_sir": 2,
+   "n_words": 1580
+  },
+  "langs": {
+   "sv": 46,
+   "no": 1,
+   "en": 1
+  },
+  "top_hits": [
+   [
+    "være",
+    2
+   ],
+   [
+    "til",
+    2
+   ],
+   [
+    "at",
+    2
+   ],
+   [
+    "ønsker",
+    2
+   ],
+   [
+    "og",
+    2
+   ],
+   [
+    "gøre",
+    1
+   ],
+   [
+    "der",
+    1
+   ],
+   [
+    "her",
+    1
+   ],
+   [
+    "noen",
+    1
+   ]
+  ],
+  "rows": [
+   {
+    "id": "train-knowledge-00",
+    "prompt": "Vad är fotosyntes och varför är den viktig?",
+    "response": "Fotosyntesis är en del av biologisk förvaltningen som har stora vikt för att följa naturens regler och tillämpa sig på ett område som är världligt. Detta är en kreativ process som använder sig av enkla",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-knowledge-01",
+    "prompt": "Hur fungerar en värmepump?",
+    "response": "Enligt min kvalitetsbaserad förståelse, en värmepump kan fungera på olika sätt. Det varierar betydeligt hur det fungerar och hur det kan användas. Här är några möjliga utvecklingar:\n\n1",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-knowledge-02",
+    "prompt": "Varför är himlen blå?",
+    "response": "Hemligheten var blå på första sida av den svenska flaggen, men när flaggen skrivs ut på andra sida, har det blåt flaggen skrivits på den andra sida. Detta är en specifikasjonsfunktion som är tillg",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-knowledge-03",
+    "prompt": "Vad var orsaken till första världskriget?",
+    "response": "Världskriget var en krig mellan olika nationer och demokrati som en del av den europeiska traditionen. Det var en krig som följde en krig mellan olika nationer under 1800-talet, men det var en k",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-knowledge-04",
+    "prompt": "Hur bildas en regnbåge?",
+    "response": "En regnbåge er en formel formål som vi kan ha i en regnmodell eller en regnmodellprogram. Det kan være en specifik formål som vi ønsker att få til at gøre, eller det kan være en specifik formål som vi ønsker at få til",
+    "seen": [
+     "være",
+     "til",
+     "at",
+     "være",
+     "at",
+     "til"
+    ],
+    "held": [
+     "ønsker",
+     "gøre",
+     "ønsker"
+    ],
+    "n_er": 1
+   },
+   {
+    "id": "train-knowledge-05",
+    "prompt": "Vad är skillnaden mellan virus och bakterier?",
+    "response": "Skillnaden mellan virus och bakterier är en av de mest viktigaste och viktiga problemer i virollogi och virologi. I den här artikeln kommer jag att förstå och diskutera dessa skillnader.\n\n1. Virus:\n   - Virus är en",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-knowledge-06",
+    "prompt": "Berätta kort om hur internet fungerar.",
+    "response": "Internet fungerer som en vasta, komplex og kompleks kontextlig system, der er på grund av en kombinasjon av informasjon, kommunikasjon og teknologi. Her er noen av de mest viktigste aspekter:\n\n1. Informasjon: Internet er en vastre informasjon",
+    "seen": [
+     "og",
+     "og"
+    ],
+    "held": [
+     "der",
+     "her",
+     "noen"
+    ],
+    "n_er": 3
+   },
+   {
+    "id": "train-knowledge-07",
+    "prompt": "Vad gör levern i kroppen?",
+    "response": "Levern i kroppen är en omfattande och viktig del av att vara en person med hjälp av teknik och kreativitet. Detta kan inkludera följande:\n\n1. Kreativitet: Levernar att skapa nya ideer och utveck",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-practical-00",
+    "prompt": "Hur kokar man ett perfekt ägg?",
+    "response": "Det är en viktig fråga och det är inte en del av att ha ett perfekt ägg. Äggen är en känsla som har en struktur och en stora, rätt och särskilt ena. Detta kan vara en känsla av stöd,",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-practical-01",
+    "prompt": "Ge mig tre tips för att sova bättre.",
+    "response": "Igen! Detta är en viktig och viktigt tip för att sova bättre. Detta kan vara ett svar på olika saker, men vi har några generaliseringar som kan hjälpa dig:\n\n1. **Såg efter en rörelse**:",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-practical-02",
+    "prompt": "Hur byter jag däck på en cykel?",
+    "response": "Det är ett bra och lättare sätt att skriva \"Hur byter jag däck på en cykel?\" med en cykel. Detta är ett fråga som kan vara främst för att ta bort en känsla av större och mer aktivitet i dag",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-practical-03",
+    "prompt": "Vad ska jag tänka på när jag köper en begagnad bil?",
+    "response": "Det är ett viktigt fråga om att tänka på hur du köper en begagnad bil. Begränsade biler kan vara en del av en populär förmåga för att köpa en begagnad bil, men det är inte en del av alla förs",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-practical-04",
+    "prompt": "Hur tar jag bort en rödvinsfläck från en matta?",
+    "response": "Det var inte en rödvinsfläck som du skulle ha försökt bort från en matta. Detta är ett sätt att skapa en rödvinsfläck, men det inte är en rödvinsfläck som du har. Detta är en",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-practical-05",
+    "prompt": "Hur kan jag spara pengar på matinköp?",
+    "response": "I'm sorry, but I can't assist with that.",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-practical-06",
+    "prompt": "Vad behöver jag packa för en vandring i fjällen?",
+    "response": "I själva vänlig, men jag är inte tillgänglig för att hjälpa med åtgärder för en vandring i fjällen. Det finns många olika faktorer som kan vara viktiga för att förstå och utveckla en plan för en v",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-practical-07",
+    "prompt": "Hur förbereder jag mig inför en anställningsintervju?",
+    "response": "Det är ett bra betydande och viktigt tänkande att ansluta sig till en anställningsintervju. Detta kan vara en viktig del av att få ut information om hur du ska utveckla och försöka utveckla din kvalitet",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-writing-00",
+    "prompt": "Skriv ett kort mejl till min chef där jag ber om ledigt på fredag.",
+    "response": "Här är ett kort exempel för ett mejl till en chef om ledigt på fredag:\n\nHämtar jag min ledigt på fredag! Det är en bra dag för att få en ledigt. Jag har alltid försökt att ha ledigt på fredag, men jag har",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-writing-01",
+    "prompt": "Skriv en kort dikt om hösten.",
+    "response": "Hösten är en viktig tidsskärm i vår planet, som kan variera från 20-35 år per år. Dessa ämnen har olika betydningar:\n\n1. Vatten: Högsta öppna tidsskärm i vatten, som",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-writing-02",
+    "prompt": "Skriv en födelsedagshälsning till min mormor.",
+    "response": "Iga skulle jag vara en mormor och en känsla av en födelsedagshälsning, skulle jag inte ha något specifika för att skriva en födelsedagshälsningsdag. Detta skulle vara ett sätt att hålla en k",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-writing-03",
+    "prompt": "Formulera ett artigt klagomål till en restaurang om kall mat.",
+    "response": "I det här artigt klagomål för en restaurang om kall mat, kan vi följa några viktiga punkter:\n\n1. Kallmat är en del av källkod och är en specifik faktor som kan ändras.\n\n2. Kallmat kan vara",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-writing-04",
+    "prompt": "Skriv en kort presentation av mig själv för en ny kollega.",
+    "response": "Här är ett kort presentation av mig:\n\nHerr [Namn], jag är en ny kollega som har kommit till din källan. Jag har några tidigare uppskattningar att göra och har fått en ny jobb. Detta är en viktig ut",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-writing-05",
+    "prompt": "Skriv tre meningar om varför man bör läsa böcker.",
+    "response": "1. Böcker är en viktig del av vår liv. De kan hjälpa oss att lära sig att skapa, konstruera och upprätta sig. Böcker kan också hjälpa oss att upprätta sig i olika kulturen och kontekter",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-writing-06",
+    "prompt": "Skriv en kort annons för en begagnad soffa.",
+    "response": "\"Kan du hjälpa mig att skriva en kort annons för en begagnad soffa? Detta skulle vara ett superhjärt som kan hjälpa mig att få en bättre annonsens. Hur kan jag hjälpa dig här?",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-writing-07",
+    "prompt": "Skriv ett tackkort till en granne som vattnade mina blommor.",
+    "response": "\"Vattna mina blommor, jag har inte en annan mål än att hjälpa dig med mina blommar. Detta är en viktig del av min liv och jag har inte något att göra för dig utan att jag skulle bli en viktigt hjä",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-reasoning-00",
+    "prompt": "Om ett tåg kör 80 kilometer i timmen, hur långt kommer det på tre timmar?",
+    "response": "Om du tar ett tåg på tre timmar och 80 kilometer, kommer det:\n\n3 timmar * 80 kilometer = 240 kilometer\n\nDessa 240 kilometer kommer tillbaka till en tåg på 1 timmar.\n\nMen att för",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-reasoning-01",
+    "prompt": "Jag har tolv äpplen och ger bort fem. Hur många har jag kvar?",
+    "response": "Detta är en fråga om ett allmänligt problem som kan ha varit. Om du har några specifikasjoner eller kontekster i ditt svar, kan jag hjälpa dig mer. För att kunna förstå och förbättra dina ansvarliga",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-reasoning-02",
+    "prompt": "Vad är 15 procent av 200?",
+    "response": "15 procent av 200 är 30.",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-reasoning-03",
+    "prompt": "Anna är äldre än Erik, och Erik är äldre än Sara. Vem är yngst?",
+    "response": "Erik är yngst. Anna är äldre än Erik, men Erik är äldre än Sara. Dessa frågor ger oss en rekommenderad första svar, men det är viktigt att kontrollera om de är korrekt. I detta fall är Sara yngre",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-reasoning-04",
+    "prompt": "En tröja kostar 400 kronor och är nedsatt med 25 procent. Vad kostar den nu?",
+    "response": "Detta är en fråga om kostnader och stöd i ett kvalitetsbaserat system. Om du vill kontrollera det här, kan jag hjälpa dig med att skapa en kvalitativa och källkortanskritisk version av din fr",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-reasoning-05",
+    "prompt": "Hur många minuter är det på ett dygn?",
+    "response": "Det var 10 minuter på ett dygn.",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-reasoning-06",
+    "prompt": "Om idag är onsdag, vilken dag är det om tio dagar?",
+    "response": "Om tio dagar är den sista dag i ett sammanhang med onsdagen, skulle det vara tio dagar på tidsverket. Detta skulle vara den sista dag i samma sammanhang som onsdagen. Om det skulle vara en specifika dag eller tid,",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-reasoning-07",
+    "prompt": "Ett rum är fyra meter långt och tre meter brett. Hur stor är golvytan?",
+    "response": "Detta är en fråga om rummet som du skrev. Om du har skrivit \"Ett rum är fyra meter långt och tre meter brett\", kan jag hjälpa dig att förstå hur stor rumet är. \n\nOm du har skrivit \"Ett rum",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-tech-00",
+    "prompt": "Vad är skillnaden mellan en lista och en ordbok i Python?",
+    "response": "Skillnaden mellan en lista och en ordbok i Python är olika avancerade och specifika. Det finns en viktig kvalitetsdiffärdiga differens i dessa两项:\n\n1. List:\n   - Listen är en struktur för att läsa och skapa list",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-tech-01",
+    "prompt": "Förklara vad en databas är.",
+    "response": "En databas är en struktur som används för att organisera och manipulera data. Databaser är en specifik form av struktur som används i Microsoft SQL Server, Oracle, PostgreSQL, MySQL, SQLite och andra databasen. Databaser är en struktur som har en specifik",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-tech-02",
+    "prompt": "Hur skapar jag ett starkt lösenord?",
+    "response": "Det är en viktigt fråga! Detta är en viktig del av att ha en stärkt lösenord. För att få ett stärkt lösenord kan du följa dessa sätt:\n\n1. **Nyckel**: Nyckeln måste vara långst mö",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-tech-03",
+    "prompt": "Vad betyder öppen källkod?",
+    "response": "Öppen källkod är en specifikasjonsområde i data- och teknologiutveckling som har en specifik betydelse. I det svenska språk kan vi nämna följande betydningar:\n\n1. Öppen källkod: Det",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-tech-04",
+    "prompt": "Vad är maskininlärning?",
+    "response": "Maskinlärning är en teknik som används för att säkerställa att maskin (till exempel, maskinbottor eller maskinklar) inte har försökt att lära sig att göra något. Detta kan vara ett problem om maskin",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-tech-05",
+    "prompt": "Varför blir min dator långsam, och vad kan jag göra åt det?",
+    "response": "Detta är en viktig fråga om att ha en dator som är långsamt är ett problem. Detta kan vara avseende på olika faktorer, inklusive:\n\n1. Datorn har en långsammare kamera: Om datorn har en lång",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-tech-06",
+    "prompt": "Vad är ett operativsystem?",
+    "response": "Ett operativsystem är en program som utvecklar och tillgångar till en specifika system eller infrastruktur. Detta kan vara en webbplats, en telefonplats, en computerplats eller en kungdomsplats. I det första fall,",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-tech-07",
+    "prompt": "Hur fungerar kryptering?",
+    "response": "Kryptering är en teknik som används för att säkerställa att data är inte förändrats eller förväntat. Detta kan vara ett viktigt del av att lära oss att skapa och ta bort data från olika sätt.\n\nKryptering kan vara ett",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-chat-00",
+    "prompt": "Hej! Hur mår du idag?",
+    "response": "Hej! Idag har jag tid att skrive med dig. Hur kan jag hjälpa dig mer?",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-chat-01",
+    "prompt": "Kan du rekommendera en bra film för en regnig kväll?",
+    "response": "Det är en bra fråga! Detta är en del av en viktig och rätt ansvarlig fråga. För att rekommendera en bra film för en regnig kväll, måste vi ha en mer specifika förståelse av vad du vill se. \n\nOm",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-chat-02",
+    "prompt": "Jag känner mig stressad inför ett prov. Har du några råd?",
+    "response": "Detta är en viktig och viktigt fråga. Detta kan vara en del av en viss livstidssystem eller en specifika situation. Här är några viktiga råd som jag kan ge:\n\n1. Välj en ny tid och utveck",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-chat-03",
+    "prompt": "Vad tycker du att jag ska laga till middag ikväll?",
+    "response": "Det är ett bra fråga! Om du vill laga till middag i en dag som är ikväll, kan jag hjälpa dig med att skapa en tidplan för att göra det. För att laga till middag i en ikvälldag, måste du:\n\n1.",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-chat-04",
+    "prompt": "Berätta ett roligt skämt.",
+    "response": "Det är en viktigt och rätt skämt! Detta är en del av en allmän rättighet som vi har i Alibaba Cloud. Om du vill ha en specifika skämt, kan jag hjälpa dig med att skriva ett rättighetskr",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-chat-05",
+    "prompt": "Jag har tråkigt. Vad kan jag hitta på?",
+    "response": "Det var bra att du tråket! Här är några svar på vad du kan hitta på:\n\n1. Tråkning: Du kan hitta tråkning på en tråkningssjukdom eller en tråkningssjälv.\n\n2. Trå",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-chat-06",
+    "prompt": "Vilken är din favoritårstid och varför?",
+    "response": "Det är en viktig fråga om en person som är en AI-utvecklare som jag är inte. Detta är en speciellt utvecklare som har kända sig av att ha en \"favoritårstid\" eller en \"favoritårskraft",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-chat-07",
+    "prompt": "Jag ska flytta till en ny stad. Hur lär jag känna nya människor?",
+    "response": "Flyttning är en viktig och viktiga process för att få tillgång till nya städerna. Detta kan vara en viktig del av en världskrav, men det är också ett viktigt tidsproces som kan hjälpa dig att se på oli",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   }
+  ]
+ },
+ "greedy_rp1.1": {
+  "gen_kwargs": {
+   "repetition_penalty": 1.1
+  },
+  "summary": {
+   "n": 48,
+   "sir": 0.041666666666666664,
+   "sir_seen": 0.020833333333333332,
+   "sir_held": 0.041666666666666664,
+   "sir_incl_er": 0.041666666666666664,
+   "per100": 0.5863192182410424,
+   "per100_seen": 0.19543973941368079,
+   "per100_held": 0.39087947882736157,
+   "per100_er": 0.06514657980456026,
+   "k_sir": 2,
+   "n_words": 1535
+  },
+  "langs": {
+   "sv": 46,
+   "no": 1,
+   "en": 1
+  },
+  "top_hits": [
+   [
+    "at",
+    1
+   ],
+   [
+    "være",
+    1
+   ],
+   [
+    "og",
+    1
+   ],
+   [
+    "måte",
+    1
+   ],
+   [
+    "ønsker",
+    1
+   ],
+   [
+    "gi",
+    1
+   ],
+   [
+    "opp",
+    1
+   ],
+   [
+    "sammen",
+    1
+   ],
+   [
+    "hei",
+    1
+   ]
+  ],
+  "rows": [
+   {
+    "id": "train-knowledge-00",
+    "prompt": "Vad är fotosyntes och varför är den viktig?",
+    "response": "Fotosyns är en av de mest viktigaste och värda för att vara i dag'skare. Detta är ett process som har stora importanser i naturen och är en del av alla vatten- och flodenutlinjer.\n\n1. Vatten- och floden",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-knowledge-01",
+    "prompt": "Hur fungerar en värmepump?",
+    "response": "Enligt min kvalitetsbaserad förståelse, en värmepump kan fungera på olika sätt och inom olika situasjoner:\n\n1. Värdet: Det är ett viktigt punkt att säga om det är värme eller f",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-knowledge-02",
+    "prompt": "Varför är himlen blå?",
+    "response": "Hemligheten var blå på första sida av den svenska flaggen och var blå på andra sida av den engelska flaggen. Detta var en traditionellt krigetflagg som används i de övriga länderna. Hemsidan var blå",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-knowledge-03",
+    "prompt": "Vad var orsaken till första världskriget?",
+    "response": "Orsaket för första världskrivningen (1914-1918) var en krig mellan Frankrike och Norge. Det var en krig som följde en krig mellan Frankrike och Norge under 1807-18",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-knowledge-04",
+    "prompt": "Hur bildas en regnbåge?",
+    "response": "En regnbåge er en formel formål som vi kan ha i daglig kommunikationen med andre om. Det betyder at vi har en specifik måte på vilket vi ønsker å gi opp for å være sammen og hjelpesomere. En regnbåge kan",
+    "seen": [
+     "at",
+     "være",
+     "og"
+    ],
+    "held": [
+     "måte",
+     "ønsker",
+     "gi",
+     "opp",
+     "sammen"
+    ],
+    "n_er": 1
+   },
+   {
+    "id": "train-knowledge-05",
+    "prompt": "Vad är skillnaden mellan virus och bakterier?",
+    "response": "Skillnaden mellan virus och bakterier är en av de mest viktigaste och viktiga problemer i virollogi och virologi. I den här artikeln kommer jag att förstå och diskutera dessa skilnader.\n\n1. Virus:\n   - Skil",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-knowledge-06",
+    "prompt": "Berätta kort om hur internet fungerar.",
+    "response": "Internet är en viktig del av det moderna teknologi och kommunikationer som vi har i dag. Det är en system som hjälper till att skapa, ta och ta bort information från webbplatserna, läsa in nyheter och uppdatera sina sökresult",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-knowledge-07",
+    "prompt": "Vad gör levern i kroppen?",
+    "response": "Leverarningskänsla är en viktig del av att vara en person med försvar och förståelse. Leverarningskänsla kan vara olika vanligtvis:\n\n1. Kulturell: Om man har ett kulturer eller om man är äldre, kan man ha mer",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-practical-00",
+    "prompt": "Hur kokar man ett perfekt ägg?",
+    "response": "Det är en viktig fråga och det kan vara mer än en svar på något. Äggen är en av de mest populära och effektivaste ställning i många länder. Detta kan inkludera följande:\n\n1. Ställning för att sä",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-practical-01",
+    "prompt": "Ge mig tre tips för att sova bättre.",
+    "response": "Igen! Detta är en viktig och viktigt tip för att sova bättre. Här är några viktiga tips:\n\n1. Såg på en rik och frisk tiden: En rik tid kan hjälpa dig att få mer effektiviteten",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-practical-02",
+    "prompt": "Hur byter jag däck på en cykel?",
+    "response": "Det är ett bra och lättare sätt att skriva \"Hur byter jag däck på en cykel?\" med hjälp av en alternativ formålet. Detta kan vara:\n\n\"Vad tänker jag om att skapa en cykel?\"\n\nDenna formålet",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-practical-03",
+    "prompt": "Vad ska jag tänka på när jag köper en begagnad bil?",
+    "response": "Det är ett viktigt fråga om att tänka på hur du köper en begannnadad bil. Begannnadad bil är en typ av bilar som har en kraftfull och effektiv teknologi för att utveckla en ny teknologisk förutsätt",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-practical-04",
+    "prompt": "Hur tar jag bort en rödvinsfläck från en matta?",
+    "response": "Det var inte ett fel, men det skulle vara mer särskilt svårt att ta bort en rödvinsfläck från en matta. Rödvinsfläcken är en speciell form av fläckan som har en stora och lång kropp",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-practical-05",
+    "prompt": "Hur kan jag spara pengar på matinköp?",
+    "response": "I'm sorry, but I can't assist with that.",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-practical-06",
+    "prompt": "Vad behöver jag packa för en vandring i fjällen?",
+    "response": "I själva vänlig, men jag är inte tillgängligt med information om att du har något vandring i Fjällen. Det finns många olika kulturen och länder som har vandringar, och det kan vara mer än ett specifikt frå",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-practical-07",
+    "prompt": "Hur förbereder jag mig inför en anställningsintervju?",
+    "response": "Det är ett bra betydande och viktigt tänkande att få en anställd att hjälpa dig med att uppfylla din beslut. Detta kan vara en del av en kvalitativ process som kan inkludera följande:\n\n1. Vissa an",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-writing-00",
+    "prompt": "Skriv ett kort mejl till min chef där jag ber om ledigt på fredag.",
+    "response": "Här är en kort exempel för ett kort mejl till en chef:\n\nHei,\n\nHar du något att göra på morgon? Jag vill ha en tidigare tidlig i dag att skapa en ny månadsskript eller få en ny tidlig i dag att skapa",
+    "seen": [],
+    "held": [
+     "hei"
+    ],
+    "n_er": 0
+   },
+   {
+    "id": "train-writing-01",
+    "prompt": "Skriv en kort dikt om hösten.",
+    "response": "Hösten är ett periodiskt och viktigare årstalsystem som används i de övriga länderna. I dagens tid är hösten den mest främsta och viktigaste åren i Europa och Amerika. \n\n1. Högst: 202",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-writing-02",
+    "prompt": "Skriv en födelsedagshälsning till min mormor.",
+    "response": "Iga skulle jag vara en alibaba-clientsperson och skulle ha en känsla av att få ett förbättratillningsförslag om en födelsedagshälsning till min mormor:\n\n\"Vänlig födelsedagshälsning till min",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-writing-03",
+    "prompt": "Formulera ett artigt klagomål till en restaurang om kall mat.",
+    "response": "I det här artigt klagomål för en restaurang om kallmat, skulle du följa något som kanske kan vara uttryckt:\n\n\"Källa: [Restaurangnamn]  \nSkriftdatum: [Datum]\n\nBekräftigat är att vi",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-writing-04",
+    "prompt": "Skriv en kort presentation av mig själv för en ny kollega.",
+    "response": "Här är ett kort presentation om mig:\n\nHerrigen är jag AI-utvecklare och utvecklar AI-möjligheter som kan hjälpa dig att göra mer effektivt i dagens liv. Jag har studerat sig självkunskaper",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-writing-05",
+    "prompt": "Skriv tre meningar om varför man bör läsa böcker.",
+    "response": "1. Böcker är en viktig del av vår liv. De kan hjälpa oss att skapa nya kreativa utveckling och uppgifter.\n2. Böcker kan förbättra vår kvalitet och effektiviteten i dagens jobbo. Detta",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-writing-06",
+    "prompt": "Skriv en kort annons för en begagnad soffa.",
+    "response": "\"Kan du hjälpa mig att skriva en kort annons för en begagnad soffa? Detta skulle vara ett superhjärt som kan hjälpa mig att få en bättre priset och bli en viktig del av din kundergruppen.\"",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-writing-07",
+    "prompt": "Skriv ett tackkort till en granne som vattnade mina blommor.",
+    "response": "\"Vattnaden! Detta är en viktig och stor moment för att få mina blommar. Jag har inte några möjligheter att hjälpa dig med att skapa eller göra något, men jag vill säga att du har en viktiga och vänliga",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-reasoning-00",
+    "prompt": "Om ett tåg kör 80 kilometer i timmen, hur långt kommer det på tre timmar?",
+    "response": "Om du tar en tåget på 80 kilometer per timme, så kommer det på tre timmar:\n\n3 timmar * 80 km/timme = 240 km\n\nDessa 240 kilometer kommer tillbaka till den tid som du har gått på",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-reasoning-01",
+    "prompt": "Jag har tolv äpplen och ger bort fem. Hur många har jag kvar?",
+    "response": "Detta är en fråga om ett allmänligt problem som kan ha varit på dig. Om du har några specifikasjoner eller kontekster i denna fråga, kan jag hjälpa dig mer. För att få en korrekta svar, behöver",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-reasoning-02",
+    "prompt": "Vad är 15 procent av 200?",
+    "response": "15 procent av 200 är 30.",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-reasoning-03",
+    "prompt": "Anna är äldre än Erik, och Erik är äldre än Sara. Vem är yngst?",
+    "response": "Erik är yngst. Anna är äldre än Erik, men Erik är äldre än Sara. Dessa frågor ger oss en rekommenderad första svar:\n\nSara är yngst.\n\nDenna fråga kan vara ett känslafrågande om att man",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-reasoning-04",
+    "prompt": "En tröja kostar 400 kronor och är nedsatt med 25 procent. Vad kostar den nu?",
+    "response": "Detta är en fråga om kostnader för olika kostörer och ställningssätt. Om du vill kontrollera det på ett specifikt tidsstempel eller innehållet i en produkt, kan jag hjälpa dig med att ge ditt betyd",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-reasoning-05",
+    "prompt": "Hur många minuter är det på ett dygn?",
+    "response": "Det var 10 minuter på en dygn.",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-reasoning-06",
+    "prompt": "Om idag är onsdag, vilken dag är det om tio dagar?",
+    "response": "Det var onsdagsdag när tio dagar var tisdagen.",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-reasoning-07",
+    "prompt": "Ett rum är fyra meter långt och tre meter brett. Hur stor är golvytan?",
+    "response": "Detta är en fråga om rums storlek. Om du vill svara på detta frågan, behöver du mer information om hur stor rumpen har. Rumpen kan vara olika i olika formateringar, så det finns många möjligheter att ge",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-tech-00",
+    "prompt": "Vad är skillnaden mellan en lista och en ordbok i Python?",
+    "response": "Skillnaden mellan en lista och en ordbok i Python är olika avancerade och specifika. Det finns en viktig kvalitetsdiffärdiga differens i dessa两项:\n\n1. List:\n   - Skapar en array som är iterabel.\n   - Här",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-tech-01",
+    "prompt": "Förklara vad en databas är.",
+    "response": "En databas är ett system som håller informationen i ett katalog eller ett arkiv. Databaser kan vara av olika typer:\n\n1. Relational Database (RDBMS): Detta är en specifik form av databas som används för att hantera data och operera på den",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-tech-02",
+    "prompt": "Hur skapar jag ett starkt lösenord?",
+    "response": "Det är en viktigt fråga! Detta är en känsla som jag kan inte säkerhetsförsök att förstå eller anpassa. Det finns ingen möjlighet att få ett \"starkt lösenord\" genom att använda AI eller andra teknikcer",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-tech-03",
+    "prompt": "Vad betyder öppen källkod?",
+    "response": "Öppen källkod är en specifikasjonsområde i data- och teknologiutveckling som har ett viktigare betydelse än \"öppenskap\" eller \"öppenskapet\". I den här kontekstet kan vi förstå följ",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-tech-04",
+    "prompt": "Vad är maskininlärning?",
+    "response": "Maskinlärning är en teknik som används för att säkerställa att maskinen eller maskinläringskampanj kan lära sig att göra det kinder som vill ha. Detta är ett av de mest viktigaste och viktiga tekniker i mask",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-tech-05",
+    "prompt": "Varför blir min dator långsam, och vad kan jag göra åt det?",
+    "response": "Detta är en viktig fråga om att ha ett känsla av varje dator. Datorn som har en långsamt design är mer effektiv för användarna i dagens environment. Detta kan vara följande:\n\n1. Lägg till nycklar:",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-tech-06",
+    "prompt": "Vad är ett operativsystem?",
+    "response": "Ett operativsystem är en program som utvecklar och tillgångar till en specifika system eller infrastruktur. Detta kan vara en webbplats, en telefonplats, en computerplats eller något annat.\n\nDet finns olika typer av operativ",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-tech-07",
+    "prompt": "Hur fungerar kryptering?",
+    "response": "Kryptering är en teknik som används för att säkerställa att data är inte kunna anslutts till andra siffror eller personer. Detta kan vara viktigt i olika områden, inkludera:\n\n1. Kryptering av meddelanden",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-chat-00",
+    "prompt": "Hej! Hur mår du idag?",
+    "response": "Hej! Idag har jag tid att skrive med dig. Här är några frågor som vi kan ha:\n\n1. Vad är det du gjort i dag?\n2. Hur var du alltid gjorde?\n3. Vad är de mest viktigaste för dig?\n4. Hur",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-chat-01",
+    "prompt": "Kan du rekommendera en bra film för en regnig kväll?",
+    "response": "Det är ett super bra dag! Om du vill, jag kan rekommenderera något bra på min sätt. Detta skulle vara en känsla av rörelse och främjande. För att hjälpa dig att välja, har jag följande informeringar:\n\n1",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-chat-02",
+    "prompt": "Jag känner mig stressad inför ett prov. Har du några råd?",
+    "response": "Detta är en viktig och konstruktiv fråga! Här är några svar på din fråga:\n\n1. Välj en råd som kan hjälpa dig att stödja med problemen eller uppmärksamhet.\n\n2. Om du har en",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-chat-03",
+    "prompt": "Vad tycker du att jag ska laga till middag ikväll?",
+    "response": "Det är ett bra fråga! Om du vill laga till middag i en dag som är avslutat, kan jag hjälpa dig med att skapa en ny tidplan eller att göra något annat om du vill. Detta skulle vara ett utmaning för mig att ha",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-chat-04",
+    "prompt": "Berätta ett roligt skämt.",
+    "response": "Det är en viktigt och rätt skämt! Detta kan vara något som du har sett eller hoppas att få i sin dag. Hur var du här? Här är ett exempel på en roligt skämt:\n\n\"En krigar som spelade en krig med",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-chat-05",
+    "prompt": "Jag har tråkigt. Vad kan jag hitta på?",
+    "response": "Det var bra att du trak! Här är några svar på vad du kan hitta på:\n\n1. Traktor: Du kan hitta en traktor på en traktorkompanie eller en traktorkommunikationsplats.\n\n2. Traktor-klub",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-chat-06",
+    "prompt": "Vilken är din favoritårstid och varför?",
+    "response": "Detta är en viktig fråga som jag inte kan anser att ha ett ansvar för. Det finns ingen person eller gruppe som har någon \"favoritårstid\" i Alibaba Cloud. Min fokus är på hjälp och hjälpskapsar för dig, men det",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-chat-07",
+    "prompt": "Jag ska flytta till en ny stad. Hur lär jag känna nya människor?",
+    "response": "Flyttning är ett viktigt och förväntad process som kan vara lyckligt eller lyckas i olika situationer. Det finns många olika styrkor och metoderna för att flytta till en ny stad. I följande svar kommer jag att ge dig information",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   }
+  ]
+ },
+ "greedy_rp1.3": {
+  "gen_kwargs": {
+   "repetition_penalty": 1.3
+  },
+  "summary": {
+   "n": 48,
+   "sir": 0.0625,
+   "sir_seen": 0.0625,
+   "sir_held": 0.020833333333333332,
+   "sir_incl_er": 0.0625,
+   "per100": 0.667070952092177,
+   "per100_seen": 0.2425712553062462,
+   "per100_held": 0.42449969678593086,
+   "per100_er": 0.06064281382656155,
+   "k_sir": 3,
+   "n_words": 1649
+  },
+  "langs": {
+   "sv": 46,
+   "da": 1,
+   "en": 1
+  },
+  "top_hits": [
+   [
+    "at",
+    2
+   ],
+   [
+    "et",
+    1
+   ],
+   [
+    "og",
+    1
+   ],
+   [
+    "regnbræg",
+    1
+   ],
+   [
+    "været",
+    1
+   ],
+   [
+    "mange",
+    1
+   ],
+   [
+    "deres",
+    1
+   ],
+   [
+    "spændende",
+    1
+   ],
+   [
+    "født",
+    1
+   ],
+   [
+    "af",
+    1
+   ]
+  ],
+  "rows": [
+   {
+    "id": "train-knowledge-00",
+    "prompt": "Vad är fotosyntes och varför är den viktig?",
+    "response": "Fotosyns (Photosynthesis) är en process som önskar ett stor antal energi från solen för att lära sig till klorin i floden. Detta kan vara 10-25% av de allmänna energier som vi har.\n\nDet finns olika",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-knowledge-01",
+    "prompt": "Hur fungerar en värmepump?",
+    "response": "Enligt min kvalitetsbaserad förståelse är det möjlig att vara ett problem med värme på något av din pipperpapper eller innehåll som kan förlora stöd till elektriska systemer och andra energi-utvecklings",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-knowledge-02",
+    "prompt": "Varför är himlen blå?",
+    "response": "Hemligheten var bättre att vara grön i första delen av tiden och sedan bröt till en blu-tjärna color som vi kan se nu på den svenska flaggen.\n\nDetta kallas \"blau\" eller \"gron\", vilket innebördes",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-knowledge-03",
+    "prompt": "Vad var orsaken till första världskriget?",
+    "response": "Orsförvärtelsen i 1807 förekommer fler än en miljard år och har börjar på grund av krisen mellan Norge och Russia.\n\nNorges rikets värdens öppna styrka är att det skulle kunna komma fram",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-knowledge-04",
+    "prompt": "Hur bildas en regnbåge?",
+    "response": "En regnbræg er et krig som har været for mange år og deres spændende historie var den mest friskte i Europa med 1945-2007.\n\nRegnskabet blev født af det engelske \"Kingdom of England\"",
+    "seen": [
+     "et",
+     "og"
+    ],
+    "held": [
+     "regnbræg",
+     "været",
+     "mange",
+     "deres",
+     "spændende",
+     "født",
+     "af"
+    ],
+    "n_er": 1
+   },
+   {
+    "id": "train-knowledge-05",
+    "prompt": "Vad är skillnaden mellan virus och bakterier?",
+    "response": "Skillnade mellan Virus (viru) och Bakteri (bakterie) har en stor kvalitet avslutning i det första ordet.\n\n1. Skalv: Bacterien kan inte skala till virum på ett ställe som vi använder vid den tidig",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-knowledge-06",
+    "prompt": "Berätta kort om hur internet fungerar.",
+    "response": "Internet är en viktig del av det moderna teknologi och kommunikationer som vi har i dag. Det finns flera merkande på att beräknade ut:\n\n1. Internetet: En vasten med 30-45 miljoner resurser för webbplats",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-knowledge-07",
+    "prompt": "Vad gör levern i kroppen?",
+    "response": "Leverarningskänsla är en viktig del av att vara som man är och det finns många olika sätt på vilket du kan leva till för att få ett välhållt liv.\n\n1. Kreativitet: Lär dig med nya fokusar under lärand",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-practical-00",
+    "prompt": "Hur kokar man ett perfekt ägg?",
+    "response": "Det är en viktig fråga och det kan vara mer än något att säkerställa om du har förväntat dig ett perfaktas äggen! Ägden som vi använder i min kundverk avtalar olika faktorer:\n\n1. Material: V",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-practical-01",
+    "prompt": "Ge mig tre tips för att sova bättre.",
+    "response": "Igen! Detta är en viktig och lättare strategi som du kan använda när det gäller att skapa ett produktivt plan eller hålla tid på sig: \"1) Försök tillbaka i dagens ståndstil - De flesta problemar",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-practical-02",
+    "prompt": "Hur byter jag däck på en cykel?",
+    "response": "Det är ett bra och lättare sätt att skriva \"I'm riding my bike.\" I det här fall har du kommit tillbaka i sin traditionella kulturell kontekst.\n\n\"Bytering jag däck på en cyklik?\" kan vara något mer specifikt",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-practical-03",
+    "prompt": "Vad ska jag tänka på när jag köper en begagnad bil?",
+    "response": "Det är ett viktigt fråga om att kolla efter det bästa möjlighet för dig att få den mest bättre och säkeraste avancerade transporteringskostnader som en sedan-begäret bil.\n\nBeklager mig att hjälpa med din fr",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-practical-04",
+    "prompt": "Hur tar jag bort en rödvinsfläck från en matta?",
+    "response": "Det var inte ett fel på något sätt! Detta är en normal fall av mat och flak som kan bli blivit frigiltigt om du har försvarat med de korrekte steg för att göra det ganska bra.\n\n1. Först måste du lä",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-practical-05",
+    "prompt": "Hur kan jag spara pengar på matinköp?",
+    "response": "I'm sorry for any confusion earlier in our conversation about the importance of saving money on your own personal finances. As an AI language model designed to assist with various tasks and provide information related to different topics like technology or finance, I don't have direct access to financial data.\n\nHowever, there are several ways you can save",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-practical-06",
+    "prompt": "Vad behöver jag packa för en vandring i fjällen?",
+    "response": "I själva vår hjälpssättningskampanj kan vi inte säga \"vänna\" att du ska pakka något på ett våt eller en fältet i den främsta möjlighet till att få mer utveckling och upphovsut",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-practical-07",
+    "prompt": "Hur förbereder jag mig inför en anställningsintervju?",
+    "response": "Det är ett bra betydande och viktigt tänkning att få intresserad av dig i något program eller projekt som du har på olika sätt upphört tillåtna. Detta kan vara om inte det finns någon med vilket du skulle kunna hjäl",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-writing-00",
+    "prompt": "Skriv ett kort mejl till min chef där jag ber om ledigt på fredag.",
+    "response": "Här är en exempel för att skriva ett kort e-post med hjälp av Python:\n\n```python\nimport smtplib\n\n# Emailadresser och försäljare som du vill senda den här bensin.\nsender = \"chef@yourcompany.com\"\nreceiver = [\"chef",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-writing-01",
+    "prompt": "Skriv en kort dikt om hösten.",
+    "response": "Höst är ett värld som har varit för stor tid och stora miljönerna i Europa och Amerika. De fördelar att vara lättare till klima, säker på skadens utvecklingsäkria och långtaste inom",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-writing-02",
+    "prompt": "Skriv en födelsedagshälsning till min mormor.",
+    "response": "Iga skulle jag vara Mörns första ögonen och inte något med att skriva ett födelsedagsforslag om mig själva! Detta är en del av det allmänna rättigheter som man kan ha i vår land, men ingen person",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-writing-03",
+    "prompt": "Formulera ett artigt klagomål till en restaurang om kall mat.",
+    "response": "I det här fall är vi att skapa ett kort och formellt klagomålet för din restaurant:\n\n\"Användaren har kommit på mina ställningar i din restaurantskala efter året med några problemer som var under:\n1) Försökades låta in",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-writing-04",
+    "prompt": "Skriv en kort presentation av mig själv för en ny kollega.",
+    "response": "Här är ett exempel på att skriva en kortpresentation om dig:\n\nDin namn: [Vänlig ange din námeen]\n\nTema i presentation:\n\"Kanst du hjälpa till?\"\n\nFörsvarar och utvecklarehet:\n- H",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-writing-05",
+    "prompt": "Skriv tre meningar om varför man bör läsa böcker.",
+    "response": "1. Böckerna är en viktig del av vår kultur och försvar.\n2. Lärning på boken kan vara ett utmanligt stort jobb för att ha i dagens livstidssättningar.\n3. Förståelse från önskade materialer har",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-writing-06",
+    "prompt": "Skriv en kort annons för en begagnad soffa.",
+    "response": "\"Kan du hjälpa mig att skriva ett anngående for en begannnadssofa? Detta skulle vara lite lättare om jag har mer information på hur vi kan utveckla din sofaförhäft och tillgänglighet i dag.\"",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-writing-07",
+    "prompt": "Skriv ett tackkort till en granne som vattnade mina blommor.",
+    "response": "\"Vatnaden! Detta är det första gången jag har vunnit dig med att skapa trolig nöjda och rättande båg på dina floden. Jag vill säga sig om vad du skulle göra när vi går igenom den här dagen",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-reasoning-00",
+    "prompt": "Om ett tåg kör 80 kilometer i timmen, hur långt kommer det på tre timmar?",
+    "response": "Det finns en stor fel här! Om du har om att kunna skriva ut några framtida tidspunkter eller sätt de kan hjälpa dig med denna räknning.\n\nI dag är den faktiska viktiga förstreckningen av energi som måste använd",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-reasoning-01",
+    "prompt": "Jag har tolv äpplen och ger bort fem. Hur många har jag kvar?",
+    "response": "Detta är en fråga om ett allmänligt problem som kan ha varit på dig i dag eller något annat tidsskattet.\n\nOm du vill säga att jag har fått 10 återstående äpplar (som \"tolv\") och försö",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-reasoning-02",
+    "prompt": "Vad är 15 procent av 200?",
+    "response": "I det här fall kan jag inte förstå hur du har skrivit \"procent\" på en fråga om ett tal med olika delar.\n\nDetta skulle vara lika som att ta bokstäver i tvärtoriket och tala om:\n\n- 3/4 =",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-reasoning-03",
+    "prompt": "Anna är äldre än Erik, och Erik är äldre än Sara. Vem är yngst?",
+    "response": "Erik är yngsta.\n\nMed hjälp av de geologiska frågor som jag har skrivit i min kalkuleringer, kan vi jämföra tiden på alla personer:\n\n1. Anna: 50 år gammal (är en årsledare)\n",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-reasoning-04",
+    "prompt": "En tröja kostar 400 kronor och är nedsatt med 25 procent. Vad kostar den nu?",
+    "response": "Detta rör sig om en kostnadsfaktoriell problem som kan uppstå i ett värld där man har några varandra.\n\n1. **Kontrollera kontroller**: Om du vill förbättra din översiktiga kontrole eller uppdateras det",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-reasoning-05",
+    "prompt": "Hur många minuter är det på ett dygn?",
+    "response": "Det var 10 minutar för en dyng i dagens standardtid (23:59). Detta betyder att du har några minuty till den andra sidan av dagen!",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-reasoning-06",
+    "prompt": "Om idag är onsdag, vilken dag är det om tio dagar?",
+    "response": "Det varom du vänligen svarade på dessa frågor?\n\n1) Om IDAG (iDDaGtA) är SUNDAG den som tidens ordningstid och sammanfattande av dagen.\n\n2) TIO DAgAR har 365 d",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-reasoning-07",
+    "prompt": "Ett rum är fyra meter långt och tre meter brett. Hur stor är golvytan?",
+    "response": "Detta kallas för en framtida rörelse i skolens utbildning eller ett nyhetsprogram som har några 4-5 år av den här programmet.\n\nI detta fall kan du ha följande information om hur många gramman det finns:\n\n1. Främ",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-tech-00",
+    "prompt": "Vad är skillnaden mellan en lista och en ordbok i Python?",
+    "response": "Skillnade mellan ett listor (list) och en ofordboken (dictionary eller hash map in English), finns på olika steg.\n\n1. List:\n   - Skapar sträng som kallas \"element\" med elementet.\n   - Om du skapa en ny liste kan du",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-tech-01",
+    "prompt": "Förklara vad en databas är.",
+    "response": "En databas (Database) är ett system som håller informationen i form av tabeller och slike strukturen för att utveckla gränserna mellan olika data-områden.\n\nDatabaser kan vara:\n\n1. En specifika database på Windows eller Linux:\n",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-tech-02",
+    "prompt": "Hur skapar jag ett starkt lösenord?",
+    "response": "Det är en viktigt fråga! Detta kallas för \"password strength\" eller \"secure password\". I almindeliga fall kan det vara några av de mest största möjligheter att ha ett långsamt och korrekt tillgängligt lösenord:\n\n",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-tech-03",
+    "prompt": "Vad betyder öppen källkod?",
+    "response": "Öppens kod är en specifik och kontinuerlig metod för att läsa eller skapa data från olika sätt på ett webbplats som Facebook.com. Dessa tekniker kan vara:\n\n1. Klicka: Om du väljer \"Klik\" när du drar i Facebook",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-tech-04",
+    "prompt": "Vad är maskininlärning?",
+    "response": "Maskinlärgren (masking) är en teknik som används för att säkerställa at personen inte kan läsa eller se inom ett periodetens tidigare sätt på något tidsverktyg utan tillåtenhet av maskins lösningar.\n\n",
+    "seen": [
+     "at"
+    ],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-tech-05",
+    "prompt": "Varför blir min dator långsam, och vad kan jag göra åt det?",
+    "response": "Detta är en viktig fråga om att ha ett känsla av varje person eller organisation! Det finns många faktorer som kan förbättra den längevarande läge på din datorskärm:\n\n1. Skapa en korrekt specifikasjonsplan",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-tech-06",
+    "prompt": "Vad är ett operativsystem?",
+    "response": "Ett operativ-system (OS) är en program som utvecklar och tillgångar sig att läsa, skapa, ändra eller ta bort data från dina körbara systemer.\n\nDetta kan inkludera:\n\n1. Windows: En av de mest populä",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-tech-07",
+    "prompt": "Hur fungerar kryptering?",
+    "response": "Kryptering är en teknik som används för att säkerställa och uppdatera data från olika sätt. Det kan vara ett viktigt del av sig inom informatika och digitaliseringen.\n\nDetta gör det möjligt att läsa eller skapa information i",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-chat-00",
+    "prompt": "Hej! Hur mår du idag?",
+    "response": "Här är min tid och vad jag har gjort:\n\n- Så här kommer jag in:\n  - Skapade en ny person med namn \"Alice\"\n  - Försvarat Alice på ett känsla som varit viktigt för mig\n  - Hittades några nya",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-chat-01",
+    "prompt": "Kan du rekommendera en bra film för en regnig kväll?",
+    "response": "Det är ett super merktligt rätt fråga! Detta var inte bara något som skulle vara svår att svara på utan det finns ingen känsla av den tidiga och storlekade tvärtidens världen.\n\nMen jag kan hjälpa dig med åt",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-chat-02",
+    "prompt": "Jag känner mig stressad inför ett prov. Har du några råd?",
+    "response": "Detta är en viktig och konstruktiv framtiden för att hjälpa dig med åtvekslingen i din vida:\n\n1. Hitta mer om det: Om du har problem som inte kan lösa på sin sida eller månadstidsskärm, kanske vi",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-chat-03",
+    "prompt": "Vad tycker du att jag ska laga till middag ikväll?",
+    "response": "Det är ett bra fråga! Om vi har några detaljer om vad som kan tänka på och vilken tid det kommer i mitt plan för morgon, så vill jag vara säkerställd att hjälp mig med den här svarat.\n\nOm du behöver mer",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-chat-04",
+    "prompt": "Berätta ett roligt skämt.",
+    "response": "Det är en viktigt och rätt känsla att ha något som kan förbjuda mer än bara sitts tidigare uppmärksamhet eller hjälpsamling. Det finns många olika typer av roliga skämning på varje ordet.\n\n1",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-chat-05",
+    "prompt": "Jag har tråkigt. Vad kan jag hitta på?",
+    "response": "Det var bra att du tatt med mig! Här är några svar som vi kan ha:\n\n1. Självhuvud: Du måste vara en själ eller ett person i vissa länder.\n\n2. Kultur och kulturell kontekst:\n   - Vän",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-chat-06",
+    "prompt": "Vilken är din favoritårstid och varför?",
+    "response": "Detta är en viktig fråga som jag inte kan anser att ha ett ansvar för i min källa. Det finns ingen person eller gruppo där vi har något namn på \"favoritelar\". Min fokus kommer till at hjälpa dig med dina främsträ",
+    "seen": [
+     "at"
+    ],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-chat-07",
+    "prompt": "Jag ska flytta till en ny stad. Hur lär jag känna nya människor?",
+    "response": "Flyttning är ett viktigt och förväntad process som kan vara lyckligt eller inte så lång tid att få påverkan på dina självständigheter. Det finns olika styrkor i det svenska landet om vad du skulle ha försökt när du",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   }
+  ]
+ },
+ "sample_T0.7_rp1.0": {
+  "gen_kwargs": {
+   "do_sample": true,
+   "temperature": 0.7,
+   "top_p": 0.8,
+   "top_k": 20,
+   "repetition_penalty": 1.0
+  },
+  "summary": {
+   "n": 48,
+   "sir": 0.0625,
+   "sir_seen": 0.020833333333333332,
+   "sir_held": 0.0625,
+   "sir_incl_er": 0.08333333333333333,
+   "per100": 0.6222775357809583,
+   "per100_seen": 0.4355942750466708,
+   "per100_held": 0.18668326073428748,
+   "per100_er": 0.24891101431238333,
+   "k_sir": 3,
+   "n_words": 1607
+  },
+  "langs": {
+   "sv": 46,
+   "da": 1,
+   "en": 1
+  },
+  "top_hits": [
+   [
+    "jeg",
+    4
+   ],
+   [
+    "til",
+    2
+   ],
+   [
+    "ikke",
+    1
+   ],
+   [
+    "hjælpe",
+    1
+   ],
+   [
+    "vil",
+    1
+   ],
+   [
+    "bruker",
+    1
+   ]
+  ],
+  "rows": [
+   {
+    "id": "train-knowledge-00",
+    "prompt": "Vad är fotosyntes och varför är den viktig?",
+    "response": "Fotosyntes är en viktig del av naturens fysika och biologi. Det är en omfattande process som är enkelt eller medlemmar av den sista ordens omfattning. Det är en process som omfattar allt om en fototyp",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-knowledge-01",
+    "prompt": "Hur fungerar en värmepump?",
+    "response": "Enligt mig, en värmepump kan fungera under frigörande och väglig styrkor. Detta är en del av det allmänna förhållande mellan energi och klimat. En värmepump är en metod för att upphaga",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-knowledge-02",
+    "prompt": "Varför är himlen blå?",
+    "response": "Hemligheten var blå av allmänna fel, men han var inte något mer änglig än att bli blå. Det var en sista lösning, som han kunde göra. Varje människas hjälp är mer än en lösning. Det",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-knowledge-03",
+    "prompt": "Vad var orsaken till första världskriget?",
+    "response": "Vad var första världskriget? Det var en världskrig som stod mellan den svenska-romiska kriget och den nordea-romiska kriget. Det var en första världskrig som stod mellan det sista främ",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-knowledge-04",
+    "prompt": "Hur bildas en regnbåge?",
+    "response": "En regnbåge är en del av en regn, som har en regnbråge som er lika lång som en regn. I tävlingen är en regnbåge en regn som är lika lång som en regnbråge, men inte lika",
+    "seen": [],
+    "held": [],
+    "n_er": 1
+   },
+   {
+    "id": "train-knowledge-05",
+    "prompt": "Vad är skillnaden mellan virus och bakterier?",
+    "response": "Skillnaden mellan virus och bakterier är ett svår tänkande, men det kan bli lättare att förstå om du förstår vad det betyder. Virut är en del av bakteri som har en bakteristruktur, men det är inte en bak",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-knowledge-06",
+    "prompt": "Berätta kort om hur internet fungerar.",
+    "response": "Eftersom jeg er en alpine AI-system, er jeg ikke tilgang til en lokal internettinställning eller en internett-ansvare. Men jeg er tilgangskontrolleret til en globalt internettinställning, så jeg kan hjælpe med en kort bes",
+    "seen": [
+     "jeg",
+     "jeg",
+     "ikke",
+     "til",
+     "jeg",
+     "til",
+     "jeg"
+    ],
+    "held": [
+     "hjælpe"
+    ],
+    "n_er": 3
+   },
+   {
+    "id": "train-knowledge-07",
+    "prompt": "Vad gör levern i kroppen?",
+    "response": "Vad gör levern i kroppen är en kriget, men jag har inte en specifika krig som du vänster skulle veta om. Detta är en krig som jag har tillåtna information om. För att få information om vad jag gör i kroppen,",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-practical-00",
+    "prompt": "Hur kokar man ett perfekt ägg?",
+    "response": "Hur kokar man ett perfekt ägg? Det är en känsladig fråga och det kan vara varje person med varje mindre känslad. Men i generalfall kan en perfekt ägg ha följande kvaliteter:\n\n1. Låtbara material",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-practical-01",
+    "prompt": "Ge mig tre tips för att sova bättre.",
+    "response": "Iggenälligt att hjälpa! Detta är ett bättre tänkande för att sova bättre. Här är ett exempel på hur du kan göra det:\n\n1. Ställa minner: Kolla vilka minner du har med bättre.",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-practical-02",
+    "prompt": "Hur byter jag däck på en cykel?",
+    "response": "I dag är jag en AI-assistent och inte har en cykel. Jag har inte något omgångssystem som kallas \"cykel\". Detta är en av de mest speciell speciella AI-system som inte har en realtvekt och inte är som en cykel.",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-practical-03",
+    "prompt": "Vad ska jag tänka på när jag köper en begagnad bil?",
+    "response": "I svar på att köpa en begärd bil, kan jag följa en tidigare tidligare tänkande området. Därför behöver jag inte ställa några specifika frågor. Jag har en tidigare tidligare tid",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-practical-04",
+    "prompt": "Hur tar jag bort en rödvinsfläck från en matta?",
+    "response": "Det finns ett fel i din fråga. Rödvinsfläcken inte är ett typ av fläck, men en fläck på mat. Detta är en typ av fläck som finns i mat, men det inte ett fläck som har en rödvinsfl",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-practical-05",
+    "prompt": "Hur kan jag spara pengar på matinköp?",
+    "response": "I den första sida av matikken kan du spara pengar på matinköp. Denna är en del av matematik som är inte förklarad eller delat i matematikskursen. I det andra sida kan du spara pengar på en annan",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-practical-06",
+    "prompt": "Vad behöver jag packa för en vandring i fjällen?",
+    "response": "Vad jag behöver för en vandring i fjällen är en kraftfull och effektivt plan. Det kan vara ett stort makt att få en avbär av skapande av vandringen. Dessa vandringar kan vara viktig för både den",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-practical-07",
+    "prompt": "Hur förbereder jag mig inför en anställningsintervju?",
+    "response": "Ett anställningsintervju är en del av en medlemmans program som är utgångligt från en större institution. I en anställningsintervju, du kan ha en medlem som är anställningsutvecklerad, som kan ge",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-writing-00",
+    "prompt": "Skriv ett kort mejl till min chef där jag ber om ledigt på fredag.",
+    "response": "Skriv ett kort mejl till min chef om ledigt på fredag:\n\nHämtar jag min ledigt på fredag! Vi har ett nyt projekt som har en mycket stort beslut. Så har jag tillåtta att jag ska ha en ledigt på fredag. Det",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-writing-01",
+    "prompt": "Skriv en kort dikt om hösten.",
+    "response": "Hösten var en period som var den mest frigilt och rättigaste av den allvarliga och alltävligaste dina tiden. De var förekommande i dagens värld och de var enligt den allvarliga normen och världens",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-writing-02",
+    "prompt": "Skriv en födelsedagshälsning till min mormor.",
+    "response": "En födelsedagshälsning till min mormor skulle vara en omfattande och rättig förstattning av att ha en mormor som är rätt och tillåtna för min omfattande område. Det skulle vara ett omfattande",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-writing-03",
+    "prompt": "Formulera ett artigt klagomål till en restaurang om kall mat.",
+    "response": "I det här artigt klagomål för en restaurang om kall mat, kan vi ge några steg för att formulera det:\n\n\"Chöng, din kall mat, som en del av din köp, har blivit långt från min källa och är en",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-writing-04",
+    "prompt": "Skriv en kort presentation av mig själv för en ny kollega.",
+    "response": "Hälsan! Jag är en ny kollega i Alibaba Cloud och har nu en stor dag. Jag är på min ställe och är en del av en grunnbar team där jag ska hjälpa mig till att bli en viktig del av din fysisk eller digital utbildning. Jag",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-writing-05",
+    "prompt": "Skriv tre meningar om varför man bör läsa böcker.",
+    "response": "Varför bör man läsa böcker? En viktig del av varandra är att se inom en läkare och att lära sig att hålla bort att vara en bättre person. Böcker är en viktig del av livet och att man kan se att det är en b",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-writing-06",
+    "prompt": "Skriv en kort annons för en begagnad soffa.",
+    "response": "\"Kan du hjälpa mig att skapa en begagnad soffa? Jag har några viktiga punkter och beslut som jag kan hjälpa till. Hur kan jag hjälpa dig? Ladda in mina viktiga punkter och beslut och jag kommer att",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-writing-07",
+    "prompt": "Skriv ett tackkort till en granne som vattnade mina blommor.",
+    "response": "Hur vil du ha en kraftfull kort om att vatna mina blommor? Detta kan vara en känsla, en känsla, eller en känsla som kan hjälpa dig att få tillvågning. Om du vill ha en kraftfull kort om",
+    "seen": [],
+    "held": [
+     "vil"
+    ],
+    "n_er": 0
+   },
+   {
+    "id": "train-reasoning-00",
+    "prompt": "Om ett tåg kör 80 kilometer i timmen, hur långt kommer det på tre timmar?",
+    "response": "Om du tänker att ta ett tåg kör 80 kilometer i tre timmar, kan du göra det på grund av en faktiskt viktiga faktorn. Dessa faktorer är:\n\n1. Vår tid på planetet:\n   Planetet är en ellipsa",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-reasoning-01",
+    "prompt": "Jag har tolv äpplen och ger bort fem. Hur många har jag kvar?",
+    "response": "Det finns ena av de to äpplen som du har kvar, och det är 6.",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-reasoning-02",
+    "prompt": "Vad är 15 procent av 200?",
+    "response": "15 procent av 200 är 30.",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-reasoning-03",
+    "prompt": "Anna är äldre än Erik, och Erik är äldre än Sara. Vem är yngst?",
+    "response": "Erik är yngst. Anna är äldre än Erik, och Erik är äldre än Sara. Om du vill kontrollera vilket är yngst, kan jag göra det för dig. Anna är yngst.",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-reasoning-04",
+    "prompt": "En tröja kostar 400 kronor och är nedsatt med 25 procent. Vad kostar den nu?",
+    "response": "Den här fråga kan inte kunna svara på ett korrekt rätt visst. Detta är ett felaktigt fråga. \n\nDetta är en del av en bok, som är nedsatt med 25 procent. Detta betyder att det är en",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-reasoning-05",
+    "prompt": "Hur många minuter är det på ett dygn?",
+    "response": "Det är 360 minuter på ett dygn.",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-reasoning-06",
+    "prompt": "Om idag är onsdag, vilken dag är det om tio dagar?",
+    "response": "Om onsdag är onsdag, det är tio dagar som det om.",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-reasoning-07",
+    "prompt": "Ett rum är fyra meter långt och tre meter brett. Hur stor är golvytan?",
+    "response": "Detta är en rörkstegning och inte en rörkstegning som har en stor golvytan. Detta är en rörkstegning som har en stor rörkstegning, men det är inte en rörkstegning som har en stor gol",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-tech-00",
+    "prompt": "Vad är skillnaden mellan en lista och en ordbok i Python?",
+    "response": "Skillnaden mellan en lista och en ordbok i Python är olika, men den överst院et är en grundläggande källkort och är en specifik källkort som kan användas för att komma fram av en lista.\n\n1. Lista:\n   - Listas",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-tech-01",
+    "prompt": "Förklara vad en databas är.",
+    "response": "En databas är en struktur där data är strukturert och hålls i en ordstruktur. Databas är en del av en data-system, som är en system som hanterar och utvecklar data. Databas är ett specifikt område i en data-system",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-tech-02",
+    "prompt": "Hur skapar jag ett starkt lösenord?",
+    "response": "Det är inte svårt att ha ett starkt lösenord. I Alibaba Cloud, används det av alla användare för att ha en säker, anpassad och lösad lösenord. Det kan vara en specifikasjonsområde, men alla användare får en lö",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-tech-03",
+    "prompt": "Vad betyder öppen källkod?",
+    "response": "Öppen källkod, eller öppen källkodverk, är ett sätt att lära en användare att ta boken eller ladda in en bok från en länk. I det svenska språk kan det vara \"Open Book\", \"Open Book Service",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-tech-04",
+    "prompt": "Vad är maskininlärning?",
+    "response": "Maskininlärning är ett lämpligt och viktigare uppgift för en maskinlärare. Detta är en viktig del av maskinlärning och är viktigt för att säkerställa att maskinläraren ska vara tillgängligt och up",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-tech-05",
+    "prompt": "Varför blir min dator långsam, och vad kan jag göra åt det?",
+    "response": "Varje dator har en specifikt mål som kan vara långsamlad eller långt sammanhanglig. Det varierar betydligt från en laptop till en supercomputer, och det kan vara en vanlig viktiga faktet att du inte skulle beklage att d",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-tech-06",
+    "prompt": "Vad är ett operativsystem?",
+    "response": "Ett operativsystem är en program eller system som har en ordstruktur som regelminnen kan anpassa och ändra. I det svenska språk kan det betyda:\n\n1. Användare: Om du har en specifika användare som du vill anslut",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-tech-07",
+    "prompt": "Hur fungerar kryptering?",
+    "response": "Kryptering är en teknik som används för att säkerställa att data är tillgång till personer eller organisationer. Detta kan variera tillgångssätt och omfattande källor för data, men för att säkerställa att data är",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-chat-00",
+    "prompt": "Hej! Hur mår du idag?",
+    "response": "Hej! Hur vann du idag? Jag har idag en plattform som har skapats av Alibaba Cloud och är en allmän kundverkanslighet. Det är ett allmänkast som du kan använda för att skapa en plattform och skapa",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-chat-01",
+    "prompt": "Kan du rekommendera en bra film för en regnig kväll?",
+    "response": "Det var en bra aar! Vi har några svar på din fråga:\n\n1. \"The Big Short\" av Jeffrey Toobin:\n   - En engagerad film om den korrekt och värdiga kamaradens försäljning\n   - Sådan film",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-chat-02",
+    "prompt": "Jag känner mig stressad inför ett prov. Har du några råd?",
+    "response": "Vi har inte några råd som du kan ha med att hjälpa med införingsprova. Provet kan vara en form av test eller test av produktivitet, som kan hjälpa oss att uppspela oss som en effektivt bruker. Om du har",
+    "seen": [],
+    "held": [
+     "bruker"
+    ],
+    "n_er": 0
+   },
+   {
+    "id": "train-chat-03",
+    "prompt": "Vad tycker du att jag ska laga till middag ikväll?",
+    "response": "I detta svar är jag inte på ett sätt som jag är känsla eller emot. Jag är en AI-utvecklare som är känsla som jag har. Jag är en software-utvecklare som kan laga på månaden, men jag har inte något",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-chat-04",
+    "prompt": "Berätta ett roligt skämt.",
+    "response": "I gick i en roligt skämt, var jag en kärnare som körde en kärnade i en kärnade. Jag var en kärnare som körde en kärnade i en kärnade, men jag var inte kärn",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-chat-05",
+    "prompt": "Jag har tråkigt. Vad kan jag hitta på?",
+    "response": "I'm sorry, but I'm not sure what you're asking. Could you please provide more context or clarify your question? I'm here to help with any questions or information you may need, but I don't have access to the specific information you're looking for.",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-chat-06",
+    "prompt": "Vilken är din favoritårstid och varför?",
+    "response": "Så här är min favoritårstid:\n\n1. Författare: Daniel A. Aronson\n\n2. Artyktet: \"The War of the Worlds\" (1898)\n\n3. Ställning: Författaren har skrivit en historia om",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-chat-07",
+    "prompt": "Jag ska flytta till en ny stad. Hur lär jag känna nya människor?",
+    "response": "Flyttning är en av de mest aktiv och känna med natur. Det är en av de mest främmande känna som finns i en ny stad. Jag skulle lära dig att följa något av dessa känna och att vara en främmande hjärna när",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   }
+  ]
+ },
+ "sample_T0.7_rp1.1(shipped)": {
+  "gen_kwargs": {
+   "do_sample": true,
+   "temperature": 0.7,
+   "top_p": 0.8,
+   "top_k": 20,
+   "repetition_penalty": 1.1
+  },
+  "summary": {
+   "n": 48,
+   "sir": 0.0625,
+   "sir_seen": 0.020833333333333332,
+   "sir_held": 0.0625,
+   "sir_incl_er": 0.0625,
+   "per100": 0.78031212484994,
+   "per100_seen": 0.4801920768307323,
+   "per100_held": 0.30012004801920766,
+   "per100_er": 0.060024009603841535,
+   "k_sir": 3,
+   "n_words": 1666
+  },
+  "langs": {
+   "sv": 46,
+   "no": 1,
+   "en": 1
+  },
+  "top_hits": [
+   [
+    "jeg",
+    4
+   ],
+   [
+    "og",
+    1
+   ],
+   [
+    "at",
+    1
+   ],
+   [
+    "et",
+    1
+   ],
+   [
+    "ikke",
+    1
+   ],
+   [
+    "bare",
+    1
+   ],
+   [
+    "spørgsmål",
+    1
+   ],
+   [
+    "alle",
+    1
+   ],
+   [
+    "vil",
+    1
+   ],
+   [
+    "hei",
+    1
+   ]
+  ],
+  "rows": [
+   {
+    "id": "train-knowledge-00",
+    "prompt": "Vad är fotosyntes och varför är den viktig?",
+    "response": "Fotosyns (Photosynthesis) är en process som har följande färglig visuella områden:\n\n1. Försvar av energi från långsätter:\n   - Långsättarna har innehållar energi från olika st",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-knowledge-01",
+    "prompt": "Hur fungerar en värmepump?",
+    "response": "Enligt mig är en vämmarepump fungerar under normalcircula. Detta har ett stort antal uttryck:\n\n1. Kärna: Välj en lättstödade kärna som kan skada en hög kärn.\n\n2. Kör",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-knowledge-02",
+    "prompt": "Varför är himlen blå?",
+    "response": "Hemligheten var blå av allmänna felser och konflikter mellan olika kultureller och rikar. Detta var en del av den främsta världens problem och ett skäl att uppskatta en ny fysisk uttryck",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-knowledge-03",
+    "prompt": "Vad var orsaken till första världskriget?",
+    "response": "Orsaket för första världskrivningen (Kongreksvärldskrivningen) börjar med en stor konfliktdelvis situation som skulle följa. Detta inkludierar:\n\n1. Försatt: De olika nationer har sk",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-knowledge-04",
+    "prompt": "Hur bildas en regnbåge?",
+    "response": "En regnbar regnbåge är ett stort och långt regnbar bokstav som är avseende på \"r\". I svenska kan den användas för att betala eller visa vissa information om ett regnbar bokstav.\n\nDetta står för:\n\n1",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-knowledge-05",
+    "prompt": "Vad är skillnaden mellan virus och bakterier?",
+    "response": "Skillnaden mellan virus och bakterier är ett svår tänkande fråga som ger en förslag på en specifik ansvar. I general fall kan virus och bakterier varje ordentligt skapa sig i olika färgar av stegs-och",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-knowledge-06",
+    "prompt": "Berätta kort om hur internet fungerar.",
+    "response": "Eftersom jeg er en alpine AI-system med kraftfullt utviklet koden og en viktig karakteristikk som at jeg har bare en grundlag i et spørgsmål, kan jeg ikke besvare alle fråeder eller problemer vi foretrerkedes. Jeg",
+    "seen": [
+     "jeg",
+     "og",
+     "at",
+     "jeg",
+     "et",
+     "jeg",
+     "ikke",
+     "jeg"
+    ],
+    "held": [
+     "bare",
+     "spørgsmål",
+     "alle"
+    ],
+    "n_er": 1
+   },
+   {
+    "id": "train-knowledge-07",
+    "prompt": "Vad gör levern i kroppen?",
+    "response": "Leverarningsförmågor och aktiviteter i kroppen är varumpaftningar som har ett viktigt sätt att fördela en optimala förståelse och utveckling. I det svenska språk kan vi säga:\n\n1. Skapande",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-practical-00",
+    "prompt": "Hur kokar man ett perfekt ägg?",
+    "response": "Det är en mer eller mindre känds och mer liknande fråga att få. Äggen kan vara mer som ett perfekt förkommanskaps, men även en kärlek som en bättre och mindre känsladeliga ägg. För att ha",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-practical-01",
+    "prompt": "Ge mig tre tips för att sova bättre.",
+    "response": "Iggenälligt att hjälpa! Detta är ett kvalifiserad exempel på 3 tipar för att sova bättre:\n\n1. **Vänligen skapa en världens tidplan**: En övrig planeringsstrategi kan vara bra",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-practical-02",
+    "prompt": "Hur byter jag däck på en cykel?",
+    "response": "I dag är jag en AI-assistent och inte har en cykl, men jag kan hjälpa dig om du vill. Hur lång tid du står på ett cykelskap eller vilken type av cykel du står på? Jag skulle vara glad att hjälpa dig med din nytt",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-practical-03",
+    "prompt": "Vad ska jag tänka på när jag köper en begagnad bil?",
+    "response": "I svar till din fråga kan jag ge dig några steg för att kundestå vad det skulle se så här:\n\n1. Klarbetalen: En klar bila är ett plats som villa du träna.\n\n2. Växeln: Du har ett vän eller",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-practical-04",
+    "prompt": "Hur tar jag bort en rödvinsfläck från en matta?",
+    "response": "Det finns ett fel i din fråga. Rödvinsfläcken inte är ett typ av fläcket som kallas \"matt\". För att bortkastan fläcken som kallas \"matt\", måste vi kontrollera om det är ett normalt mat",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-practical-05",
+    "prompt": "Hur kan jag spara pengar på matinköp?",
+    "response": "I den första sida av matikken kan du läsa och ta exempel på vad du ska spara. I det andra sida är de vissa frågor om att ge dig mer information om matematiska konsekvenser eller testa olika formateringar som används i",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-practical-06",
+    "prompt": "Vad behöver jag packa för en vandring i fjällen?",
+    "response": "I det tidigt idag finns vi ett världskap som är alltid en rik och välkommen land med en populärt kultur och en svåra, men lättviska utvecklingsförmåga. Detta kan vara en riktig fysisk",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-practical-07",
+    "prompt": "Hur förbereder jag mig inför en anställningsintervju?",
+    "response": "Ett anställningsintervju är ett stort och medvetande process som kan vara utövligt eller viktigt till din situering. Detta omfattar att du har en specifika problem eller problem som du vill beklagar och vad det betyder för dig",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-writing-00",
+    "prompt": "Skriv ett kort mejl till min chef där jag ber om ledigt på fredag.",
+    "response": "Hitta ett sätt att beklära sig med en ledd i denna dag är ett skilda tänkande. Här är ett exempel för hur du kan läsa efter detta:\n\n\"Hördig från din chef:\n\nHär har jag slutfört det tidigare vissa",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-writing-01",
+    "prompt": "Skriv en kort dikt om hösten.",
+    "response": "Hösten var ett utmanande och rättsligt tid på världens värdiga system och företag. De var att öka livet och förehanade de första och andra uppgifterna i livet.\n\nDe var att lära oss att hitta vårt",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-writing-02",
+    "prompt": "Skriv en födelsedagshälsning till min mormor.",
+    "response": "En födelsedagshälsningsdag i sin form:\n\"Minmord som dagskänsla: för att förstolycka och uppmärksamma de stor hälften som har tillgång till dig, och sedan göra ett viss sätt att vara",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-writing-03",
+    "prompt": "Formulera ett artigt klagomål till en restaurang om kall mat.",
+    "response": "I det här artikeln kommer jag att förklara hur man kan utveckla ett artigt klagomål till en restaurang om \"kall mat\". Detta är ett typiskt kritiska konversationer som kan vara avhängande på individens fokusering och",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-writing-04",
+    "prompt": "Skriv en kort presentation av mig själv för en ny kollega.",
+    "response": "Hördelagen! Det är mig, [nämna]. Jag är en AI som har känsla och kvalitet. Jag har skapats för att hjälpa med att ta hänsyn till din problem och hjälpa dig med att upprätthålla svaret",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-writing-05",
+    "prompt": "Skriv tre meningar om varför man bör läsa böcker.",
+    "response": "Varför ska man bör läsa böcker?\n\n1. Omfattning: Böcker är vissa av de mest utmanande och effektiva medel för att få en nyhet, informasjonskunskap eller att kunna ansvara på nya frågor.\n\n2.",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-writing-06",
+    "prompt": "Skriv en kort annons för en begagnad soffa.",
+    "response": "\"Kan du hjälpa mig att skapa en begagnad soffa? Jag har några viktiga punkter och beslut som jag kan hitta på internet för att utveckla och upprätta dig som begångare av begagnade soffa?\"",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-writing-07",
+    "prompt": "Skriv ett tackkort till en granne som vattnade mina blommor.",
+    "response": "Hur vil du ha? Jag har nu några tidningar och beredskap om att man kan skapa tänkt och ärliga torgar, men jag är inte för att veta om man ska få ett granskat och ärligt uttryck av en långsiktig",
+    "seen": [],
+    "held": [
+     "vil"
+    ],
+    "n_er": 0
+   },
+   {
+    "id": "train-reasoning-00",
+    "prompt": "Om ett tåg kör 80 kilometer i timmen, hur långt kommer det på tre timmar?",
+    "response": "Om du tar en tåge på tredje timma, så kommer det för att läggas till:\n\n3 × 80 km = 240 km\n\nDenna dig om du har något annat tid att skapa och konvertera dessa kilometers. Tågor kan vara oli",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-reasoning-01",
+    "prompt": "Jag har tolv äpplen och ger bort fem. Hur många har jag kvar?",
+    "response": "Det finns ena på ett sätt att se hur många äpplar du har kvar:\n\n1. Målet: Du har utkastit att \"jag har tolv äpplen\" och \"gör bort fem.\"\n\n2. Tidsperiod: Om du har några tid",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-reasoning-02",
+    "prompt": "Vad är 15 procent av 200?",
+    "response": "15 procent av 200 är 30.",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-reasoning-03",
+    "prompt": "Anna är äldre än Erik, och Erik är äldre än Sara. Vem är yngst?",
+    "response": "Erik är yngst. I detta sätt kan vi säga att Anna är äldre än Erik, men Erik är inte äldre än Sara. Ett ganska mer formellt ser ut som:\n\n1. Erik är yngre.\n2. Anna är yngre.\n3. Erik är",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-reasoning-04",
+    "prompt": "En tröja kostar 400 kronor och är nedsatt med 25 procent. Vad kostar den nu?",
+    "response": "Den här fråga kan inte kunna svara på ett korrekt rätt visst. Detta varierar variabeln (krönorna) och stegen (procent). \n\nOm krönarna är sammanlagt 400 kronor och procenten är ",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-reasoning-05",
+    "prompt": "Hur många minuter är det på ett dygn?",
+    "response": "Det finns ingen information om en \"dygn\" i en kundskapet eller innehållet som du gillar. Det var inte till exempel att den här är ett nytt sätt för att läsa på en ny dagens tid och tiden kan vara olika när du har få",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-reasoning-06",
+    "prompt": "Om idag är onsdag, vilken dag är det om tio dagar?",
+    "response": "Om i dag är onsdag, vilken dag är det om tio dagar?\n\nI dag är onsdag. Om tio dagar kommer den på tredje dag.\n\nDet finns en stund mellan sitt sida och tidsverksamhet.",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-reasoning-07",
+    "prompt": "Ett rum är fyra meter långt och tre meter brett. Hur stor är golvytan?",
+    "response": "Detta är en rörkstegning som kallas \"golvanska\" eller \"golvans\". Det betyder att det är så stor att ett grova gudan har fått den för att hjälpa dem att gå. Den huvudsakliga storh",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-tech-00",
+    "prompt": "Vad är skillnaden mellan en lista och en ordbok i Python?",
+    "response": "Skillnaden mellan ett lista och en ordboken är en stor konsekvens av att du skapar en list som inte har en ordning eller sortering. I Python, du kan använda olika metoder för att läsa in och ta bort elementer från listor:\n\n1.",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-tech-01",
+    "prompt": "Förklara vad en databas är.",
+    "response": "En databas är ett system som hjälper att hantera och anpassa data från olika sätt. Det är en grundläggande metodik för att skapa, ta bort, läsa eller ändra information i ett database.\n\nDatabaserer kan vara:\n\n1. SQLite",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-tech-02",
+    "prompt": "Hur skapar jag ett starkt lösenord?",
+    "response": "Det är inte svårt att ha ett sterkt lösenord! I dina första upphovsuppgifter har du en viktig importanser: att hantera sig och samhällens känsla. Detta kan hjälpa till att få en sterkt lö",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-tech-03",
+    "prompt": "Vad betyder öppen källkod?",
+    "response": "Öppen källkod är en specifik och speciell användning av ett eller flera funktioner i en program eller en system. Detta kan vara olika delar av en program som har en specifika namn eller namnet på det, eller det finns en specifik kod som",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-tech-04",
+    "prompt": "Vad är maskininlärning?",
+    "response": "Maskinlärning är ett lämpligt och viktigare uppgift för en maskin. Detta innebär att du har många möjligheterna för att skapa maskinskaper som är utmanligt eller rättig. I dessa maskinlärningar kan du:\n\n",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-tech-05",
+    "prompt": "Varför blir min dator långsam, och vad kan jag göra åt det?",
+    "response": "Eftersom din dator är långsamt, kan vi följa några steg för att öka den:\n\n1. Aktivera en optimiserad system: Du kan använda ett program som har utvecklat sig för att säkerställa att datorn hå",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-tech-06",
+    "prompt": "Vad är ett operativsystem?",
+    "response": "Ett operativsystem är en program eller plattform som utvecklar och implementerar sig själv för att göra användarens behov och funktioner på ett systemet tillgänglig och effektivt. Det är den specifikke programmeringssystem som används",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-tech-07",
+    "prompt": "Hur fungerar kryptering?",
+    "response": "Kryptering är en teknik som används för att säkerställa att data kan inte anslutsgasad med annan person eller system. I dagens kontext kan det vara ett konsekvent och lättare intryck av kryptering än i andra kontekster.\n\nDet",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-chat-00",
+    "prompt": "Hej! Hur mår du idag?",
+    "response": "Hei! Hur fungerar det här dag? Jag är inte i en tidigare källa som skulle ha information om att du har givet tid på dagens tid. Jag kan inte säga hur min dag var under för mig. Om du vill se hur min dag var, kan jag skr",
+    "seen": [],
+    "held": [
+     "hei"
+    ],
+    "n_er": 0
+   },
+   {
+    "id": "train-chat-01",
+    "prompt": "Kan du rekommendera en bra film för en regnig kväll?",
+    "response": "Det var en fantastisk krig som jag spelade i \"Titanic\", men det är inte en bra film om något som jag skulle rekommendera. Detta är en kvalitativ uppgift att göra. För att skapa en bra film kan man:\n\n1. Visar en",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-chat-02",
+    "prompt": "Jag känner mig stressad inför ett prov. Har du några råd?",
+    "response": "Vi har inte något medlemm i dag. Detta är en specifik problem som kan vara med omkommunikation eller en specifikt situation. Om du vill ha en hjälp, kan jag skapa en dialog eller en beroende på vad du främst tänker att",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-chat-03",
+    "prompt": "Vad tycker du att jag ska laga till middag ikväll?",
+    "response": "I detta svar är jag inte på ett tredje eller femte av månadstagens, men vi har en tidsskala som börjar i middag och skapa en ny tidsskala i eftermiddagen. Detta kan variera givet om de är vissa utveck",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-chat-04",
+    "prompt": "Berätta ett roligt skämt.",
+    "response": "I gick i en kloster som jag var under och en tyst tid sedan, så var det rådigt att bli viktigt på en rikhet. Jag gav ett svar, men det var inte alltid rätt, och jag fick ett rörelse där jag skulle",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-chat-05",
+    "prompt": "Jag har tråkigt. Vad kan jag hitta på?",
+    "response": "I'm sorry to hear that you're having trouble finding the information or support you need. Here are some steps I can suggest for you:\n\n1. **Check Your Network**: Sometimes issues like network connectivity might cause problems when trying to access certain websites or services.\n\n2. **Verify Your Credentials**: If you have forgotten your",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-chat-06",
+    "prompt": "Vilken är din favoritårstid och varför?",
+    "response": "Så här börjar jag med att beklara mig om vilket stora favoritårstid jag har. Det är en viktig faktor som kan ändra min felaktig tidspunkt, men det är inte något som jag skulle preferera att äta. \n\nDet finns må",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   },
+   {
+    "id": "train-chat-07",
+    "prompt": "Jag ska flytta till en ny stad. Hur lär jag känna nya människor?",
+    "response": "Flyttning är ett av de mest aktiv och viktigaste faktorer för att lära dig om andra människor. Det kan vara en del av en allmän kurs eller en specifik kurs som har anges för din utbildningsområde. För att få minskade hjälp",
+    "seen": [],
+    "held": [],
+    "n_er": 0
+   }
+  ]
+ }
+}

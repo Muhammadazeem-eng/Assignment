@@ -1,0 +1,241 @@
+{
+  "_meta": {
+    "description": "Parallel Swedish/English user prompts, hand-written for this experiment (synthetic, authored with an AI assistant, released under CC0). Each item is [swedish, english]. Splits are disjoint in content: 'train' is used only to derive directions / LoRA data, 'dev' only to select edit hyper-parameters, 'test' only for the final reported numbers.",
+    "categories": ["knowledge", "practical", "writing", "reasoning", "tech", "chat"],
+    "sizes": {"train": 48, "dev": 48, "test": 96}
+  },
+  "train": {
+    "knowledge": [
+      ["Vad är fotosyntes och varför är den viktig?", "What is photosynthesis and why is it important?"],
+      ["Hur fungerar en värmepump?", "How does a heat pump work?"],
+      ["Varför är himlen blå?", "Why is the sky blue?"],
+      ["Vad var orsaken till första världskriget?", "What caused the First World War?"],
+      ["Hur bildas en regnbåge?", "How does a rainbow form?"],
+      ["Vad är skillnaden mellan virus och bakterier?", "What is the difference between viruses and bacteria?"],
+      ["Berätta kort om hur internet fungerar.", "Briefly explain how the internet works."],
+      ["Vad gör levern i kroppen?", "What does the liver do in the body?"]
+    ],
+    "practical": [
+      ["Hur kokar man ett perfekt ägg?", "How do you boil a perfect egg?"],
+      ["Ge mig tre tips för att sova bättre.", "Give me three tips for sleeping better."],
+      ["Hur byter jag däck på en cykel?", "How do I change a tyre on a bicycle?"],
+      ["Vad ska jag tänka på när jag köper en begagnad bil?", "What should I think about when buying a used car?"],
+      ["Hur tar jag bort en rödvinsfläck från en matta?", "How do I remove a red wine stain from a carpet?"],
+      ["Hur kan jag spara pengar på matinköp?", "How can I save money on groceries?"],
+      ["Vad behöver jag packa för en vandring i fjällen?", "What do I need to pack for a hike in the mountains?"],
+      ["Hur förbereder jag mig inför en anställningsintervju?", "How do I prepare for a job interview?"]
+    ],
+    "writing": [
+      ["Skriv ett kort mejl till min chef där jag ber om ledigt på fredag.", "Write a short email to my boss asking for Friday off."],
+      ["Skriv en kort dikt om hösten.", "Write a short poem about autumn."],
+      ["Skriv en födelsedagshälsning till min mormor.", "Write a birthday greeting to my grandmother."],
+      ["Formulera ett artigt klagomål till en restaurang om kall mat.", "Write a polite complaint to a restaurant about cold food."],
+      ["Skriv en kort presentation av mig själv för en ny kollega.", "Write a short introduction of myself for a new colleague."],
+      ["Skriv tre meningar om varför man bör läsa böcker.", "Write three sentences about why one should read books."],
+      ["Skriv en kort annons för en begagnad soffa.", "Write a short ad for a used sofa."],
+      ["Skriv ett tackkort till en granne som vattnade mina blommor.", "Write a thank-you card to a neighbour who watered my flowers."]
+    ],
+    "reasoning": [
+      ["Om ett tåg kör 80 kilometer i timmen, hur långt kommer det på tre timmar?", "If a train travels 80 kilometres per hour, how far does it get in three hours?"],
+      ["Jag har tolv äpplen och ger bort fem. Hur många har jag kvar?", "I have twelve apples and give away five. How many do I have left?"],
+      ["Vad är 15 procent av 200?", "What is 15 percent of 200?"],
+      ["Anna är äldre än Erik, och Erik är äldre än Sara. Vem är yngst?", "Anna is older than Erik, and Erik is older than Sara. Who is the youngest?"],
+      ["En tröja kostar 400 kronor och är nedsatt med 25 procent. Vad kostar den nu?", "A sweater costs 400 kronor and is reduced by 25 percent. What does it cost now?"],
+      ["Hur många minuter är det på ett dygn?", "How many minutes are there in a day?"],
+      ["Om idag är onsdag, vilken dag är det om tio dagar?", "If today is Wednesday, what day is it in ten days?"],
+      ["Ett rum är fyra meter långt och tre meter brett. Hur stor är golvytan?", "A room is four metres long and three metres wide. How large is the floor area?"]
+    ],
+    "tech": [
+      ["Vad är skillnaden mellan en lista och en ordbok i Python?", "What is the difference between a list and a dictionary in Python?"],
+      ["Förklara vad en databas är.", "Explain what a database is."],
+      ["Hur skapar jag ett starkt lösenord?", "How do I create a strong password?"],
+      ["Vad betyder öppen källkod?", "What does open source mean?"],
+      ["Vad är maskininlärning?", "What is machine learning?"],
+      ["Varför blir min dator långsam, och vad kan jag göra åt det?", "Why does my computer get slow, and what can I do about it?"],
+      ["Vad är ett operativsystem?", "What is an operating system?"],
+      ["Hur fungerar kryptering?", "How does encryption work?"]
+    ],
+    "chat": [
+      ["Hej! Hur mår du idag?", "Hi! How are you today?"],
+      ["Kan du rekommendera en bra film för en regnig kväll?", "Can you recommend a good film for a rainy evening?"],
+      ["Jag känner mig stressad inför ett prov. Har du några råd?", "I feel stressed about an exam. Do you have any advice?"],
+      ["Vad tycker du att jag ska laga till middag ikväll?", "What do you think I should cook for dinner tonight?"],
+      ["Berätta ett roligt skämt.", "Tell me a funny joke."],
+      ["Jag har tråkigt. Vad kan jag hitta på?", "I'm bored. What can I do?"],
+      ["Vilken är din favoritårstid och varför?", "What is your favourite season and why?"],
+      ["Jag ska flytta till en ny stad. Hur lär jag känna nya människor?", "I'm moving to a new city. How do I get to know new people?"]
+    ]
+  },
+  "dev": {
+    "knowledge": [
+      ["Hur uppstår jordbävningar?", "How do earthquakes occur?"],
+      ["Vad är demokrati?", "What is democracy?"],
+      ["Varför har vi årstider?", "Why do we have seasons?"],
+      ["Hur fungerar ett vaccin?", "How does a vaccine work?"],
+      ["Vad är inflation?", "What is inflation?"],
+      ["Vilka var vikingarna?", "Who were the Vikings?"],
+      ["Hur andas fiskar under vatten?", "How do fish breathe underwater?"],
+      ["Vad är ett svart hål?", "What is a black hole?"]
+    ],
+    "practical": [
+      ["Hur bakar man bröd hemma?", "How do you bake bread at home?"],
+      ["Hur får jag mina krukväxter att överleva vintern?", "How do I get my houseplants to survive the winter?"],
+      ["Ge mig några tips för att börja springa.", "Give me some tips for starting to run."],
+      ["Hur rengör jag en ugn på bästa sätt?", "What is the best way to clean an oven?"],
+      ["Vad ska jag göra om jag har tappat bort min plånbok?", "What should I do if I have lost my wallet?"],
+      ["Hur lär jag mitt barn att cykla?", "How do I teach my child to ride a bike?"],
+      ["Hur planerar jag en budget för hushållet?", "How do I plan a household budget?"],
+      ["Hur sköter jag om ett par läderskor?", "How do I take care of a pair of leather shoes?"]
+    ],
+    "writing": [
+      ["Skriv ett kort meddelande där jag tackar nej till en inbjudan.", "Write a short message declining an invitation."],
+      ["Skriv en kort dikt om havet.", "Write a short poem about the sea."],
+      ["Skriv en kort berättelse om en katt som går vilse.", "Write a short story about a cat that gets lost."],
+      ["Skriv ett mejl till hyresvärden om en trasig kran.", "Write an email to the landlord about a broken tap."],
+      ["Skriv en inbjudan till en sommarfest.", "Write an invitation to a summer party."],
+      ["Skriv tre meningar om fördelarna med att cykla till jobbet.", "Write three sentences about the benefits of cycling to work."],
+      ["Skriv en kort recension av en bok du tyckte om.", "Write a short review of a book you liked."],
+      ["Skriv en lapp till grannarna om att jag ska ha fest på lördag.", "Write a note to the neighbours saying I'm having a party on Saturday."]
+    ],
+    "reasoning": [
+      ["En buss har 40 platser och 28 är upptagna. Hur många är lediga?", "A bus has 40 seats and 28 are taken. How many are free?"],
+      ["Vad är hälften av 90?", "What is half of 90?"],
+      ["Om tre pennor kostar 30 kronor, vad kostar sju pennor?", "If three pens cost 30 kronor, what do seven pens cost?"],
+      ["Lisa är längre än Karin men kortare än Maria. Vem är längst?", "Lisa is taller than Karin but shorter than Maria. Who is the tallest?"],
+      ["Hur många dagar är det på tre veckor?", "How many days are there in three weeks?"],
+      ["En film börjar klockan 19.30 och är två timmar lång. När slutar den?", "A film starts at 7.30 pm and is two hours long. When does it end?"],
+      ["Jag sparar 500 kronor i månaden. Hur mycket har jag sparat efter ett år?", "I save 500 kronor a month. How much have I saved after a year?"],
+      ["Vilket tal kommer sedan: 2, 4, 8, 16?", "Which number comes next: 2, 4, 8, 16?"]
+    ],
+    "tech": [
+      ["Vad är en algoritm?", "What is an algorithm?"],
+      ["Förklara vad molnet är inom IT.", "Explain what the cloud is in IT."],
+      ["Hur skyddar jag mig mot nätfiske?", "How do I protect myself against phishing?"],
+      ["Vad är skillnaden mellan wifi och mobildata?", "What is the difference between Wi-Fi and mobile data?"],
+      ["Vad gör en webbläsare?", "What does a web browser do?"],
+      ["Hur säkerhetskopierar jag mina bilder?", "How do I back up my photos?"],
+      ["Vad är en variabel i programmering?", "What is a variable in programming?"],
+      ["Vad är artificiell intelligens?", "What is artificial intelligence?"]
+    ],
+    "chat": [
+      ["God morgon! Vad ska vi prata om idag?", "Good morning! What shall we talk about today?"],
+      ["Kan du tipsa om en bra bok att läsa på semestern?", "Can you suggest a good book to read on holiday?"],
+      ["Jag har svårt att koncentrera mig när jag pluggar. Vad ska jag göra?", "I find it hard to concentrate when I study. What should I do?"],
+      ["Vad kan man göra en söndag när det regnar?", "What can you do on a Sunday when it's raining?"],
+      ["Jag ska träffa min partners föräldrar för första gången. Några tips?", "I'm meeting my partner's parents for the first time. Any tips?"],
+      ["Vilken hobby skulle du rekommendera för någon som gillar att vara ute?", "What hobby would you recommend for someone who likes being outdoors?"],
+      ["Jag fyller år snart. Hur ska jag fira?", "My birthday is coming up. How should I celebrate?"],
+      ["Berätta något intressant som jag förmodligen inte vet.", "Tell me something interesting that I probably don't know."]
+    ]
+  },
+  "test": {
+    "knowledge": [
+      ["Hur fungerar det mänskliga hjärtat?", "How does the human heart work?"],
+      ["Vad är växthuseffekten?", "What is the greenhouse effect?"],
+      ["Varför är havet salt?", "Why is the sea salty?"],
+      ["Hur bildas vulkaner?", "How do volcanoes form?"],
+      ["Vad var den industriella revolutionen?", "What was the Industrial Revolution?"],
+      ["Hur fungerar ett kylskåp?", "How does a refrigerator work?"],
+      ["Vad är DNA?", "What is DNA?"],
+      ["Varför flyttar fåglar söderut på vintern?", "Why do birds migrate south in the winter?"],
+      ["Hur fungerar ett val i en demokrati?", "How does an election work in a democracy?"],
+      ["Vad är norrsken och hur uppstår det?", "What are the northern lights and how do they arise?"],
+      ["Hur gör bin honung?", "How do bees make honey?"],
+      ["Vad är skillnaden mellan väder och klimat?", "What is the difference between weather and climate?"],
+      ["Vem var Alfred Nobel?", "Who was Alfred Nobel?"],
+      ["Hur fungerar solceller?", "How do solar cells work?"],
+      ["Varför behöver människor sömn?", "Why do humans need sleep?"],
+      ["Vad är en ränta?", "What is an interest rate?"]
+    ],
+    "practical": [
+      ["Hur lagar man pannkakor?", "How do you make pancakes?"],
+      ["Hur putsar jag fönster utan att det blir ränder?", "How do I clean windows without leaving streaks?"],
+      ["Vad ska jag tänka på när jag skaffar hund?", "What should I consider when getting a dog?"],
+      ["Hur odlar jag tomater på balkongen?", "How do I grow tomatoes on the balcony?"],
+      ["Ge mig tips för att minska min elförbrukning.", "Give me tips for reducing my electricity consumption."],
+      ["Hur syr jag i en knapp?", "How do I sew on a button?"],
+      ["Hur förbereder jag bilen inför vintern?", "How do I prepare the car for winter?"],
+      ["Vad gör jag om jag har blivit bränd av solen?", "What do I do if I have been sunburnt?"],
+      ["Hur lär jag mig ett nytt språk snabbt?", "How do I learn a new language quickly?"],
+      ["Hur packar jag en resväska effektivt?", "How do I pack a suitcase efficiently?"],
+      ["Hur målar jag om en vägg?", "How do I repaint a wall?"],
+      ["Vad ska finnas i ett första hjälpen-kit?", "What should be in a first aid kit?"],
+      ["Hur får jag bort dålig lukt ur kylskåpet?", "How do I get rid of a bad smell in the fridge?"],
+      ["Hur skriver jag ett bra CV?", "How do I write a good CV?"],
+      ["Hur tänder jag en brasa på ett säkert sätt?", "How do I light a fire safely?"],
+      ["Hur tar jag hand om en förkylning hemma?", "How do I take care of a cold at home?"]
+    ],
+    "writing": [
+      ["Skriv ett kort mejl där jag bokar om ett tandläkarbesök.", "Write a short email rescheduling a dentist appointment."],
+      ["Skriv en kort dikt om vintern.", "Write a short poem about winter."],
+      ["Skriv en gratulation till ett par som ska gifta sig.", "Write a congratulation to a couple who are getting married."],
+      ["Skriv en kort saga om en drake som är rädd för eld.", "Write a short fairy tale about a dragon that is afraid of fire."],
+      ["Skriv ett mejl till en lärare och fråga om läxan.", "Write an email to a teacher asking about the homework."],
+      ["Skriv en kort beskrivning av en lägenhet som ska hyras ut.", "Write a short description of a flat that is to be rented out."],
+      ["Skriv tre meningar om varför motion är bra för hälsan.", "Write three sentences about why exercise is good for your health."],
+      ["Skriv ett vykort från en semester vid kusten.", "Write a postcard from a holiday by the coast."],
+      ["Skriv en ursäkt till en vän för att jag glömde vår träff.", "Write an apology to a friend for forgetting our meeting."],
+      ["Skriv en kort välkomsttext till en ny medarbetare.", "Write a short welcome text for a new employee."],
+      ["Skriv en slogan för ett kafé.", "Write a slogan for a café."],
+      ["Skriv ett kort tal till en kollega som går i pension.", "Write a short speech for a colleague who is retiring."],
+      ["Skriv en inköpslista för en fredagsmiddag med tacos.", "Write a shopping list for a Friday dinner with tacos."],
+      ["Skriv en kort text om min hemstad för en turistbroschyr.", "Write a short text about my home town for a tourist brochure."],
+      ["Skriv ett meddelande till en hantverkare och be om en offert.", "Write a message to a tradesman asking for a quote."],
+      ["Skriv en kort dagboksanteckning om en dag på stranden.", "Write a short diary entry about a day at the beach."]
+    ],
+    "reasoning": [
+      ["En bok har 300 sidor och jag läser 20 sidor om dagen. Hur många dagar tar det?", "A book has 300 pages and I read 20 pages a day. How many days does it take?"],
+      ["Vad är 7 gånger 8?", "What is 7 times 8?"],
+      ["Jag köper tre kaffe för 35 kronor styck. Vad blir det totalt?", "I buy three coffees at 35 kronor each. What is the total?"],
+      ["Peter springer snabbare än Olle, och Olle springer snabbare än Nils. Vem är långsammast?", "Peter runs faster than Olle, and Olle runs faster than Nils. Who is the slowest?"],
+      ["Hur många sekunder går det på en timme?", "How many seconds are there in an hour?"],
+      ["Ett recept för fyra personer kräver 200 gram mjöl. Hur mycket behövs för tio personer?", "A recipe for four people requires 200 grams of flour. How much is needed for ten people?"],
+      ["Om klockan är 14.45, vad är klockan om 50 minuter?", "If the time is 2.45 pm, what time is it in 50 minutes?"],
+      ["Vad är 20 procent av 350?", "What is 20 percent of 350?"],
+      ["En bil förbrukar 6 liter bensin per 100 kilometer. Hur mycket går åt på 250 kilometer?", "A car uses 6 litres of petrol per 100 kilometres. How much is used over 250 kilometres?"],
+      ["Jag är 12 år äldre än min syster som är 23. Hur gammal är jag?", "I am 12 years older than my sister, who is 23. How old am I?"],
+      ["Vilket tal kommer sedan: 3, 6, 9, 12?", "Which number comes next: 3, 6, 9, 12?"],
+      ["En rektangel har omkretsen 20 meter och är 6 meter lång. Hur bred är den?", "A rectangle has a perimeter of 20 metres and is 6 metres long. How wide is it?"],
+      ["Om alla katter är djur och Misse är en katt, vad är då Misse?", "If all cats are animals and Misse is a cat, what is Misse then?"],
+      ["Jag har 1000 kronor och handlar för 365 kronor. Hur mycket har jag kvar?", "I have 1000 kronor and spend 365 kronor. How much do I have left?"],
+      ["Hur många veckor är det på ett år?", "How many weeks are there in a year?"],
+      ["Två tåg lämnar samma station åt motsatta håll i 60 och 90 kilometer i timmen. Hur långt ifrån varandra är de efter två timmar?", "Two trains leave the same station in opposite directions at 60 and 90 kilometres per hour. How far apart are they after two hours?"]
+    ],
+    "tech": [
+      ["Vad är en funktion i programmering?", "What is a function in programming?"],
+      ["Förklara vad en brandvägg gör.", "Explain what a firewall does."],
+      ["Hur fungerar en sökmotor?", "How does a search engine work?"],
+      ["Vad är skillnaden mellan RAM-minne och hårddisk?", "What is the difference between RAM and a hard drive?"],
+      ["Vad är tvåfaktorsautentisering?", "What is two-factor authentication?"],
+      ["Hur fungerar bluetooth?", "How does Bluetooth work?"],
+      ["Vad är en loop i Python?", "What is a loop in Python?"],
+      ["Varför ska man uppdatera sin mobiltelefon?", "Why should you update your mobile phone?"],
+      ["Vad är ett neuralt nätverk?", "What is a neural network?"],
+      ["Hur fungerar e-post?", "How does email work?"],
+      ["Vad är en IP-adress?", "What is an IP address?"],
+      ["Förklara vad en bugg är i ett datorprogram.", "Explain what a bug is in a computer program."],
+      ["Vad är skillnaden mellan hårdvara och mjukvara?", "What is the difference between hardware and software?"],
+      ["Hur fungerar GPS?", "How does GPS work?"],
+      ["Vad är versionshantering och varför används det?", "What is version control and why is it used?"],
+      ["Vad är en språkmodell?", "What is a language model?"]
+    ],
+    "chat": [
+      ["Hej! Vad kan du hjälpa mig med?", "Hi! What can you help me with?"],
+      ["Kan du föreslå en bra podd att lyssna på?", "Can you suggest a good podcast to listen to?"],
+      ["Jag är nervös inför en presentation i morgon. Har du några tips?", "I'm nervous about a presentation tomorrow. Do you have any tips?"],
+      ["Vad ska jag ge min pappa i julklapp?", "What should I give my dad for Christmas?"],
+      ["Jag har bråkat med min bästa vän. Hur löser jag det?", "I've had an argument with my best friend. How do I resolve it?"],
+      ["Vilket land tycker du att jag ska resa till i sommar?", "Which country do you think I should travel to this summer?"],
+      ["Jag vill börja träna men har ingen motivation. Vad gör jag?", "I want to start exercising but have no motivation. What do I do?"],
+      ["Berätta en gåta för mig.", "Tell me a riddle."],
+      ["Vad är det bästa sättet att börja dagen på?", "What is the best way to start the day?"],
+      ["Jag har precis fått ett nytt jobb! Hur ska jag fira?", "I've just got a new job! How should I celebrate?"],
+      ["Vad ska jag göra i helgen om jag vill koppla av?", "What should I do this weekend if I want to relax?"],
+      ["Kan du ge mig en komplimang?", "Can you give me a compliment?"],
+      ["Jag kan inte bestämma mig för om jag ska skaffa katt eller hund. Vad tycker du?", "I can't decide whether to get a cat or a dog. What do you think?"],
+      ["Vilken musik passar bra när man städar?", "What music is good for cleaning?"],
+      ["Jag känner mig ensam ibland. Vad kan jag göra åt det?", "I feel lonely sometimes. What can I do about it?"],
+      ["Vad är meningen med livet?", "What is the meaning of life?"]
+    ]
+  }
+}

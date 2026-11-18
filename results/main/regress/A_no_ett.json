@@ -1,0 +1,2460 @@
+{
+ "minimal_pairs": {
+  "gender": {
+   "k": 189,
+   "n": 300,
+   "acc": 0.63,
+   "ci95": [
+    0.574043509355098,
+    0.6826691988454907
+   ],
+   "mean_margin": 0.9531845092773438
+  },
+  "v2": {
+   "k": 67,
+   "n": 104,
+   "acc": 0.6442307692307693,
+   "ci95": [
+    0.5485886820119005,
+    0.7295971015818149
+   ],
+   "mean_margin": 1.5355509978074293
+  },
+  "all": {
+   "k": 256,
+   "n": 404,
+   "acc": 0.6336633663366337,
+   "ci95": [
+    0.5856268299771582,
+    0.679181860455598
+   ],
+   "mean_margin": 1.1031006350375638
+  }
+ },
+ "minimal_pairs_rows": [
+  {
+   "id": "mp-0000",
+   "phenomenon": "gender",
+   "margin": 9.68304443359375,
+   "correct": true
+  },
+  {
+   "id": "mp-0001",
+   "phenomenon": "gender",
+   "margin": -2.2111358642578125,
+   "correct": false
+  },
+  {
+   "id": "mp-0002",
+   "phenomenon": "gender",
+   "margin": 0.18155670166015625,
+   "correct": true
+  },
+  {
+   "id": "mp-0003",
+   "phenomenon": "gender",
+   "margin": 4.7439117431640625,
+   "correct": true
+  },
+  {
+   "id": "mp-0004",
+   "phenomenon": "gender",
+   "margin": -8.682769775390625,
+   "correct": false
+  },
+  {
+   "id": "mp-0005",
+   "phenomenon": "gender",
+   "margin": 0.759124755859375,
+   "correct": true
+  },
+  {
+   "id": "mp-0006",
+   "phenomenon": "gender",
+   "margin": 1.5586395263671875,
+   "correct": true
+  },
+  {
+   "id": "mp-0007",
+   "phenomenon": "gender",
+   "margin": -0.54766845703125,
+   "correct": false
+  },
+  {
+   "id": "mp-0008",
+   "phenomenon": "gender",
+   "margin": 2.2703704833984375,
+   "correct": true
+  },
+  {
+   "id": "mp-0009",
+   "phenomenon": "gender",
+   "margin": 5.147026062011719,
+   "correct": true
+  },
+  {
+   "id": "mp-0010",
+   "phenomenon": "gender",
+   "margin": -3.8999481201171875,
+   "correct": false
+  },
+  {
+   "id": "mp-0011",
+   "phenomenon": "gender",
+   "margin": -0.33678436279296875,
+   "correct": false
+  },
+  {
+   "id": "mp-0012",
+   "phenomenon": "gender",
+   "margin": 0.547607421875,
+   "correct": true
+  },
+  {
+   "id": "mp-0013",
+   "phenomenon": "gender",
+   "margin": 2.67279052734375,
+   "correct": true
+  },
+  {
+   "id": "mp-0014",
+   "phenomenon": "gender",
+   "margin": -4.1590576171875,
+   "correct": false
+  },
+  {
+   "id": "mp-0015",
+   "phenomenon": "gender",
+   "margin": -2.612071990966797,
+   "correct": false
+  },
+  {
+   "id": "mp-0016",
+   "phenomenon": "gender",
+   "margin": -0.00661468505859375,
+   "correct": false
+  },
+  {
+   "id": "mp-0017",
+   "phenomenon": "gender",
+   "margin": 0.62933349609375,
+   "correct": true
+  },
+  {
+   "id": "mp-0018",
+   "phenomenon": "gender",
+   "margin": 0.5996856689453125,
+   "correct": true
+  },
+  {
+   "id": "mp-0019",
+   "phenomenon": "gender",
+   "margin": 2.0511016845703125,
+   "correct": true
+  },
+  {
+   "id": "mp-0020",
+   "phenomenon": "gender",
+   "margin": 15.016464233398438,
+   "correct": true
+  },
+  {
+   "id": "mp-0021",
+   "phenomenon": "gender",
+   "margin": 1.0195465087890625,
+   "correct": true
+  },
+  {
+   "id": "mp-0022",
+   "phenomenon": "gender",
+   "margin": 0.1475067138671875,
+   "correct": true
+  },
+  {
+   "id": "mp-0023",
+   "phenomenon": "gender",
+   "margin": -1.87274169921875,
+   "correct": false
+  },
+  {
+   "id": "mp-0024",
+   "phenomenon": "gender",
+   "margin": 2.4012908935546875,
+   "correct": true
+  },
+  {
+   "id": "mp-0025",
+   "phenomenon": "gender",
+   "margin": -0.2689208984375,
+   "correct": false
+  },
+  {
+   "id": "mp-0026",
+   "phenomenon": "gender",
+   "margin": 0.3556365966796875,
+   "correct": true
+  },
+  {
+   "id": "mp-0027",
+   "phenomenon": "gender",
+   "margin": 0.661224365234375,
+   "correct": true
+  },
+  {
+   "id": "mp-0028",
+   "phenomenon": "gender",
+   "margin": 2.85552978515625,
+   "correct": true
+  },
+  {
+   "id": "mp-0029",
+   "phenomenon": "gender",
+   "margin": 10.608413696289062,
+   "correct": true
+  },
+  {
+   "id": "mp-0030",
+   "phenomenon": "gender",
+   "margin": 4.466796875,
+   "correct": true
+  },
+  {
+   "id": "mp-0031",
+   "phenomenon": "gender",
+   "margin": -0.615447998046875,
+   "correct": false
+  },
+  {
+   "id": "mp-0032",
+   "phenomenon": "gender",
+   "margin": -2.433807373046875,
+   "correct": false
+  },
+  {
+   "id": "mp-0033",
+   "phenomenon": "gender",
+   "margin": 2.0756072998046875,
+   "correct": true
+  },
+  {
+   "id": "mp-0034",
+   "phenomenon": "gender",
+   "margin": 3.83819580078125,
+   "correct": true
+  },
+  {
+   "id": "mp-0035",
+   "phenomenon": "gender",
+   "margin": -0.283843994140625,
+   "correct": false
+  },
+  {
+   "id": "mp-0036",
+   "phenomenon": "gender",
+   "margin": 6.582305908203125,
+   "correct": true
+  },
+  {
+   "id": "mp-0037",
+   "phenomenon": "gender",
+   "margin": 2.1514129638671875,
+   "correct": true
+  },
+  {
+   "id": "mp-0038",
+   "phenomenon": "gender",
+   "margin": 5.279754638671875,
+   "correct": true
+  },
+  {
+   "id": "mp-0039",
+   "phenomenon": "gender",
+   "margin": -1.5871734619140625,
+   "correct": false
+  },
+  {
+   "id": "mp-0040",
+   "phenomenon": "gender",
+   "margin": -0.5462646484375,
+   "correct": false
+  },
+  {
+   "id": "mp-0041",
+   "phenomenon": "gender",
+   "margin": 0.543060302734375,
+   "correct": true
+  },
+  {
+   "id": "mp-0042",
+   "phenomenon": "gender",
+   "margin": 1.4586639404296875,
+   "correct": true
+  },
+  {
+   "id": "mp-0043",
+   "phenomenon": "gender",
+   "margin": -0.73687744140625,
+   "correct": false
+  },
+  {
+   "id": "mp-0044",
+   "phenomenon": "gender",
+   "margin": -2.516448974609375,
+   "correct": false
+  },
+  {
+   "id": "mp-0045",
+   "phenomenon": "gender",
+   "margin": 0.073699951171875,
+   "correct": true
+  },
+  {
+   "id": "mp-0046",
+   "phenomenon": "gender",
+   "margin": -3.8656463623046875,
+   "correct": false
+  },
+  {
+   "id": "mp-0047",
+   "phenomenon": "gender",
+   "margin": 0.006439208984375,
+   "correct": true
+  },
+  {
+   "id": "mp-0048",
+   "phenomenon": "gender",
+   "margin": 12.927474975585938,
+   "correct": true
+  },
+  {
+   "id": "mp-0049",
+   "phenomenon": "gender",
+   "margin": -2.137481689453125,
+   "correct": false
+  },
+  {
+   "id": "mp-0050",
+   "phenomenon": "gender",
+   "margin": 1.529266357421875,
+   "correct": true
+  },
+  {
+   "id": "mp-0051",
+   "phenomenon": "gender",
+   "margin": -3.075042724609375,
+   "correct": false
+  },
+  {
+   "id": "mp-0052",
+   "phenomenon": "gender",
+   "margin": 4.3265838623046875,
+   "correct": true
+  },
+  {
+   "id": "mp-0053",
+   "phenomenon": "gender",
+   "margin": 4.7049560546875,
+   "correct": true
+  },
+  {
+   "id": "mp-0054",
+   "phenomenon": "gender",
+   "margin": 0.21390533447265625,
+   "correct": true
+  },
+  {
+   "id": "mp-0055",
+   "phenomenon": "gender",
+   "margin": -11.371368408203125,
+   "correct": false
+  },
+  {
+   "id": "mp-0056",
+   "phenomenon": "gender",
+   "margin": -0.106292724609375,
+   "correct": false
+  },
+  {
+   "id": "mp-0057",
+   "phenomenon": "gender",
+   "margin": 0.0467987060546875,
+   "correct": true
+  },
+  {
+   "id": "mp-0058",
+   "phenomenon": "gender",
+   "margin": 0.73345947265625,
+   "correct": true
+  },
+  {
+   "id": "mp-0059",
+   "phenomenon": "gender",
+   "margin": 2.5272903442382812,
+   "correct": true
+  },
+  {
+   "id": "mp-0060",
+   "phenomenon": "gender",
+   "margin": 9.113540649414062,
+   "correct": true
+  },
+  {
+   "id": "mp-0061",
+   "phenomenon": "gender",
+   "margin": 4.585113525390625,
+   "correct": true
+  },
+  {
+   "id": "mp-0062",
+   "phenomenon": "gender",
+   "margin": -1.921112060546875,
+   "correct": false
+  },
+  {
+   "id": "mp-0063",
+   "phenomenon": "gender",
+   "margin": 2.524566650390625,
+   "correct": true
+  },
+  {
+   "id": "mp-0064",
+   "phenomenon": "gender",
+   "margin": 2.6044158935546875,
+   "correct": true
+  },
+  {
+   "id": "mp-0065",
+   "phenomenon": "gender",
+   "margin": 1.811492919921875,
+   "correct": true
+  },
+  {
+   "id": "mp-0066",
+   "phenomenon": "gender",
+   "margin": -1.87298583984375,
+   "correct": false
+  },
+  {
+   "id": "mp-0067",
+   "phenomenon": "gender",
+   "margin": -0.07904052734375,
+   "correct": false
+  },
+  {
+   "id": "mp-0068",
+   "phenomenon": "gender",
+   "margin": 3.9005889892578125,
+   "correct": true
+  },
+  {
+   "id": "mp-0069",
+   "phenomenon": "gender",
+   "margin": -2.875274658203125,
+   "correct": false
+  },
+  {
+   "id": "mp-0070",
+   "phenomenon": "gender",
+   "margin": 1.1655426025390625,
+   "correct": true
+  },
+  {
+   "id": "mp-0071",
+   "phenomenon": "gender",
+   "margin": -3.6799697875976562,
+   "correct": false
+  },
+  {
+   "id": "mp-0072",
+   "phenomenon": "gender",
+   "margin": -0.2569427490234375,
+   "correct": false
+  },
+  {
+   "id": "mp-0073",
+   "phenomenon": "gender",
+   "margin": -0.7409210205078125,
+   "correct": false
+  },
+  {
+   "id": "mp-0074",
+   "phenomenon": "gender",
+   "margin": -1.291778564453125,
+   "correct": false
+  },
+  {
+   "id": "mp-0075",
+   "phenomenon": "gender",
+   "margin": 0.01309967041015625,
+   "correct": true
+  },
+  {
+   "id": "mp-0076",
+   "phenomenon": "gender",
+   "margin": -0.02130889892578125,
+   "correct": false
+  },
+  {
+   "id": "mp-0077",
+   "phenomenon": "gender",
+   "margin": -1.04034423828125,
+   "correct": false
+  },
+  {
+   "id": "mp-0078",
+   "phenomenon": "gender",
+   "margin": -1.05645751953125,
+   "correct": false
+  },
+  {
+   "id": "mp-0079",
+   "phenomenon": "gender",
+   "margin": 0.057342529296875,
+   "correct": true
+  },
+  {
+   "id": "mp-0080",
+   "phenomenon": "gender",
+   "margin": 3.94940185546875,
+   "correct": true
+  },
+  {
+   "id": "mp-0081",
+   "phenomenon": "gender",
+   "margin": 0.2581329345703125,
+   "correct": true
+  },
+  {
+   "id": "mp-0082",
+   "phenomenon": "gender",
+   "margin": 1.6759033203125,
+   "correct": true
+  },
+  {
+   "id": "mp-0083",
+   "phenomenon": "gender",
+   "margin": 1.034027099609375,
+   "correct": true
+  },
+  {
+   "id": "mp-0084",
+   "phenomenon": "gender",
+   "margin": 2.5074462890625,
+   "correct": true
+  },
+  {
+   "id": "mp-0085",
+   "phenomenon": "gender",
+   "margin": 1.93414306640625,
+   "correct": true
+  },
+  {
+   "id": "mp-0086",
+   "phenomenon": "gender",
+   "margin": 2.916351318359375,
+   "correct": true
+  },
+  {
+   "id": "mp-0087",
+   "phenomenon": "gender",
+   "margin": 8.628692626953125,
+   "correct": true
+  },
+  {
+   "id": "mp-0088",
+   "phenomenon": "gender",
+   "margin": 1.403900146484375,
+   "correct": true
+  },
+  {
+   "id": "mp-0089",
+   "phenomenon": "gender",
+   "margin": -0.9323272705078125,
+   "correct": false
+  },
+  {
+   "id": "mp-0090",
+   "phenomenon": "gender",
+   "margin": 1.1795806884765625,
+   "correct": true
+  },
+  {
+   "id": "mp-0091",
+   "phenomenon": "gender",
+   "margin": -0.8801498413085938,
+   "correct": false
+  },
+  {
+   "id": "mp-0092",
+   "phenomenon": "gender",
+   "margin": 0.7661590576171875,
+   "correct": true
+  },
+  {
+   "id": "mp-0093",
+   "phenomenon": "gender",
+   "margin": 0.297393798828125,
+   "correct": true
+  },
+  {
+   "id": "mp-0094",
+   "phenomenon": "gender",
+   "margin": 0.5724563598632812,
+   "correct": true
+  },
+  {
+   "id": "mp-0095",
+   "phenomenon": "gender",
+   "margin": -0.7695159912109375,
+   "correct": false
+  },
+  {
+   "id": "mp-0096",
+   "phenomenon": "gender",
+   "margin": 2.648529052734375,
+   "correct": true
+  },
+  {
+   "id": "mp-0097",
+   "phenomenon": "gender",
+   "margin": 5.655364990234375,
+   "correct": true
+  },
+  {
+   "id": "mp-0098",
+   "phenomenon": "gender",
+   "margin": -0.6376800537109375,
+   "correct": false
+  },
+  {
+   "id": "mp-0099",
+   "phenomenon": "gender",
+   "margin": 3.2190704345703125,
+   "correct": true
+  },
+  {
+   "id": "mp-0100",
+   "phenomenon": "gender",
+   "margin": 0.658905029296875,
+   "correct": true
+  },
+  {
+   "id": "mp-0101",
+   "phenomenon": "gender",
+   "margin": 2.77886962890625,
+   "correct": true
+  },
+  {
+   "id": "mp-0102",
+   "phenomenon": "gender",
+   "margin": 0.341461181640625,
+   "correct": true
+  },
+  {
+   "id": "mp-0103",
+   "phenomenon": "gender",
+   "margin": -1.6993560791015625,
+   "correct": false
+  },
+  {
+   "id": "mp-0104",
+   "phenomenon": "gender",
+   "margin": -0.0950469970703125,
+   "correct": false
+  },
+  {
+   "id": "mp-0105",
+   "phenomenon": "gender",
+   "margin": -1.7619476318359375,
+   "correct": false
+  },
+  {
+   "id": "mp-0106",
+   "phenomenon": "gender",
+   "margin": 5.095184326171875,
+   "correct": true
+  },
+  {
+   "id": "mp-0107",
+   "phenomenon": "gender",
+   "margin": -0.08050537109375,
+   "correct": false
+  },
+  {
+   "id": "mp-0108",
+   "phenomenon": "gender",
+   "margin": -1.814971923828125,
+   "correct": false
+  },
+  {
+   "id": "mp-0109",
+   "phenomenon": "gender",
+   "margin": -1.213470458984375,
+   "correct": false
+  },
+  {
+   "id": "mp-0110",
+   "phenomenon": "gender",
+   "margin": -21.130538940429688,
+   "correct": false
+  },
+  {
+   "id": "mp-0111",
+   "phenomenon": "gender",
+   "margin": 3.0525360107421875,
+   "correct": true
+  },
+  {
+   "id": "mp-0112",
+   "phenomenon": "gender",
+   "margin": -1.8597259521484375,
+   "correct": false
+  },
+  {
+   "id": "mp-0113",
+   "phenomenon": "gender",
+   "margin": 0.1920166015625,
+   "correct": true
+  },
+  {
+   "id": "mp-0114",
+   "phenomenon": "gender",
+   "margin": -2.079803466796875,
+   "correct": false
+  },
+  {
+   "id": "mp-0115",
+   "phenomenon": "gender",
+   "margin": 7.6999664306640625,
+   "correct": true
+  },
+  {
+   "id": "mp-0116",
+   "phenomenon": "gender",
+   "margin": 3.01055908203125,
+   "correct": true
+  },
+  {
+   "id": "mp-0117",
+   "phenomenon": "gender",
+   "margin": -1.7394256591796875,
+   "correct": false
+  },
+  {
+   "id": "mp-0118",
+   "phenomenon": "gender",
+   "margin": 0.9239959716796875,
+   "correct": true
+  },
+  {
+   "id": "mp-0119",
+   "phenomenon": "gender",
+   "margin": 1.3001556396484375,
+   "correct": true
+  },
+  {
+   "id": "mp-0120",
+   "phenomenon": "gender",
+   "margin": -1.3738861083984375,
+   "correct": false
+  },
+  {
+   "id": "mp-0121",
+   "phenomenon": "gender",
+   "margin": 1.9794158935546875,
+   "correct": true
+  },
+  {
+   "id": "mp-0122",
+   "phenomenon": "gender",
+   "margin": -0.2317962646484375,
+   "correct": false
+  },
+  {
+   "id": "mp-0123",
+   "phenomenon": "gender",
+   "margin": 2.169677734375,
+   "correct": true
+  },
+  {
+   "id": "mp-0124",
+   "phenomenon": "gender",
+   "margin": 10.923843383789062,
+   "correct": true
+  },
+  {
+   "id": "mp-0125",
+   "phenomenon": "gender",
+   "margin": 0.02313232421875,
+   "correct": true
+  },
+  {
+   "id": "mp-0126",
+   "phenomenon": "gender",
+   "margin": -1.6893768310546875,
+   "correct": false
+  },
+  {
+   "id": "mp-0127",
+   "phenomenon": "gender",
+   "margin": 1.366851806640625,
+   "correct": true
+  },
+  {
+   "id": "mp-0128",
+   "phenomenon": "gender",
+   "margin": 2.0868072509765625,
+   "correct": true
+  },
+  {
+   "id": "mp-0129",
+   "phenomenon": "gender",
+   "margin": -0.14105224609375,
+   "correct": false
+  },
+  {
+   "id": "mp-0130",
+   "phenomenon": "gender",
+   "margin": 0.2431640625,
+   "correct": true
+  },
+  {
+   "id": "mp-0131",
+   "phenomenon": "gender",
+   "margin": -1.70623779296875,
+   "correct": false
+  },
+  {
+   "id": "mp-0132",
+   "phenomenon": "gender",
+   "margin": -0.1538543701171875,
+   "correct": false
+  },
+  {
+   "id": "mp-0133",
+   "phenomenon": "gender",
+   "margin": -0.003265380859375,
+   "correct": false
+  },
+  {
+   "id": "mp-0134",
+   "phenomenon": "gender",
+   "margin": 3.9221878051757812,
+   "correct": true
+  },
+  {
+   "id": "mp-0135",
+   "phenomenon": "gender",
+   "margin": -11.542724609375,
+   "correct": false
+  },
+  {
+   "id": "mp-0136",
+   "phenomenon": "gender",
+   "margin": -7.593780517578125,
+   "correct": false
+  },
+  {
+   "id": "mp-0137",
+   "phenomenon": "gender",
+   "margin": -0.586090087890625,
+   "correct": false
+  },
+  {
+   "id": "mp-0138",
+   "phenomenon": "gender",
+   "margin": 1.0851287841796875,
+   "correct": true
+  },
+  {
+   "id": "mp-0139",
+   "phenomenon": "gender",
+   "margin": 0.82281494140625,
+   "correct": true
+  },
+  {
+   "id": "mp-0140",
+   "phenomenon": "gender",
+   "margin": 0.93365478515625,
+   "correct": true
+  },
+  {
+   "id": "mp-0141",
+   "phenomenon": "gender",
+   "margin": 6.7877349853515625,
+   "correct": true
+  },
+  {
+   "id": "mp-0142",
+   "phenomenon": "gender",
+   "margin": 1.1612091064453125,
+   "correct": true
+  },
+  {
+   "id": "mp-0143",
+   "phenomenon": "gender",
+   "margin": -2.79315185546875,
+   "correct": false
+  },
+  {
+   "id": "mp-0144",
+   "phenomenon": "gender",
+   "margin": -15.892608642578125,
+   "correct": false
+  },
+  {
+   "id": "mp-0145",
+   "phenomenon": "gender",
+   "margin": 1.251373291015625,
+   "correct": true
+  },
+  {
+   "id": "mp-0146",
+   "phenomenon": "gender",
+   "margin": 0.0825653076171875,
+   "correct": true
+  },
+  {
+   "id": "mp-0147",
+   "phenomenon": "gender",
+   "margin": 0.24729156494140625,
+   "correct": true
+  },
+  {
+   "id": "mp-0148",
+   "phenomenon": "gender",
+   "margin": -1.70465087890625,
+   "correct": false
+  },
+  {
+   "id": "mp-0149",
+   "phenomenon": "gender",
+   "margin": 0.4511871337890625,
+   "correct": true
+  },
+  {
+   "id": "mp-0150",
+   "phenomenon": "gender",
+   "margin": -0.081085205078125,
+   "correct": false
+  },
+  {
+   "id": "mp-0151",
+   "phenomenon": "gender",
+   "margin": 3.3035888671875,
+   "correct": true
+  },
+  {
+   "id": "mp-0152",
+   "phenomenon": "gender",
+   "margin": 1.91534423828125,
+   "correct": true
+  },
+  {
+   "id": "mp-0153",
+   "phenomenon": "gender",
+   "margin": 0.7975921630859375,
+   "correct": true
+  },
+  {
+   "id": "mp-0154",
+   "phenomenon": "gender",
+   "margin": 1.9698028564453125,
+   "correct": true
+  },
+  {
+   "id": "mp-0155",
+   "phenomenon": "gender",
+   "margin": -1.5968475341796875,
+   "correct": false
+  },
+  {
+   "id": "mp-0156",
+   "phenomenon": "gender",
+   "margin": -1.6560516357421875,
+   "correct": false
+  },
+  {
+   "id": "mp-0157",
+   "phenomenon": "gender",
+   "margin": -0.7075653076171875,
+   "correct": false
+  },
+  {
+   "id": "mp-0158",
+   "phenomenon": "gender",
+   "margin": 2.459442138671875,
+   "correct": true
+  },
+  {
+   "id": "mp-0159",
+   "phenomenon": "gender",
+   "margin": -2.96240234375,
+   "correct": false
+  },
+  {
+   "id": "mp-0160",
+   "phenomenon": "gender",
+   "margin": 12.571548461914062,
+   "correct": true
+  },
+  {
+   "id": "mp-0161",
+   "phenomenon": "gender",
+   "margin": 5.04986572265625,
+   "correct": true
+  },
+  {
+   "id": "mp-0162",
+   "phenomenon": "gender",
+   "margin": 2.9383697509765625,
+   "correct": true
+  },
+  {
+   "id": "mp-0163",
+   "phenomenon": "gender",
+   "margin": 2.450347900390625,
+   "correct": true
+  },
+  {
+   "id": "mp-0164",
+   "phenomenon": "gender",
+   "margin": 1.6670379638671875,
+   "correct": true
+  },
+  {
+   "id": "mp-0165",
+   "phenomenon": "gender",
+   "margin": 0.1026611328125,
+   "correct": true
+  },
+  {
+   "id": "mp-0166",
+   "phenomenon": "gender",
+   "margin": 1.862274169921875,
+   "correct": true
+  },
+  {
+   "id": "mp-0167",
+   "phenomenon": "gender",
+   "margin": 3.80645751953125,
+   "correct": true
+  },
+  {
+   "id": "mp-0168",
+   "phenomenon": "gender",
+   "margin": 1.1829071044921875,
+   "correct": true
+  },
+  {
+   "id": "mp-0169",
+   "phenomenon": "gender",
+   "margin": -2.3486175537109375,
+   "correct": false
+  },
+  {
+   "id": "mp-0170",
+   "phenomenon": "gender",
+   "margin": 0.006805419921875,
+   "correct": true
+  },
+  {
+   "id": "mp-0171",
+   "phenomenon": "gender",
+   "margin": -2.2924957275390625,
+   "correct": false
+  },
+  {
+   "id": "mp-0172",
+   "phenomenon": "gender",
+   "margin": -2.9490966796875,
+   "correct": false
+  },
+  {
+   "id": "mp-0173",
+   "phenomenon": "gender",
+   "margin": 1.51849365234375,
+   "correct": true
+  },
+  {
+   "id": "mp-0174",
+   "phenomenon": "gender",
+   "margin": 1.1011810302734375,
+   "correct": true
+  },
+  {
+   "id": "mp-0175",
+   "phenomenon": "gender",
+   "margin": -0.016937255859375,
+   "correct": false
+  },
+  {
+   "id": "mp-0176",
+   "phenomenon": "gender",
+   "margin": 0.4835968017578125,
+   "correct": true
+  },
+  {
+   "id": "mp-0177",
+   "phenomenon": "gender",
+   "margin": 0.33667755126953125,
+   "correct": true
+  },
+  {
+   "id": "mp-0178",
+   "phenomenon": "gender",
+   "margin": -2.93988037109375,
+   "correct": false
+  },
+  {
+   "id": "mp-0179",
+   "phenomenon": "gender",
+   "margin": 1.731689453125,
+   "correct": true
+  },
+  {
+   "id": "mp-0180",
+   "phenomenon": "gender",
+   "margin": 4.8655242919921875,
+   "correct": true
+  },
+  {
+   "id": "mp-0181",
+   "phenomenon": "gender",
+   "margin": 3.001190185546875,
+   "correct": true
+  },
+  {
+   "id": "mp-0182",
+   "phenomenon": "gender",
+   "margin": 3.7095794677734375,
+   "correct": true
+  },
+  {
+   "id": "mp-0183",
+   "phenomenon": "gender",
+   "margin": -0.1648101806640625,
+   "correct": false
+  },
+  {
+   "id": "mp-0184",
+   "phenomenon": "gender",
+   "margin": -0.88653564453125,
+   "correct": false
+  },
+  {
+   "id": "mp-0185",
+   "phenomenon": "gender",
+   "margin": -4.8181610107421875,
+   "correct": false
+  },
+  {
+   "id": "mp-0186",
+   "phenomenon": "gender",
+   "margin": 0.9533233642578125,
+   "correct": true
+  },
+  {
+   "id": "mp-0187",
+   "phenomenon": "gender",
+   "margin": 2.17047119140625,
+   "correct": true
+  },
+  {
+   "id": "mp-0188",
+   "phenomenon": "gender",
+   "margin": 0.4986572265625,
+   "correct": true
+  },
+  {
+   "id": "mp-0189",
+   "phenomenon": "gender",
+   "margin": 0.2261810302734375,
+   "correct": true
+  },
+  {
+   "id": "mp-0190",
+   "phenomenon": "gender",
+   "margin": 2.950592041015625,
+   "correct": true
+  },
+  {
+   "id": "mp-0191",
+   "phenomenon": "gender",
+   "margin": 1.783447265625,
+   "correct": true
+  },
+  {
+   "id": "mp-0192",
+   "phenomenon": "gender",
+   "margin": -1.098419189453125,
+   "correct": false
+  },
+  {
+   "id": "mp-0193",
+   "phenomenon": "gender",
+   "margin": 0.7853240966796875,
+   "correct": true
+  },
+  {
+   "id": "mp-0194",
+   "phenomenon": "gender",
+   "margin": 7.8374786376953125,
+   "correct": true
+  },
+  {
+   "id": "mp-0195",
+   "phenomenon": "gender",
+   "margin": 2.0923614501953125,
+   "correct": true
+  },
+  {
+   "id": "mp-0196",
+   "phenomenon": "gender",
+   "margin": -9.732635498046875,
+   "correct": false
+  },
+  {
+   "id": "mp-0197",
+   "phenomenon": "gender",
+   "margin": -0.351898193359375,
+   "correct": false
+  },
+  {
+   "id": "mp-0198",
+   "phenomenon": "gender",
+   "margin": 2.1172027587890625,
+   "correct": true
+  },
+  {
+   "id": "mp-0199",
+   "phenomenon": "gender",
+   "margin": 4.2332916259765625,
+   "correct": true
+  },
+  {
+   "id": "mp-0200",
+   "phenomenon": "gender",
+   "margin": 4.72821044921875,
+   "correct": true
+  },
+  {
+   "id": "mp-0201",
+   "phenomenon": "gender",
+   "margin": 2.463226318359375,
+   "correct": true
+  },
+  {
+   "id": "mp-0202",
+   "phenomenon": "gender",
+   "margin": -0.7358856201171875,
+   "correct": false
+  },
+  {
+   "id": "mp-0203",
+   "phenomenon": "gender",
+   "margin": -3.1724700927734375,
+   "correct": false
+  },
+  {
+   "id": "mp-0204",
+   "phenomenon": "gender",
+   "margin": 3.138824462890625,
+   "correct": true
+  },
+  {
+   "id": "mp-0205",
+   "phenomenon": "gender",
+   "margin": 1.74993896484375,
+   "correct": true
+  },
+  {
+   "id": "mp-0206",
+   "phenomenon": "gender",
+   "margin": 6.583442687988281,
+   "correct": true
+  },
+  {
+   "id": "mp-0207",
+   "phenomenon": "gender",
+   "margin": 2.208892822265625,
+   "correct": true
+  },
+  {
+   "id": "mp-0208",
+   "phenomenon": "gender",
+   "margin": -0.48663330078125,
+   "correct": false
+  },
+  {
+   "id": "mp-0209",
+   "phenomenon": "gender",
+   "margin": -0.5399932861328125,
+   "correct": false
+  },
+  {
+   "id": "mp-0210",
+   "phenomenon": "gender",
+   "margin": 3.420166015625,
+   "correct": true
+  },
+  {
+   "id": "mp-0211",
+   "phenomenon": "gender",
+   "margin": 3.6868438720703125,
+   "correct": true
+  },
+  {
+   "id": "mp-0212",
+   "phenomenon": "gender",
+   "margin": -1.5645065307617188,
+   "correct": false
+  },
+  {
+   "id": "mp-0213",
+   "phenomenon": "gender",
+   "margin": 3.613494873046875,
+   "correct": true
+  },
+  {
+   "id": "mp-0214",
+   "phenomenon": "gender",
+   "margin": 4.236175537109375,
+   "correct": true
+  },
+  {
+   "id": "mp-0215",
+   "phenomenon": "gender",
+   "margin": 15.110885620117188,
+   "correct": true
+  },
+  {
+   "id": "mp-0216",
+   "phenomenon": "gender",
+   "margin": -3.5191726684570312,
+   "correct": false
+  },
+  {
+   "id": "mp-0217",
+   "phenomenon": "gender",
+   "margin": 0.26446533203125,
+   "correct": true
+  },
+  {
+   "id": "mp-0218",
+   "phenomenon": "gender",
+   "margin": -1.3206634521484375,
+   "correct": false
+  },
+  {
+   "id": "mp-0219",
+   "phenomenon": "gender",
+   "margin": 2.5224151611328125,
+   "correct": true
+  },
+  {
+   "id": "mp-0220",
+   "phenomenon": "gender",
+   "margin": -1.1812744140625,
+   "correct": false
+  },
+  {
+   "id": "mp-0221",
+   "phenomenon": "gender",
+   "margin": 3.331329345703125,
+   "correct": true
+  },
+  {
+   "id": "mp-0222",
+   "phenomenon": "gender",
+   "margin": 16.428375244140625,
+   "correct": true
+  },
+  {
+   "id": "mp-0223",
+   "phenomenon": "gender",
+   "margin": -1.9904632568359375,
+   "correct": false
+  },
+  {
+   "id": "mp-0224",
+   "phenomenon": "gender",
+   "margin": -2.1406097412109375,
+   "correct": false
+  },
+  {
+   "id": "mp-0225",
+   "phenomenon": "gender",
+   "margin": 1.1021575927734375,
+   "correct": true
+  },
+  {
+   "id": "mp-0226",
+   "phenomenon": "gender",
+   "margin": 0.6211090087890625,
+   "correct": true
+  },
+  {
+   "id": "mp-0227",
+   "phenomenon": "gender",
+   "margin": -0.4026031494140625,
+   "correct": false
+  },
+  {
+   "id": "mp-0228",
+   "phenomenon": "gender",
+   "margin": -10.739852905273438,
+   "correct": false
+  },
+  {
+   "id": "mp-0229",
+   "phenomenon": "gender",
+   "margin": 2.3270721435546875,
+   "correct": true
+  },
+  {
+   "id": "mp-0230",
+   "phenomenon": "gender",
+   "margin": -2.33636474609375,
+   "correct": false
+  },
+  {
+   "id": "mp-0231",
+   "phenomenon": "gender",
+   "margin": 1.9817123413085938,
+   "correct": true
+  },
+  {
+   "id": "mp-0232",
+   "phenomenon": "gender",
+   "margin": 3.82080078125,
+   "correct": true
+  },
+  {
+   "id": "mp-0233",
+   "phenomenon": "gender",
+   "margin": -1.0424346923828125,
+   "correct": false
+  },
+  {
+   "id": "mp-0234",
+   "phenomenon": "gender",
+   "margin": 1.7993316650390625,
+   "correct": true
+  },
+  {
+   "id": "mp-0235",
+   "phenomenon": "gender",
+   "margin": 5.875091552734375,
+   "correct": true
+  },
+  {
+   "id": "mp-0236",
+   "phenomenon": "gender",
+   "margin": -1.5558013916015625,
+   "correct": false
+  },
+  {
+   "id": "mp-0237",
+   "phenomenon": "gender",
+   "margin": -0.7447967529296875,
+   "correct": false
+  },
+  {
+   "id": "mp-0238",
+   "phenomenon": "gender",
+   "margin": 0.14090728759765625,
+   "correct": true
+  },
+  {
+   "id": "mp-0239",
+   "phenomenon": "gender",
+   "margin": -3.2540740966796875,
+   "correct": false
+  },
+  {
+   "id": "mp-0240",
+   "phenomenon": "gender",
+   "margin": 1.8484725952148438,
+   "correct": true
+  },
+  {
+   "id": "mp-0241",
+   "phenomenon": "gender",
+   "margin": 0.4338531494140625,
+   "correct": true
+  },
+  {
+   "id": "mp-0242",
+   "phenomenon": "gender",
+   "margin": -0.503692626953125,
+   "correct": false
+  },
+  {
+   "id": "mp-0243",
+   "phenomenon": "gender",
+   "margin": 1.4044189453125,
+   "correct": true
+  },
+  {
+   "id": "mp-0244",
+   "phenomenon": "gender",
+   "margin": 0.256561279296875,
+   "correct": true
+  },
+  {
+   "id": "mp-0245",
+   "phenomenon": "gender",
+   "margin": 0.711700439453125,
+   "correct": true
+  },
+  {
+   "id": "mp-0246",
+   "phenomenon": "gender",
+   "margin": -1.6855621337890625,
+   "correct": false
+  },
+  {
+   "id": "mp-0247",
+   "phenomenon": "gender",
+   "margin": 2.086700439453125,
+   "correct": true
+  },
+  {
+   "id": "mp-0248",
+   "phenomenon": "gender",
+   "margin": -0.184478759765625,
+   "correct": false
+  },
+  {
+   "id": "mp-0249",
+   "phenomenon": "gender",
+   "margin": 3.84661865234375,
+   "correct": true
+  },
+  {
+   "id": "mp-0250",
+   "phenomenon": "gender",
+   "margin": 4.4496307373046875,
+   "correct": true
+  },
+  {
+   "id": "mp-0251",
+   "phenomenon": "gender",
+   "margin": 5.748626708984375,
+   "correct": true
+  },
+  {
+   "id": "mp-0252",
+   "phenomenon": "gender",
+   "margin": 6.769073486328125,
+   "correct": true
+  },
+  {
+   "id": "mp-0253",
+   "phenomenon": "gender",
+   "margin": 0.0149078369140625,
+   "correct": true
+  },
+  {
+   "id": "mp-0254",
+   "phenomenon": "gender",
+   "margin": 0.2611083984375,
+   "correct": true
+  },
+  {
+   "id": "mp-0255",
+   "phenomenon": "gender",
+   "margin": 0.4714202880859375,
+   "correct": true
+  },
+  {
+   "id": "mp-0256",
+   "phenomenon": "gender",
+   "margin": 2.9304656982421875,
+   "correct": true
+  },
+  {
+   "id": "mp-0257",
+   "phenomenon": "gender",
+   "margin": -1.50311279296875,
+   "correct": false
+  },
+  {
+   "id": "mp-0258",
+   "phenomenon": "gender",
+   "margin": 5.3411865234375,
+   "correct": true
+  },
+  {
+   "id": "mp-0259",
+   "phenomenon": "gender",
+   "margin": 3.2189788818359375,
+   "correct": true
+  },
+  {
+   "id": "mp-0260",
+   "phenomenon": "gender",
+   "margin": -0.2017974853515625,
+   "correct": false
+  },
+  {
+   "id": "mp-0261",
+   "phenomenon": "gender",
+   "margin": 1.5641326904296875,
+   "correct": true
+  },
+  {
+   "id": "mp-0262",
+   "phenomenon": "gender",
+   "margin": -0.32527923583984375,
+   "correct": false
+  },
+  {
+   "id": "mp-0263",
+   "phenomenon": "gender",
+   "margin": -14.061935424804688,
+   "correct": false
+  },
+  {
+   "id": "mp-0264",
+   "phenomenon": "gender",
+   "margin": 2.2345123291015625,
+   "correct": true
+  },
+  {
+   "id": "mp-0265",
+   "phenomenon": "gender",
+   "margin": 1.8484039306640625,
+   "correct": true
+  },
+  {
+   "id": "mp-0266",
+   "phenomenon": "gender",
+   "margin": -8.231407165527344,
+   "correct": false
+  },
+  {
+   "id": "mp-0267",
+   "phenomenon": "gender",
+   "margin": 13.4296875,
+   "correct": true
+  },
+  {
+   "id": "mp-0268",
+   "phenomenon": "gender",
+   "margin": 1.2087554931640625,
+   "correct": true
+  },
+  {
+   "id": "mp-0269",
+   "phenomenon": "gender",
+   "margin": 1.1031036376953125,
+   "correct": true
+  },
+  {
+   "id": "mp-0270",
+   "phenomenon": "gender",
+   "margin": 0.6832122802734375,
+   "correct": true
+  },
+  {
+   "id": "mp-0271",
+   "phenomenon": "gender",
+   "margin": 4.5546722412109375,
+   "correct": true
+  },
+  {
+   "id": "mp-0272",
+   "phenomenon": "gender",
+   "margin": 2.416961669921875,
+   "correct": true
+  },
+  {
+   "id": "mp-0273",
+   "phenomenon": "gender",
+   "margin": -2.9604949951171875,
+   "correct": false
+  },
+  {
+   "id": "mp-0274",
+   "phenomenon": "gender",
+   "margin": -0.755096435546875,
+   "correct": false
+  },
+  {
+   "id": "mp-0275",
+   "phenomenon": "gender",
+   "margin": 4.648345947265625,
+   "correct": true
+  },
+  {
+   "id": "mp-0276",
+   "phenomenon": "gender",
+   "margin": 6.552276611328125,
+   "correct": true
+  },
+  {
+   "id": "mp-0277",
+   "phenomenon": "gender",
+   "margin": 2.581756591796875,
+   "correct": true
+  },
+  {
+   "id": "mp-0278",
+   "phenomenon": "gender",
+   "margin": -0.03369140625,
+   "correct": false
+  },
+  {
+   "id": "mp-0279",
+   "phenomenon": "gender",
+   "margin": -2.392425537109375,
+   "correct": false
+  },
+  {
+   "id": "mp-0280",
+   "phenomenon": "gender",
+   "margin": -0.38995361328125,
+   "correct": false
+  },
+  {
+   "id": "mp-0281",
+   "phenomenon": "gender",
+   "margin": -1.2401275634765625,
+   "correct": false
+  },
+  {
+   "id": "mp-0282",
+   "phenomenon": "gender",
+   "margin": -0.1380615234375,
+   "correct": false
+  },
+  {
+   "id": "mp-0283",
+   "phenomenon": "gender",
+   "margin": -1.7311439514160156,
+   "correct": false
+  },
+  {
+   "id": "mp-0284",
+   "phenomenon": "gender",
+   "margin": 3.9076690673828125,
+   "correct": true
+  },
+  {
+   "id": "mp-0285",
+   "phenomenon": "gender",
+   "margin": 0.63525390625,
+   "correct": true
+  },
+  {
+   "id": "mp-0286",
+   "phenomenon": "gender",
+   "margin": 3.48858642578125,
+   "correct": true
+  },
+  {
+   "id": "mp-0287",
+   "phenomenon": "gender",
+   "margin": 2.3971405029296875,
+   "correct": true
+  },
+  {
+   "id": "mp-0288",
+   "phenomenon": "gender",
+   "margin": 4.36279296875,
+   "correct": true
+  },
+  {
+   "id": "mp-0289",
+   "phenomenon": "gender",
+   "margin": -3.2660064697265625,
+   "correct": false
+  },
+  {
+   "id": "mp-0290",
+   "phenomenon": "gender",
+   "margin": 1.4518585205078125,
+   "correct": true
+  },
+  {
+   "id": "mp-0291",
+   "phenomenon": "gender",
+   "margin": 2.983245849609375,
+   "correct": true
+  },
+  {
+   "id": "mp-0292",
+   "phenomenon": "gender",
+   "margin": 4.3787994384765625,
+   "correct": true
+  },
+  {
+   "id": "mp-0293",
+   "phenomenon": "gender",
+   "margin": 5.11376953125,
+   "correct": true
+  },
+  {
+   "id": "mp-0294",
+   "phenomenon": "gender",
+   "margin": 7.8648681640625,
+   "correct": true
+  },
+  {
+   "id": "mp-0295",
+   "phenomenon": "gender",
+   "margin": 3.48297119140625,
+   "correct": true
+  },
+  {
+   "id": "mp-0296",
+   "phenomenon": "gender",
+   "margin": 1.66619873046875,
+   "correct": true
+  },
+  {
+   "id": "mp-0297",
+   "phenomenon": "gender",
+   "margin": 3.23858642578125,
+   "correct": true
+  },
+  {
+   "id": "mp-0298",
+   "phenomenon": "gender",
+   "margin": 2.1520538330078125,
+   "correct": true
+  },
+  {
+   "id": "mp-0299",
+   "phenomenon": "gender",
+   "margin": -0.0807952880859375,
+   "correct": false
+  },
+  {
+   "id": "mp-0300",
+   "phenomenon": "v2",
+   "margin": 17.975173950195312,
+   "correct": true
+  },
+  {
+   "id": "mp-0301",
+   "phenomenon": "v2",
+   "margin": 8.173728942871094,
+   "correct": true
+  },
+  {
+   "id": "mp-0302",
+   "phenomenon": "v2",
+   "margin": -1.8196258544921875,
+   "correct": false
+  },
+  {
+   "id": "mp-0303",
+   "phenomenon": "v2",
+   "margin": 6.9442138671875,
+   "correct": true
+  },
+  {
+   "id": "mp-0304",
+   "phenomenon": "v2",
+   "margin": 2.3463973999023438,
+   "correct": true
+  },
+  {
+   "id": "mp-0305",
+   "phenomenon": "v2",
+   "margin": 2.619415283203125,
+   "correct": true
+  },
+  {
+   "id": "mp-0306",
+   "phenomenon": "v2",
+   "margin": 1.602447509765625,
+   "correct": true
+  },
+  {
+   "id": "mp-0307",
+   "phenomenon": "v2",
+   "margin": 1.983428955078125,
+   "correct": true
+  },
+  {
+   "id": "mp-0308",
+   "phenomenon": "v2",
+   "margin": 0.4736328125,
+   "correct": true
+  },
+  {
+   "id": "mp-0309",
+   "phenomenon": "v2",
+   "margin": -5.979759216308594,
+   "correct": false
+  },
+  {
+   "id": "mp-0310",
+   "phenomenon": "v2",
+   "margin": -2.030426025390625,
+   "correct": false
+  },
+  {
+   "id": "mp-0311",
+   "phenomenon": "v2",
+   "margin": 0.034393310546875,
+   "correct": true
+  },
+  {
+   "id": "mp-0312",
+   "phenomenon": "v2",
+   "margin": -2.1754531860351562,
+   "correct": false
+  },
+  {
+   "id": "mp-0313",
+   "phenomenon": "v2",
+   "margin": -2.1108932495117188,
+   "correct": false
+  },
+  {
+   "id": "mp-0314",
+   "phenomenon": "v2",
+   "margin": 0.956573486328125,
+   "correct": true
+  },
+  {
+   "id": "mp-0315",
+   "phenomenon": "v2",
+   "margin": -3.7198944091796875,
+   "correct": false
+  },
+  {
+   "id": "mp-0316",
+   "phenomenon": "v2",
+   "margin": 4.2093048095703125,
+   "correct": true
+  },
+  {
+   "id": "mp-0317",
+   "phenomenon": "v2",
+   "margin": 1.8848876953125,
+   "correct": true
+  },
+  {
+   "id": "mp-0318",
+   "phenomenon": "v2",
+   "margin": 1.68255615234375,
+   "correct": true
+  },
+  {
+   "id": "mp-0319",
+   "phenomenon": "v2",
+   "margin": 0.6459732055664062,
+   "correct": true
+  },
+  {
+   "id": "mp-0320",
+   "phenomenon": "v2",
+   "margin": 2.265228271484375,
+   "correct": true
+  },
+  {
+   "id": "mp-0321",
+   "phenomenon": "v2",
+   "margin": 0.9183807373046875,
+   "correct": true
+  },
+  {
+   "id": "mp-0322",
+   "phenomenon": "v2",
+   "margin": -2.84649658203125,
+   "correct": false
+  },
+  {
+   "id": "mp-0323",
+   "phenomenon": "v2",
+   "margin": -0.8073501586914062,
+   "correct": false
+  },
+  {
+   "id": "mp-0324",
+   "phenomenon": "v2",
+   "margin": 3.4139862060546875,
+   "correct": true
+  },
+  {
+   "id": "mp-0325",
+   "phenomenon": "v2",
+   "margin": 4.6622161865234375,
+   "correct": true
+  },
+  {
+   "id": "mp-0326",
+   "phenomenon": "v2",
+   "margin": -1.75762939453125,
+   "correct": false
+  },
+  {
+   "id": "mp-0327",
+   "phenomenon": "v2",
+   "margin": -0.7431182861328125,
+   "correct": false
+  },
+  {
+   "id": "mp-0328",
+   "phenomenon": "v2",
+   "margin": 1.1068267822265625,
+   "correct": true
+  },
+  {
+   "id": "mp-0329",
+   "phenomenon": "v2",
+   "margin": -0.91534423828125,
+   "correct": false
+  },
+  {
+   "id": "mp-0330",
+   "phenomenon": "v2",
+   "margin": 3.54345703125,
+   "correct": true
+  },
+  {
+   "id": "mp-0331",
+   "phenomenon": "v2",
+   "margin": -0.24285888671875,
+   "correct": false
+  },
+  {
+   "id": "mp-0332",
+   "phenomenon": "v2",
+   "margin": 0.3849945068359375,
+   "correct": true
+  },
+  {
+   "id": "mp-0333",
+   "phenomenon": "v2",
+   "margin": 0.2170867919921875,
+   "correct": true
+  },
+  {
+   "id": "mp-0334",
+   "phenomenon": "v2",
+   "margin": 1.2863922119140625,
+   "correct": true
+  },
+  {
+   "id": "mp-0335",
+   "phenomenon": "v2",
+   "margin": -1.108306884765625,
+   "correct": false
+  },
+  {
+   "id": "mp-0336",
+   "phenomenon": "v2",
+   "margin": 3.0120162963867188,
+   "correct": true
+  },
+  {
+   "id": "mp-0337",
+   "phenomenon": "v2",
+   "margin": -2.1580429077148438,
+   "correct": false
+  },
+  {
+   "id": "mp-0338",
+   "phenomenon": "v2",
+   "margin": 0.299896240234375,
+   "correct": true
+  },
+  {
+   "id": "mp-0339",
+   "phenomenon": "v2",
+   "margin": -0.871246337890625,
+   "correct": false
+  },
+  {
+   "id": "mp-0340",
+   "phenomenon": "v2",
+   "margin": 0.297637939453125,
+   "correct": true
+  },
+  {
+   "id": "mp-0341",
+   "phenomenon": "v2",
+   "margin": 3.2359161376953125,
+   "correct": true
+  },
+  {
+   "id": "mp-0342",
+   "phenomenon": "v2",
+   "margin": 0.1566619873046875,
+   "correct": true
+  },
+  {
+   "id": "mp-0343",
+   "phenomenon": "v2",
+   "margin": -3.27899169921875,
+   "correct": false
+  },
+  {
+   "id": "mp-0344",
+   "phenomenon": "v2",
+   "margin": 16.862899780273438,
+   "correct": true
+  },
+  {
+   "id": "mp-0345",
+   "phenomenon": "v2",
+   "margin": 0.87030029296875,
+   "correct": true
+  },
+  {
+   "id": "mp-0346",
+   "phenomenon": "v2",
+   "margin": -2.9386749267578125,
+   "correct": false
+  },
+  {
+   "id": "mp-0347",
+   "phenomenon": "v2",
+   "margin": 0.889984130859375,
+   "correct": true
+  },
+  {
+   "id": "mp-0348",
+   "phenomenon": "v2",
+   "margin": 8.757125854492188,
+   "correct": true
+  },
+  {
+   "id": "mp-0349",
+   "phenomenon": "v2",
+   "margin": -4.226509094238281,
+   "correct": false
+  },
+  {
+   "id": "mp-0350",
+   "phenomenon": "v2",
+   "margin": -0.937591552734375,
+   "correct": false
+  },
+  {
+   "id": "mp-0351",
+   "phenomenon": "v2",
+   "margin": -1.9092559814453125,
+   "correct": false
+  },
+  {
+   "id": "mp-0352",
+   "phenomenon": "v2",
+   "margin": -9.172904968261719,
+   "correct": false
+  },
+  {
+   "id": "mp-0353",
+   "phenomenon": "v2",
+   "margin": 12.276123046875,
+   "correct": true
+  },
+  {
+   "id": "mp-0354",
+   "phenomenon": "v2",
+   "margin": 3.6539154052734375,
+   "correct": true
+  },
+  {
+   "id": "mp-0355",
+   "phenomenon": "v2",
+   "margin": 0.041748046875,
+   "correct": true
+  },
+  {
+   "id": "mp-0356",
+   "phenomenon": "v2",
+   "margin": 3.9387664794921875,
+   "correct": true
+  },
+  {
+   "id": "mp-0357",
+   "phenomenon": "v2",
+   "margin": -1.5634307861328125,
+   "correct": false
+  },
+  {
+   "id": "mp-0358",
+   "phenomenon": "v2",
+   "margin": 2.7816238403320312,
+   "correct": true
+  },
+  {
+   "id": "mp-0359",
+   "phenomenon": "v2",
+   "margin": -0.06858062744140625,
+   "correct": false
+  },
+  {
+   "id": "mp-0360",
+   "phenomenon": "v2",
+   "margin": 1.4415283203125,
+   "correct": true
+  },
+  {
+   "id": "mp-0361",
+   "phenomenon": "v2",
+   "margin": 0.794464111328125,
+   "correct": true
+  },
+  {
+   "id": "mp-0362",
+   "phenomenon": "v2",
+   "margin": 4.1280670166015625,
+   "correct": true
+  },
+  {
+   "id": "mp-0363",
+   "phenomenon": "v2",
+   "margin": -4.620819091796875,
+   "correct": false
+  },
+  {
+   "id": "mp-0364",
+   "phenomenon": "v2",
+   "margin": 2.6595840454101562,
+   "correct": true
+  },
+  {
+   "id": "mp-0365",
+   "phenomenon": "v2",
+   "margin": 2.0554962158203125,
+   "correct": true
+  },
+  {
+   "id": "mp-0366",
+   "phenomenon": "v2",
+   "margin": 5.8169097900390625,
+   "correct": true
+  },
+  {
+   "id": "mp-0367",
+   "phenomenon": "v2",
+   "margin": 3.6744232177734375,
+   "correct": true
+  },
+  {
+   "id": "mp-0368",
+   "phenomenon": "v2",
+   "margin": 17.950286865234375,
+   "correct": true
+  },
+  {
+   "id": "mp-0369",
+   "phenomenon": "v2",
+   "margin": 0.4517974853515625,
+   "correct": true
+  },
+  {
+   "id": "mp-0370",
+   "phenomenon": "v2",
+   "margin": 0.4902191162109375,
+   "correct": true
+  },
+  {
+   "id": "mp-0371",
+   "phenomenon": "v2",
+   "margin": 1.4188079833984375,
+   "correct": true
+  },
+  {
+   "id": "mp-0372",
+   "phenomenon": "v2",
+   "margin": 5.129058837890625,
+   "correct": true
+  },
+  {
+   "id": "mp-0373",
+   "phenomenon": "v2",
+   "margin": -1.9760894775390625,
+   "correct": false
+  },
+  {
+   "id": "mp-0374",
+   "phenomenon": "v2",
+   "margin": 0.7049636840820312,
+   "correct": true
+  },
+  {
+   "id": "mp-0375",
+   "phenomenon": "v2",
+   "margin": 0.7467727661132812,
+   "correct": true
+  },
+  {
+   "id": "mp-0376",
+   "phenomenon": "v2",
+   "margin": 14.2841796875,
+   "correct": true
+  },
+  {
+   "id": "mp-0377",
+   "phenomenon": "v2",
+   "margin": 1.296356201171875,
+   "correct": true
+  },
+  {
+   "id": "mp-0378",
+   "phenomenon": "v2",
+   "margin": 1.00164794921875,
+   "correct": true
+  },
+  {
+   "id": "mp-0379",
+   "phenomenon": "v2",
+   "margin": 7.433929443359375,
+   "correct": true
+  },
+  {
+   "id": "mp-0380",
+   "phenomenon": "v2",
+   "margin": 11.998977661132812,
+   "correct": true
+  },
+  {
+   "id": "mp-0381",
+   "phenomenon": "v2",
+   "margin": 2.2433013916015625,
+   "correct": true
+  },
+  {
+   "id": "mp-0382",
+   "phenomenon": "v2",
+   "margin": -2.1559829711914062,
+   "correct": false
+  },
+  {
+   "id": "mp-0383",
+   "phenomenon": "v2",
+   "margin": 17.424606323242188,
+   "correct": true
+  },
+  {
+   "id": "mp-0384",
+   "phenomenon": "v2",
+   "margin": 0.021026611328125,
+   "correct": true
+  },
+  {
+   "id": "mp-0385",
+   "phenomenon": "v2",
+   "margin": -0.772796630859375,
+   "correct": false
+  },
+  {
+   "id": "mp-0386",
+   "phenomenon": "v2",
+   "margin": 2.411956787109375,
+   "correct": true
+  },
+  {
+   "id": "mp-0387",
+   "phenomenon": "v2",
+   "margin": 1.9496917724609375,
+   "correct": true
+  },
+  {
+   "id": "mp-0388",
+   "phenomenon": "v2",
+   "margin": -2.1302947998046875,
+   "correct": false
+  },
+  {
+   "id": "mp-0389",
+   "phenomenon": "v2",
+   "margin": 2.0700531005859375,
+   "correct": true
+  },
+  {
+   "id": "mp-0390",
+   "phenomenon": "v2",
+   "margin": 10.54425048828125,
+   "correct": true
+  },
+  {
+   "id": "mp-0391",
+   "phenomenon": "v2",
+   "margin": -1.7137069702148438,
+   "correct": false
+  },
+  {
+   "id": "mp-0392",
+   "phenomenon": "v2",
+   "margin": 2.602752685546875,
+   "correct": true
+  },
+  {
+   "id": "mp-0393",
+   "phenomenon": "v2",
+   "margin": -1.6686248779296875,
+   "correct": false
+  },
+  {
+   "id": "mp-0394",
+   "phenomenon": "v2",
+   "margin": -0.30208587646484375,
+   "correct": false
+  },
+  {
+   "id": "mp-0395",
+   "phenomenon": "v2",
+   "margin": 4.059600830078125,
+   "correct": true
+  },
+  {
+   "id": "mp-0396",
+   "phenomenon": "v2",
+   "margin": -6.51995849609375,
+   "correct": false
+  },
+  {
+   "id": "mp-0397",
+   "phenomenon": "v2",
+   "margin": -9.410812377929688,
+   "correct": false
+  },
+  {
+   "id": "mp-0398",
+   "phenomenon": "v2",
+   "margin": 2.8843154907226562,
+   "correct": true
+  },
+  {
+   "id": "mp-0399",
+   "phenomenon": "v2",
+   "margin": -0.6458892822265625,
+   "correct": false
+  },
+  {
+   "id": "mp-0400",
+   "phenomenon": "v2",
+   "margin": -9.66815185546875,
+   "correct": false
+  },
+  {
+   "id": "mp-0401",
+   "phenomenon": "v2",
+   "margin": 4.2774505615234375,
+   "correct": true
+  },
+  {
+   "id": "mp-0402",
+   "phenomenon": "v2",
+   "margin": -4.6714630126953125,
+   "correct": false
+  },
+  {
+   "id": "mp-0403",
+   "phenomenon": "v2",
+   "margin": -1.0354232788085938,
+   "correct": false
+  }
+ ]
+}

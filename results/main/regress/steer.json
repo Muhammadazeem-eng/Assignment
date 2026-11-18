@@ -1,0 +1,2915 @@
+{
+ "minimal_pairs": {
+  "gender": {
+   "k": 206,
+   "n": 300,
+   "acc": 0.6866666666666666,
+   "ci95": [
+    0.6320966534895827,
+    0.7365164659779293
+   ],
+   "mean_margin": 1.324576301574707
+  },
+  "v2": {
+   "k": 66,
+   "n": 104,
+   "acc": 0.6346153846153846,
+   "ci95": [
+    0.5388083768716194,
+    0.720831687815848
+   ],
+   "mean_margin": 1.5632953643798828
+  },
+  "all": {
+   "k": 272,
+   "n": 404,
+   "acc": 0.6732673267326733,
+   "ci95": [
+    0.6260862118885251,
+    0.7171843127465294
+   ],
+   "mean_margin": 1.3860287335839603
+  }
+ },
+ "minimal_pairs_rows": [
+  {
+   "id": "mp-0000",
+   "phenomenon": "gender",
+   "margin": 9.454093933105469,
+   "correct": true
+  },
+  {
+   "id": "mp-0001",
+   "phenomenon": "gender",
+   "margin": -0.5574493408203125,
+   "correct": false
+  },
+  {
+   "id": "mp-0002",
+   "phenomenon": "gender",
+   "margin": 1.1404495239257812,
+   "correct": true
+  },
+  {
+   "id": "mp-0003",
+   "phenomenon": "gender",
+   "margin": 4.431632995605469,
+   "correct": true
+  },
+  {
+   "id": "mp-0004",
+   "phenomenon": "gender",
+   "margin": -8.519058227539062,
+   "correct": false
+  },
+  {
+   "id": "mp-0005",
+   "phenomenon": "gender",
+   "margin": 1.6169281005859375,
+   "correct": true
+  },
+  {
+   "id": "mp-0006",
+   "phenomenon": "gender",
+   "margin": 1.2844696044921875,
+   "correct": true
+  },
+  {
+   "id": "mp-0007",
+   "phenomenon": "gender",
+   "margin": -0.241851806640625,
+   "correct": false
+  },
+  {
+   "id": "mp-0008",
+   "phenomenon": "gender",
+   "margin": 1.2037200927734375,
+   "correct": true
+  },
+  {
+   "id": "mp-0009",
+   "phenomenon": "gender",
+   "margin": 5.550193786621094,
+   "correct": true
+  },
+  {
+   "id": "mp-0010",
+   "phenomenon": "gender",
+   "margin": -4.072052001953125,
+   "correct": false
+  },
+  {
+   "id": "mp-0011",
+   "phenomenon": "gender",
+   "margin": -1.6773757934570312,
+   "correct": false
+  },
+  {
+   "id": "mp-0012",
+   "phenomenon": "gender",
+   "margin": 1.635955810546875,
+   "correct": true
+  },
+  {
+   "id": "mp-0013",
+   "phenomenon": "gender",
+   "margin": 1.7099609375,
+   "correct": true
+  },
+  {
+   "id": "mp-0014",
+   "phenomenon": "gender",
+   "margin": -2.8257293701171875,
+   "correct": false
+  },
+  {
+   "id": "mp-0015",
+   "phenomenon": "gender",
+   "margin": -1.7668037414550781,
+   "correct": false
+  },
+  {
+   "id": "mp-0016",
+   "phenomenon": "gender",
+   "margin": -0.1335601806640625,
+   "correct": false
+  },
+  {
+   "id": "mp-0017",
+   "phenomenon": "gender",
+   "margin": 1.0331268310546875,
+   "correct": true
+  },
+  {
+   "id": "mp-0018",
+   "phenomenon": "gender",
+   "margin": 1.015777587890625,
+   "correct": true
+  },
+  {
+   "id": "mp-0019",
+   "phenomenon": "gender",
+   "margin": 1.379913330078125,
+   "correct": true
+  },
+  {
+   "id": "mp-0020",
+   "phenomenon": "gender",
+   "margin": 16.1192626953125,
+   "correct": true
+  },
+  {
+   "id": "mp-0021",
+   "phenomenon": "gender",
+   "margin": 1.255218505859375,
+   "correct": true
+  },
+  {
+   "id": "mp-0022",
+   "phenomenon": "gender",
+   "margin": 0.6048431396484375,
+   "correct": true
+  },
+  {
+   "id": "mp-0023",
+   "phenomenon": "gender",
+   "margin": 0.093719482421875,
+   "correct": true
+  },
+  {
+   "id": "mp-0024",
+   "phenomenon": "gender",
+   "margin": 3.68890380859375,
+   "correct": true
+  },
+  {
+   "id": "mp-0025",
+   "phenomenon": "gender",
+   "margin": -1.4023513793945312,
+   "correct": false
+  },
+  {
+   "id": "mp-0026",
+   "phenomenon": "gender",
+   "margin": 1.0240478515625,
+   "correct": true
+  },
+  {
+   "id": "mp-0027",
+   "phenomenon": "gender",
+   "margin": 1.746063232421875,
+   "correct": true
+  },
+  {
+   "id": "mp-0028",
+   "phenomenon": "gender",
+   "margin": 3.4730377197265625,
+   "correct": true
+  },
+  {
+   "id": "mp-0029",
+   "phenomenon": "gender",
+   "margin": 9.886764526367188,
+   "correct": true
+  },
+  {
+   "id": "mp-0030",
+   "phenomenon": "gender",
+   "margin": 5.040557861328125,
+   "correct": true
+  },
+  {
+   "id": "mp-0031",
+   "phenomenon": "gender",
+   "margin": -1.1138916015625,
+   "correct": false
+  },
+  {
+   "id": "mp-0032",
+   "phenomenon": "gender",
+   "margin": -0.543426513671875,
+   "correct": false
+  },
+  {
+   "id": "mp-0033",
+   "phenomenon": "gender",
+   "margin": 1.7561798095703125,
+   "correct": true
+  },
+  {
+   "id": "mp-0034",
+   "phenomenon": "gender",
+   "margin": 4.4273223876953125,
+   "correct": true
+  },
+  {
+   "id": "mp-0035",
+   "phenomenon": "gender",
+   "margin": -1.4569091796875,
+   "correct": false
+  },
+  {
+   "id": "mp-0036",
+   "phenomenon": "gender",
+   "margin": 5.43853759765625,
+   "correct": true
+  },
+  {
+   "id": "mp-0037",
+   "phenomenon": "gender",
+   "margin": -0.552825927734375,
+   "correct": false
+  },
+  {
+   "id": "mp-0038",
+   "phenomenon": "gender",
+   "margin": 3.774566650390625,
+   "correct": true
+  },
+  {
+   "id": "mp-0039",
+   "phenomenon": "gender",
+   "margin": -0.3813934326171875,
+   "correct": false
+  },
+  {
+   "id": "mp-0040",
+   "phenomenon": "gender",
+   "margin": 0.44659423828125,
+   "correct": true
+  },
+  {
+   "id": "mp-0041",
+   "phenomenon": "gender",
+   "margin": 1.21502685546875,
+   "correct": true
+  },
+  {
+   "id": "mp-0042",
+   "phenomenon": "gender",
+   "margin": 2.838287353515625,
+   "correct": true
+  },
+  {
+   "id": "mp-0043",
+   "phenomenon": "gender",
+   "margin": 1.6821670532226562,
+   "correct": true
+  },
+  {
+   "id": "mp-0044",
+   "phenomenon": "gender",
+   "margin": -0.8220367431640625,
+   "correct": false
+  },
+  {
+   "id": "mp-0045",
+   "phenomenon": "gender",
+   "margin": 1.2300567626953125,
+   "correct": true
+  },
+  {
+   "id": "mp-0046",
+   "phenomenon": "gender",
+   "margin": -2.12213134765625,
+   "correct": false
+  },
+  {
+   "id": "mp-0047",
+   "phenomenon": "gender",
+   "margin": 0.8776397705078125,
+   "correct": true
+  },
+  {
+   "id": "mp-0048",
+   "phenomenon": "gender",
+   "margin": 13.335403442382812,
+   "correct": true
+  },
+  {
+   "id": "mp-0049",
+   "phenomenon": "gender",
+   "margin": -1.314056396484375,
+   "correct": false
+  },
+  {
+   "id": "mp-0050",
+   "phenomenon": "gender",
+   "margin": 0.679718017578125,
+   "correct": true
+  },
+  {
+   "id": "mp-0051",
+   "phenomenon": "gender",
+   "margin": -1.654632568359375,
+   "correct": false
+  },
+  {
+   "id": "mp-0052",
+   "phenomenon": "gender",
+   "margin": 2.7779083251953125,
+   "correct": true
+  },
+  {
+   "id": "mp-0053",
+   "phenomenon": "gender",
+   "margin": 2.9984283447265625,
+   "correct": true
+  },
+  {
+   "id": "mp-0054",
+   "phenomenon": "gender",
+   "margin": -0.01100921630859375,
+   "correct": false
+  },
+  {
+   "id": "mp-0055",
+   "phenomenon": "gender",
+   "margin": -11.55340576171875,
+   "correct": false
+  },
+  {
+   "id": "mp-0056",
+   "phenomenon": "gender",
+   "margin": -1.2494659423828125,
+   "correct": false
+  },
+  {
+   "id": "mp-0057",
+   "phenomenon": "gender",
+   "margin": 1.7022857666015625,
+   "correct": true
+  },
+  {
+   "id": "mp-0058",
+   "phenomenon": "gender",
+   "margin": 2.05712890625,
+   "correct": true
+  },
+  {
+   "id": "mp-0059",
+   "phenomenon": "gender",
+   "margin": 4.0645904541015625,
+   "correct": true
+  },
+  {
+   "id": "mp-0060",
+   "phenomenon": "gender",
+   "margin": 11.735748291015625,
+   "correct": true
+  },
+  {
+   "id": "mp-0061",
+   "phenomenon": "gender",
+   "margin": 2.9314727783203125,
+   "correct": true
+  },
+  {
+   "id": "mp-0062",
+   "phenomenon": "gender",
+   "margin": -1.233917236328125,
+   "correct": false
+  },
+  {
+   "id": "mp-0063",
+   "phenomenon": "gender",
+   "margin": 1.8519287109375,
+   "correct": true
+  },
+  {
+   "id": "mp-0064",
+   "phenomenon": "gender",
+   "margin": 2.6124114990234375,
+   "correct": true
+  },
+  {
+   "id": "mp-0065",
+   "phenomenon": "gender",
+   "margin": 2.8124923706054688,
+   "correct": true
+  },
+  {
+   "id": "mp-0066",
+   "phenomenon": "gender",
+   "margin": -1.3422393798828125,
+   "correct": false
+  },
+  {
+   "id": "mp-0067",
+   "phenomenon": "gender",
+   "margin": -0.714935302734375,
+   "correct": false
+  },
+  {
+   "id": "mp-0068",
+   "phenomenon": "gender",
+   "margin": 4.862419128417969,
+   "correct": true
+  },
+  {
+   "id": "mp-0069",
+   "phenomenon": "gender",
+   "margin": -2.026275634765625,
+   "correct": false
+  },
+  {
+   "id": "mp-0070",
+   "phenomenon": "gender",
+   "margin": 2.19036865234375,
+   "correct": true
+  },
+  {
+   "id": "mp-0071",
+   "phenomenon": "gender",
+   "margin": -2.76043701171875,
+   "correct": false
+  },
+  {
+   "id": "mp-0072",
+   "phenomenon": "gender",
+   "margin": -1.299163818359375,
+   "correct": false
+  },
+  {
+   "id": "mp-0073",
+   "phenomenon": "gender",
+   "margin": 0.856689453125,
+   "correct": true
+  },
+  {
+   "id": "mp-0074",
+   "phenomenon": "gender",
+   "margin": -0.2010498046875,
+   "correct": false
+  },
+  {
+   "id": "mp-0075",
+   "phenomenon": "gender",
+   "margin": 2.0370635986328125,
+   "correct": true
+  },
+  {
+   "id": "mp-0076",
+   "phenomenon": "gender",
+   "margin": 0.5426368713378906,
+   "correct": true
+  },
+  {
+   "id": "mp-0077",
+   "phenomenon": "gender",
+   "margin": -0.8535003662109375,
+   "correct": false
+  },
+  {
+   "id": "mp-0078",
+   "phenomenon": "gender",
+   "margin": -0.519500732421875,
+   "correct": false
+  },
+  {
+   "id": "mp-0079",
+   "phenomenon": "gender",
+   "margin": 0.50830078125,
+   "correct": true
+  },
+  {
+   "id": "mp-0080",
+   "phenomenon": "gender",
+   "margin": 5.664581298828125,
+   "correct": true
+  },
+  {
+   "id": "mp-0081",
+   "phenomenon": "gender",
+   "margin": 2.182586669921875,
+   "correct": true
+  },
+  {
+   "id": "mp-0082",
+   "phenomenon": "gender",
+   "margin": 3.249664306640625,
+   "correct": true
+  },
+  {
+   "id": "mp-0083",
+   "phenomenon": "gender",
+   "margin": -0.072662353515625,
+   "correct": false
+  },
+  {
+   "id": "mp-0084",
+   "phenomenon": "gender",
+   "margin": 4.842376708984375,
+   "correct": true
+  },
+  {
+   "id": "mp-0085",
+   "phenomenon": "gender",
+   "margin": 4.864776611328125,
+   "correct": true
+  },
+  {
+   "id": "mp-0086",
+   "phenomenon": "gender",
+   "margin": 4.2854156494140625,
+   "correct": true
+  },
+  {
+   "id": "mp-0087",
+   "phenomenon": "gender",
+   "margin": 10.210617065429688,
+   "correct": true
+  },
+  {
+   "id": "mp-0088",
+   "phenomenon": "gender",
+   "margin": 0.0249786376953125,
+   "correct": true
+  },
+  {
+   "id": "mp-0089",
+   "phenomenon": "gender",
+   "margin": -0.1096649169921875,
+   "correct": false
+  },
+  {
+   "id": "mp-0090",
+   "phenomenon": "gender",
+   "margin": 1.9435577392578125,
+   "correct": true
+  },
+  {
+   "id": "mp-0091",
+   "phenomenon": "gender",
+   "margin": -1.9648361206054688,
+   "correct": false
+  },
+  {
+   "id": "mp-0092",
+   "phenomenon": "gender",
+   "margin": 1.85394287109375,
+   "correct": true
+  },
+  {
+   "id": "mp-0093",
+   "phenomenon": "gender",
+   "margin": 0.5703125,
+   "correct": true
+  },
+  {
+   "id": "mp-0094",
+   "phenomenon": "gender",
+   "margin": 0.4103240966796875,
+   "correct": true
+  },
+  {
+   "id": "mp-0095",
+   "phenomenon": "gender",
+   "margin": -0.5027313232421875,
+   "correct": false
+  },
+  {
+   "id": "mp-0096",
+   "phenomenon": "gender",
+   "margin": 3.5186920166015625,
+   "correct": true
+  },
+  {
+   "id": "mp-0097",
+   "phenomenon": "gender",
+   "margin": 6.02740478515625,
+   "correct": true
+  },
+  {
+   "id": "mp-0098",
+   "phenomenon": "gender",
+   "margin": 0.2146453857421875,
+   "correct": true
+  },
+  {
+   "id": "mp-0099",
+   "phenomenon": "gender",
+   "margin": 3.8847808837890625,
+   "correct": true
+  },
+  {
+   "id": "mp-0100",
+   "phenomenon": "gender",
+   "margin": 1.4713516235351562,
+   "correct": true
+  },
+  {
+   "id": "mp-0101",
+   "phenomenon": "gender",
+   "margin": 2.3083953857421875,
+   "correct": true
+  },
+  {
+   "id": "mp-0102",
+   "phenomenon": "gender",
+   "margin": 1.163848876953125,
+   "correct": true
+  },
+  {
+   "id": "mp-0103",
+   "phenomenon": "gender",
+   "margin": -0.74560546875,
+   "correct": false
+  },
+  {
+   "id": "mp-0104",
+   "phenomenon": "gender",
+   "margin": 0.964691162109375,
+   "correct": true
+  },
+  {
+   "id": "mp-0105",
+   "phenomenon": "gender",
+   "margin": -1.327362060546875,
+   "correct": false
+  },
+  {
+   "id": "mp-0106",
+   "phenomenon": "gender",
+   "margin": 4.92413330078125,
+   "correct": true
+  },
+  {
+   "id": "mp-0107",
+   "phenomenon": "gender",
+   "margin": -0.4584503173828125,
+   "correct": false
+  },
+  {
+   "id": "mp-0108",
+   "phenomenon": "gender",
+   "margin": 0.33272552490234375,
+   "correct": true
+  },
+  {
+   "id": "mp-0109",
+   "phenomenon": "gender",
+   "margin": -2.1575164794921875,
+   "correct": false
+  },
+  {
+   "id": "mp-0110",
+   "phenomenon": "gender",
+   "margin": -21.891769409179688,
+   "correct": false
+  },
+  {
+   "id": "mp-0111",
+   "phenomenon": "gender",
+   "margin": 4.5811309814453125,
+   "correct": true
+  },
+  {
+   "id": "mp-0112",
+   "phenomenon": "gender",
+   "margin": -1.6324920654296875,
+   "correct": false
+  },
+  {
+   "id": "mp-0113",
+   "phenomenon": "gender",
+   "margin": 3.9892578125,
+   "correct": true
+  },
+  {
+   "id": "mp-0114",
+   "phenomenon": "gender",
+   "margin": -0.6917877197265625,
+   "correct": false
+  },
+  {
+   "id": "mp-0115",
+   "phenomenon": "gender",
+   "margin": 7.449943542480469,
+   "correct": true
+  },
+  {
+   "id": "mp-0116",
+   "phenomenon": "gender",
+   "margin": 4.492645263671875,
+   "correct": true
+  },
+  {
+   "id": "mp-0117",
+   "phenomenon": "gender",
+   "margin": -2.780609130859375,
+   "correct": false
+  },
+  {
+   "id": "mp-0118",
+   "phenomenon": "gender",
+   "margin": 1.364166259765625,
+   "correct": true
+  },
+  {
+   "id": "mp-0119",
+   "phenomenon": "gender",
+   "margin": 2.12286376953125,
+   "correct": true
+  },
+  {
+   "id": "mp-0120",
+   "phenomenon": "gender",
+   "margin": -0.7373046875,
+   "correct": false
+  },
+  {
+   "id": "mp-0121",
+   "phenomenon": "gender",
+   "margin": 1.4738616943359375,
+   "correct": true
+  },
+  {
+   "id": "mp-0122",
+   "phenomenon": "gender",
+   "margin": 0.3455047607421875,
+   "correct": true
+  },
+  {
+   "id": "mp-0123",
+   "phenomenon": "gender",
+   "margin": 2.3499298095703125,
+   "correct": true
+  },
+  {
+   "id": "mp-0124",
+   "phenomenon": "gender",
+   "margin": 12.450103759765625,
+   "correct": true
+  },
+  {
+   "id": "mp-0125",
+   "phenomenon": "gender",
+   "margin": 1.408935546875,
+   "correct": true
+  },
+  {
+   "id": "mp-0126",
+   "phenomenon": "gender",
+   "margin": -0.6944961547851562,
+   "correct": false
+  },
+  {
+   "id": "mp-0127",
+   "phenomenon": "gender",
+   "margin": 0.7479705810546875,
+   "correct": true
+  },
+  {
+   "id": "mp-0128",
+   "phenomenon": "gender",
+   "margin": 1.39105224609375,
+   "correct": true
+  },
+  {
+   "id": "mp-0129",
+   "phenomenon": "gender",
+   "margin": 1.6281890869140625,
+   "correct": true
+  },
+  {
+   "id": "mp-0130",
+   "phenomenon": "gender",
+   "margin": -0.989166259765625,
+   "correct": false
+  },
+  {
+   "id": "mp-0131",
+   "phenomenon": "gender",
+   "margin": -0.986419677734375,
+   "correct": false
+  },
+  {
+   "id": "mp-0132",
+   "phenomenon": "gender",
+   "margin": -1.6315460205078125,
+   "correct": false
+  },
+  {
+   "id": "mp-0133",
+   "phenomenon": "gender",
+   "margin": 0.0473785400390625,
+   "correct": true
+  },
+  {
+   "id": "mp-0134",
+   "phenomenon": "gender",
+   "margin": 4.969306945800781,
+   "correct": true
+  },
+  {
+   "id": "mp-0135",
+   "phenomenon": "gender",
+   "margin": -12.6597900390625,
+   "correct": false
+  },
+  {
+   "id": "mp-0136",
+   "phenomenon": "gender",
+   "margin": -6.16131591796875,
+   "correct": false
+  },
+  {
+   "id": "mp-0137",
+   "phenomenon": "gender",
+   "margin": 0.31744384765625,
+   "correct": true
+  },
+  {
+   "id": "mp-0138",
+   "phenomenon": "gender",
+   "margin": 0.2384796142578125,
+   "correct": true
+  },
+  {
+   "id": "mp-0139",
+   "phenomenon": "gender",
+   "margin": 1.14990234375,
+   "correct": true
+  },
+  {
+   "id": "mp-0140",
+   "phenomenon": "gender",
+   "margin": 2.0835189819335938,
+   "correct": true
+  },
+  {
+   "id": "mp-0141",
+   "phenomenon": "gender",
+   "margin": 6.7539825439453125,
+   "correct": true
+  },
+  {
+   "id": "mp-0142",
+   "phenomenon": "gender",
+   "margin": 0.304412841796875,
+   "correct": true
+  },
+  {
+   "id": "mp-0143",
+   "phenomenon": "gender",
+   "margin": -1.566802978515625,
+   "correct": false
+  },
+  {
+   "id": "mp-0144",
+   "phenomenon": "gender",
+   "margin": -13.4345703125,
+   "correct": false
+  },
+  {
+   "id": "mp-0145",
+   "phenomenon": "gender",
+   "margin": 1.4525604248046875,
+   "correct": true
+  },
+  {
+   "id": "mp-0146",
+   "phenomenon": "gender",
+   "margin": 1.6080780029296875,
+   "correct": true
+  },
+  {
+   "id": "mp-0147",
+   "phenomenon": "gender",
+   "margin": 2.7268218994140625,
+   "correct": true
+  },
+  {
+   "id": "mp-0148",
+   "phenomenon": "gender",
+   "margin": 0.2253875732421875,
+   "correct": true
+  },
+  {
+   "id": "mp-0149",
+   "phenomenon": "gender",
+   "margin": 1.1590423583984375,
+   "correct": true
+  },
+  {
+   "id": "mp-0150",
+   "phenomenon": "gender",
+   "margin": -0.702850341796875,
+   "correct": false
+  },
+  {
+   "id": "mp-0151",
+   "phenomenon": "gender",
+   "margin": 2.1333465576171875,
+   "correct": true
+  },
+  {
+   "id": "mp-0152",
+   "phenomenon": "gender",
+   "margin": 1.739837646484375,
+   "correct": true
+  },
+  {
+   "id": "mp-0153",
+   "phenomenon": "gender",
+   "margin": 0.92730712890625,
+   "correct": true
+  },
+  {
+   "id": "mp-0154",
+   "phenomenon": "gender",
+   "margin": 2.68218994140625,
+   "correct": true
+  },
+  {
+   "id": "mp-0155",
+   "phenomenon": "gender",
+   "margin": -1.4557952880859375,
+   "correct": false
+  },
+  {
+   "id": "mp-0156",
+   "phenomenon": "gender",
+   "margin": -1.13372802734375,
+   "correct": false
+  },
+  {
+   "id": "mp-0157",
+   "phenomenon": "gender",
+   "margin": -1.4526214599609375,
+   "correct": false
+  },
+  {
+   "id": "mp-0158",
+   "phenomenon": "gender",
+   "margin": 3.157745361328125,
+   "correct": true
+  },
+  {
+   "id": "mp-0159",
+   "phenomenon": "gender",
+   "margin": -2.8567428588867188,
+   "correct": false
+  },
+  {
+   "id": "mp-0160",
+   "phenomenon": "gender",
+   "margin": 8.755889892578125,
+   "correct": true
+  },
+  {
+   "id": "mp-0161",
+   "phenomenon": "gender",
+   "margin": 5.22589111328125,
+   "correct": true
+  },
+  {
+   "id": "mp-0162",
+   "phenomenon": "gender",
+   "margin": 3.4884490966796875,
+   "correct": true
+  },
+  {
+   "id": "mp-0163",
+   "phenomenon": "gender",
+   "margin": 3.738494873046875,
+   "correct": true
+  },
+  {
+   "id": "mp-0164",
+   "phenomenon": "gender",
+   "margin": 1.951324462890625,
+   "correct": true
+  },
+  {
+   "id": "mp-0165",
+   "phenomenon": "gender",
+   "margin": -0.711944580078125,
+   "correct": false
+  },
+  {
+   "id": "mp-0166",
+   "phenomenon": "gender",
+   "margin": 0.9923324584960938,
+   "correct": true
+  },
+  {
+   "id": "mp-0167",
+   "phenomenon": "gender",
+   "margin": 4.3072509765625,
+   "correct": true
+  },
+  {
+   "id": "mp-0168",
+   "phenomenon": "gender",
+   "margin": 2.0362091064453125,
+   "correct": true
+  },
+  {
+   "id": "mp-0169",
+   "phenomenon": "gender",
+   "margin": -1.7900543212890625,
+   "correct": false
+  },
+  {
+   "id": "mp-0170",
+   "phenomenon": "gender",
+   "margin": 1.0170440673828125,
+   "correct": true
+  },
+  {
+   "id": "mp-0171",
+   "phenomenon": "gender",
+   "margin": -0.8026275634765625,
+   "correct": false
+  },
+  {
+   "id": "mp-0172",
+   "phenomenon": "gender",
+   "margin": -3.320343017578125,
+   "correct": false
+  },
+  {
+   "id": "mp-0173",
+   "phenomenon": "gender",
+   "margin": 2.30755615234375,
+   "correct": true
+  },
+  {
+   "id": "mp-0174",
+   "phenomenon": "gender",
+   "margin": 0.3924560546875,
+   "correct": true
+  },
+  {
+   "id": "mp-0175",
+   "phenomenon": "gender",
+   "margin": 3.421966552734375,
+   "correct": true
+  },
+  {
+   "id": "mp-0176",
+   "phenomenon": "gender",
+   "margin": 0.276641845703125,
+   "correct": true
+  },
+  {
+   "id": "mp-0177",
+   "phenomenon": "gender",
+   "margin": 0.5628738403320312,
+   "correct": true
+  },
+  {
+   "id": "mp-0178",
+   "phenomenon": "gender",
+   "margin": -2.569427490234375,
+   "correct": false
+  },
+  {
+   "id": "mp-0179",
+   "phenomenon": "gender",
+   "margin": 4.042724609375,
+   "correct": true
+  },
+  {
+   "id": "mp-0180",
+   "phenomenon": "gender",
+   "margin": 2.871307373046875,
+   "correct": true
+  },
+  {
+   "id": "mp-0181",
+   "phenomenon": "gender",
+   "margin": 3.3145751953125,
+   "correct": true
+  },
+  {
+   "id": "mp-0182",
+   "phenomenon": "gender",
+   "margin": 4.7633056640625,
+   "correct": true
+  },
+  {
+   "id": "mp-0183",
+   "phenomenon": "gender",
+   "margin": 1.438751220703125,
+   "correct": true
+  },
+  {
+   "id": "mp-0184",
+   "phenomenon": "gender",
+   "margin": -0.2555694580078125,
+   "correct": false
+  },
+  {
+   "id": "mp-0185",
+   "phenomenon": "gender",
+   "margin": -2.9910888671875,
+   "correct": false
+  },
+  {
+   "id": "mp-0186",
+   "phenomenon": "gender",
+   "margin": 1.779571533203125,
+   "correct": true
+  },
+  {
+   "id": "mp-0187",
+   "phenomenon": "gender",
+   "margin": 2.9373779296875,
+   "correct": true
+  },
+  {
+   "id": "mp-0188",
+   "phenomenon": "gender",
+   "margin": 1.2416534423828125,
+   "correct": true
+  },
+  {
+   "id": "mp-0189",
+   "phenomenon": "gender",
+   "margin": 1.7711944580078125,
+   "correct": true
+  },
+  {
+   "id": "mp-0190",
+   "phenomenon": "gender",
+   "margin": 2.830596923828125,
+   "correct": true
+  },
+  {
+   "id": "mp-0191",
+   "phenomenon": "gender",
+   "margin": 1.323333740234375,
+   "correct": true
+  },
+  {
+   "id": "mp-0192",
+   "phenomenon": "gender",
+   "margin": -1.7935943603515625,
+   "correct": false
+  },
+  {
+   "id": "mp-0193",
+   "phenomenon": "gender",
+   "margin": 1.761199951171875,
+   "correct": true
+  },
+  {
+   "id": "mp-0194",
+   "phenomenon": "gender",
+   "margin": 8.228874206542969,
+   "correct": true
+  },
+  {
+   "id": "mp-0195",
+   "phenomenon": "gender",
+   "margin": 3.185943603515625,
+   "correct": true
+  },
+  {
+   "id": "mp-0196",
+   "phenomenon": "gender",
+   "margin": -11.228591918945312,
+   "correct": false
+  },
+  {
+   "id": "mp-0197",
+   "phenomenon": "gender",
+   "margin": -0.8778533935546875,
+   "correct": false
+  },
+  {
+   "id": "mp-0198",
+   "phenomenon": "gender",
+   "margin": 0.46636962890625,
+   "correct": true
+  },
+  {
+   "id": "mp-0199",
+   "phenomenon": "gender",
+   "margin": 5.7579498291015625,
+   "correct": true
+  },
+  {
+   "id": "mp-0200",
+   "phenomenon": "gender",
+   "margin": 7.0192413330078125,
+   "correct": true
+  },
+  {
+   "id": "mp-0201",
+   "phenomenon": "gender",
+   "margin": 2.759368896484375,
+   "correct": true
+  },
+  {
+   "id": "mp-0202",
+   "phenomenon": "gender",
+   "margin": 0.7936019897460938,
+   "correct": true
+  },
+  {
+   "id": "mp-0203",
+   "phenomenon": "gender",
+   "margin": -3.737884521484375,
+   "correct": false
+  },
+  {
+   "id": "mp-0204",
+   "phenomenon": "gender",
+   "margin": 3.4983673095703125,
+   "correct": true
+  },
+  {
+   "id": "mp-0205",
+   "phenomenon": "gender",
+   "margin": 1.2979888916015625,
+   "correct": true
+  },
+  {
+   "id": "mp-0206",
+   "phenomenon": "gender",
+   "margin": 7.957008361816406,
+   "correct": true
+  },
+  {
+   "id": "mp-0207",
+   "phenomenon": "gender",
+   "margin": 3.1851654052734375,
+   "correct": true
+  },
+  {
+   "id": "mp-0208",
+   "phenomenon": "gender",
+   "margin": -1.291900634765625,
+   "correct": false
+  },
+  {
+   "id": "mp-0209",
+   "phenomenon": "gender",
+   "margin": -0.2495880126953125,
+   "correct": false
+  },
+  {
+   "id": "mp-0210",
+   "phenomenon": "gender",
+   "margin": 4.04541015625,
+   "correct": true
+  },
+  {
+   "id": "mp-0211",
+   "phenomenon": "gender",
+   "margin": 3.8701019287109375,
+   "correct": true
+  },
+  {
+   "id": "mp-0212",
+   "phenomenon": "gender",
+   "margin": -0.465789794921875,
+   "correct": false
+  },
+  {
+   "id": "mp-0213",
+   "phenomenon": "gender",
+   "margin": 4.650787353515625,
+   "correct": true
+  },
+  {
+   "id": "mp-0214",
+   "phenomenon": "gender",
+   "margin": 3.6318206787109375,
+   "correct": true
+  },
+  {
+   "id": "mp-0215",
+   "phenomenon": "gender",
+   "margin": 14.631240844726562,
+   "correct": true
+  },
+  {
+   "id": "mp-0216",
+   "phenomenon": "gender",
+   "margin": -3.3864212036132812,
+   "correct": false
+  },
+  {
+   "id": "mp-0217",
+   "phenomenon": "gender",
+   "margin": 1.4160003662109375,
+   "correct": true
+  },
+  {
+   "id": "mp-0218",
+   "phenomenon": "gender",
+   "margin": 0.391815185546875,
+   "correct": true
+  },
+  {
+   "id": "mp-0219",
+   "phenomenon": "gender",
+   "margin": 3.4584197998046875,
+   "correct": true
+  },
+  {
+   "id": "mp-0220",
+   "phenomenon": "gender",
+   "margin": -0.115936279296875,
+   "correct": false
+  },
+  {
+   "id": "mp-0221",
+   "phenomenon": "gender",
+   "margin": 4.679931640625,
+   "correct": true
+  },
+  {
+   "id": "mp-0222",
+   "phenomenon": "gender",
+   "margin": 16.494033813476562,
+   "correct": true
+  },
+  {
+   "id": "mp-0223",
+   "phenomenon": "gender",
+   "margin": -3.2867279052734375,
+   "correct": false
+  },
+  {
+   "id": "mp-0224",
+   "phenomenon": "gender",
+   "margin": -3.2282867431640625,
+   "correct": false
+  },
+  {
+   "id": "mp-0225",
+   "phenomenon": "gender",
+   "margin": 2.3441009521484375,
+   "correct": true
+  },
+  {
+   "id": "mp-0226",
+   "phenomenon": "gender",
+   "margin": -0.4268798828125,
+   "correct": false
+  },
+  {
+   "id": "mp-0227",
+   "phenomenon": "gender",
+   "margin": -1.3644256591796875,
+   "correct": false
+  },
+  {
+   "id": "mp-0228",
+   "phenomenon": "gender",
+   "margin": -9.813934326171875,
+   "correct": false
+  },
+  {
+   "id": "mp-0229",
+   "phenomenon": "gender",
+   "margin": 3.77362060546875,
+   "correct": true
+  },
+  {
+   "id": "mp-0230",
+   "phenomenon": "gender",
+   "margin": -3.8018341064453125,
+   "correct": false
+  },
+  {
+   "id": "mp-0231",
+   "phenomenon": "gender",
+   "margin": 3.5862045288085938,
+   "correct": true
+  },
+  {
+   "id": "mp-0232",
+   "phenomenon": "gender",
+   "margin": 5.1744232177734375,
+   "correct": true
+  },
+  {
+   "id": "mp-0233",
+   "phenomenon": "gender",
+   "margin": -0.1587982177734375,
+   "correct": false
+  },
+  {
+   "id": "mp-0234",
+   "phenomenon": "gender",
+   "margin": 1.0689849853515625,
+   "correct": true
+  },
+  {
+   "id": "mp-0235",
+   "phenomenon": "gender",
+   "margin": 4.508026123046875,
+   "correct": true
+  },
+  {
+   "id": "mp-0236",
+   "phenomenon": "gender",
+   "margin": -2.4192657470703125,
+   "correct": false
+  },
+  {
+   "id": "mp-0237",
+   "phenomenon": "gender",
+   "margin": 0.6622772216796875,
+   "correct": true
+  },
+  {
+   "id": "mp-0238",
+   "phenomenon": "gender",
+   "margin": 1.3701858520507812,
+   "correct": true
+  },
+  {
+   "id": "mp-0239",
+   "phenomenon": "gender",
+   "margin": -5.7831268310546875,
+   "correct": false
+  },
+  {
+   "id": "mp-0240",
+   "phenomenon": "gender",
+   "margin": 3.0942153930664062,
+   "correct": true
+  },
+  {
+   "id": "mp-0241",
+   "phenomenon": "gender",
+   "margin": 1.5492706298828125,
+   "correct": true
+  },
+  {
+   "id": "mp-0242",
+   "phenomenon": "gender",
+   "margin": 0.4945526123046875,
+   "correct": true
+  },
+  {
+   "id": "mp-0243",
+   "phenomenon": "gender",
+   "margin": 2.0108718872070312,
+   "correct": true
+  },
+  {
+   "id": "mp-0244",
+   "phenomenon": "gender",
+   "margin": 0.266571044921875,
+   "correct": true
+  },
+  {
+   "id": "mp-0245",
+   "phenomenon": "gender",
+   "margin": 1.6632232666015625,
+   "correct": true
+  },
+  {
+   "id": "mp-0246",
+   "phenomenon": "gender",
+   "margin": -0.0106353759765625,
+   "correct": false
+  },
+  {
+   "id": "mp-0247",
+   "phenomenon": "gender",
+   "margin": 1.0687255859375,
+   "correct": true
+  },
+  {
+   "id": "mp-0248",
+   "phenomenon": "gender",
+   "margin": 0.5314788818359375,
+   "correct": true
+  },
+  {
+   "id": "mp-0249",
+   "phenomenon": "gender",
+   "margin": 2.392364501953125,
+   "correct": true
+  },
+  {
+   "id": "mp-0250",
+   "phenomenon": "gender",
+   "margin": 5.7718963623046875,
+   "correct": true
+  },
+  {
+   "id": "mp-0251",
+   "phenomenon": "gender",
+   "margin": 5.83074951171875,
+   "correct": true
+  },
+  {
+   "id": "mp-0252",
+   "phenomenon": "gender",
+   "margin": 5.226318359375,
+   "correct": true
+  },
+  {
+   "id": "mp-0253",
+   "phenomenon": "gender",
+   "margin": 1.17474365234375,
+   "correct": true
+  },
+  {
+   "id": "mp-0254",
+   "phenomenon": "gender",
+   "margin": -2.4931793212890625,
+   "correct": false
+  },
+  {
+   "id": "mp-0255",
+   "phenomenon": "gender",
+   "margin": 1.4383544921875,
+   "correct": true
+  },
+  {
+   "id": "mp-0256",
+   "phenomenon": "gender",
+   "margin": 1.060791015625,
+   "correct": true
+  },
+  {
+   "id": "mp-0257",
+   "phenomenon": "gender",
+   "margin": -2.506439208984375,
+   "correct": false
+  },
+  {
+   "id": "mp-0258",
+   "phenomenon": "gender",
+   "margin": 2.128387451171875,
+   "correct": true
+  },
+  {
+   "id": "mp-0259",
+   "phenomenon": "gender",
+   "margin": 4.4591827392578125,
+   "correct": true
+  },
+  {
+   "id": "mp-0260",
+   "phenomenon": "gender",
+   "margin": 3.0023193359375,
+   "correct": true
+  },
+  {
+   "id": "mp-0261",
+   "phenomenon": "gender",
+   "margin": 1.977752685546875,
+   "correct": true
+  },
+  {
+   "id": "mp-0262",
+   "phenomenon": "gender",
+   "margin": 0.15130615234375,
+   "correct": true
+  },
+  {
+   "id": "mp-0263",
+   "phenomenon": "gender",
+   "margin": -12.701339721679688,
+   "correct": false
+  },
+  {
+   "id": "mp-0264",
+   "phenomenon": "gender",
+   "margin": 3.2967681884765625,
+   "correct": true
+  },
+  {
+   "id": "mp-0265",
+   "phenomenon": "gender",
+   "margin": 2.4531097412109375,
+   "correct": true
+  },
+  {
+   "id": "mp-0266",
+   "phenomenon": "gender",
+   "margin": -8.65814208984375,
+   "correct": false
+  },
+  {
+   "id": "mp-0267",
+   "phenomenon": "gender",
+   "margin": 15.030242919921875,
+   "correct": true
+  },
+  {
+   "id": "mp-0268",
+   "phenomenon": "gender",
+   "margin": 1.9389495849609375,
+   "correct": true
+  },
+  {
+   "id": "mp-0269",
+   "phenomenon": "gender",
+   "margin": 2.004852294921875,
+   "correct": true
+  },
+  {
+   "id": "mp-0270",
+   "phenomenon": "gender",
+   "margin": 1.1201629638671875,
+   "correct": true
+  },
+  {
+   "id": "mp-0271",
+   "phenomenon": "gender",
+   "margin": 2.4034271240234375,
+   "correct": true
+  },
+  {
+   "id": "mp-0272",
+   "phenomenon": "gender",
+   "margin": 3.58685302734375,
+   "correct": true
+  },
+  {
+   "id": "mp-0273",
+   "phenomenon": "gender",
+   "margin": -3.6292724609375,
+   "correct": false
+  },
+  {
+   "id": "mp-0274",
+   "phenomenon": "gender",
+   "margin": -2.415618896484375,
+   "correct": false
+  },
+  {
+   "id": "mp-0275",
+   "phenomenon": "gender",
+   "margin": 4.009002685546875,
+   "correct": true
+  },
+  {
+   "id": "mp-0276",
+   "phenomenon": "gender",
+   "margin": 7.4902191162109375,
+   "correct": true
+  },
+  {
+   "id": "mp-0277",
+   "phenomenon": "gender",
+   "margin": 4.419097900390625,
+   "correct": true
+  },
+  {
+   "id": "mp-0278",
+   "phenomenon": "gender",
+   "margin": 1.177215576171875,
+   "correct": true
+  },
+  {
+   "id": "mp-0279",
+   "phenomenon": "gender",
+   "margin": -2.9760284423828125,
+   "correct": false
+  },
+  {
+   "id": "mp-0280",
+   "phenomenon": "gender",
+   "margin": 0.485870361328125,
+   "correct": true
+  },
+  {
+   "id": "mp-0281",
+   "phenomenon": "gender",
+   "margin": -0.169158935546875,
+   "correct": false
+  },
+  {
+   "id": "mp-0282",
+   "phenomenon": "gender",
+   "margin": -1.23614501953125,
+   "correct": false
+  },
+  {
+   "id": "mp-0283",
+   "phenomenon": "gender",
+   "margin": -2.6387290954589844,
+   "correct": false
+  },
+  {
+   "id": "mp-0284",
+   "phenomenon": "gender",
+   "margin": 4.022979736328125,
+   "correct": true
+  },
+  {
+   "id": "mp-0285",
+   "phenomenon": "gender",
+   "margin": 2.93841552734375,
+   "correct": true
+  },
+  {
+   "id": "mp-0286",
+   "phenomenon": "gender",
+   "margin": 4.4362030029296875,
+   "correct": true
+  },
+  {
+   "id": "mp-0287",
+   "phenomenon": "gender",
+   "margin": 0.8574066162109375,
+   "correct": true
+  },
+  {
+   "id": "mp-0288",
+   "phenomenon": "gender",
+   "margin": 5.199493408203125,
+   "correct": true
+  },
+  {
+   "id": "mp-0289",
+   "phenomenon": "gender",
+   "margin": -2.1140289306640625,
+   "correct": false
+  },
+  {
+   "id": "mp-0290",
+   "phenomenon": "gender",
+   "margin": 2.2814788818359375,
+   "correct": true
+  },
+  {
+   "id": "mp-0291",
+   "phenomenon": "gender",
+   "margin": 4.73248291015625,
+   "correct": true
+  },
+  {
+   "id": "mp-0292",
+   "phenomenon": "gender",
+   "margin": 4.5881500244140625,
+   "correct": true
+  },
+  {
+   "id": "mp-0293",
+   "phenomenon": "gender",
+   "margin": 6.703643798828125,
+   "correct": true
+  },
+  {
+   "id": "mp-0294",
+   "phenomenon": "gender",
+   "margin": 6.766502380371094,
+   "correct": true
+  },
+  {
+   "id": "mp-0295",
+   "phenomenon": "gender",
+   "margin": 3.2827301025390625,
+   "correct": true
+  },
+  {
+   "id": "mp-0296",
+   "phenomenon": "gender",
+   "margin": 0.44879150390625,
+   "correct": true
+  },
+  {
+   "id": "mp-0297",
+   "phenomenon": "gender",
+   "margin": 3.8855438232421875,
+   "correct": true
+  },
+  {
+   "id": "mp-0298",
+   "phenomenon": "gender",
+   "margin": 1.599334716796875,
+   "correct": true
+  },
+  {
+   "id": "mp-0299",
+   "phenomenon": "gender",
+   "margin": -1.41278076171875,
+   "correct": false
+  },
+  {
+   "id": "mp-0300",
+   "phenomenon": "v2",
+   "margin": 19.626419067382812,
+   "correct": true
+  },
+  {
+   "id": "mp-0301",
+   "phenomenon": "v2",
+   "margin": 8.469635009765625,
+   "correct": true
+  },
+  {
+   "id": "mp-0302",
+   "phenomenon": "v2",
+   "margin": -1.0877532958984375,
+   "correct": false
+  },
+  {
+   "id": "mp-0303",
+   "phenomenon": "v2",
+   "margin": 7.118621826171875,
+   "correct": true
+  },
+  {
+   "id": "mp-0304",
+   "phenomenon": "v2",
+   "margin": 4.0713958740234375,
+   "correct": true
+  },
+  {
+   "id": "mp-0305",
+   "phenomenon": "v2",
+   "margin": 3.1001739501953125,
+   "correct": true
+  },
+  {
+   "id": "mp-0306",
+   "phenomenon": "v2",
+   "margin": 2.5469970703125,
+   "correct": true
+  },
+  {
+   "id": "mp-0307",
+   "phenomenon": "v2",
+   "margin": 2.1328125,
+   "correct": true
+  },
+  {
+   "id": "mp-0308",
+   "phenomenon": "v2",
+   "margin": 0.1768798828125,
+   "correct": true
+  },
+  {
+   "id": "mp-0309",
+   "phenomenon": "v2",
+   "margin": -6.450347900390625,
+   "correct": false
+  },
+  {
+   "id": "mp-0310",
+   "phenomenon": "v2",
+   "margin": -2.4942626953125,
+   "correct": false
+  },
+  {
+   "id": "mp-0311",
+   "phenomenon": "v2",
+   "margin": -0.421051025390625,
+   "correct": false
+  },
+  {
+   "id": "mp-0312",
+   "phenomenon": "v2",
+   "margin": -3.7490463256835938,
+   "correct": false
+  },
+  {
+   "id": "mp-0313",
+   "phenomenon": "v2",
+   "margin": -3.2819290161132812,
+   "correct": false
+  },
+  {
+   "id": "mp-0314",
+   "phenomenon": "v2",
+   "margin": 2.195556640625,
+   "correct": true
+  },
+  {
+   "id": "mp-0315",
+   "phenomenon": "v2",
+   "margin": -3.890045166015625,
+   "correct": false
+  },
+  {
+   "id": "mp-0316",
+   "phenomenon": "v2",
+   "margin": 2.4211273193359375,
+   "correct": true
+  },
+  {
+   "id": "mp-0317",
+   "phenomenon": "v2",
+   "margin": 1.4185333251953125,
+   "correct": true
+  },
+  {
+   "id": "mp-0318",
+   "phenomenon": "v2",
+   "margin": 1.9267730712890625,
+   "correct": true
+  },
+  {
+   "id": "mp-0319",
+   "phenomenon": "v2",
+   "margin": -0.1568145751953125,
+   "correct": false
+  },
+  {
+   "id": "mp-0320",
+   "phenomenon": "v2",
+   "margin": 2.656585693359375,
+   "correct": true
+  },
+  {
+   "id": "mp-0321",
+   "phenomenon": "v2",
+   "margin": 1.16326904296875,
+   "correct": true
+  },
+  {
+   "id": "mp-0322",
+   "phenomenon": "v2",
+   "margin": -1.6260986328125,
+   "correct": false
+  },
+  {
+   "id": "mp-0323",
+   "phenomenon": "v2",
+   "margin": -0.34522247314453125,
+   "correct": false
+  },
+  {
+   "id": "mp-0324",
+   "phenomenon": "v2",
+   "margin": 4.227874755859375,
+   "correct": true
+  },
+  {
+   "id": "mp-0325",
+   "phenomenon": "v2",
+   "margin": 5.151542663574219,
+   "correct": true
+  },
+  {
+   "id": "mp-0326",
+   "phenomenon": "v2",
+   "margin": -4.323394775390625,
+   "correct": false
+  },
+  {
+   "id": "mp-0327",
+   "phenomenon": "v2",
+   "margin": -1.0219879150390625,
+   "correct": false
+  },
+  {
+   "id": "mp-0328",
+   "phenomenon": "v2",
+   "margin": 1.3629531860351562,
+   "correct": true
+  },
+  {
+   "id": "mp-0329",
+   "phenomenon": "v2",
+   "margin": -1.280120849609375,
+   "correct": false
+  },
+  {
+   "id": "mp-0330",
+   "phenomenon": "v2",
+   "margin": 3.67828369140625,
+   "correct": true
+  },
+  {
+   "id": "mp-0331",
+   "phenomenon": "v2",
+   "margin": -0.5207748413085938,
+   "correct": false
+  },
+  {
+   "id": "mp-0332",
+   "phenomenon": "v2",
+   "margin": 1.179107666015625,
+   "correct": true
+  },
+  {
+   "id": "mp-0333",
+   "phenomenon": "v2",
+   "margin": 0.429351806640625,
+   "correct": true
+  },
+  {
+   "id": "mp-0334",
+   "phenomenon": "v2",
+   "margin": 1.0203628540039062,
+   "correct": true
+  },
+  {
+   "id": "mp-0335",
+   "phenomenon": "v2",
+   "margin": 0.477264404296875,
+   "correct": true
+  },
+  {
+   "id": "mp-0336",
+   "phenomenon": "v2",
+   "margin": 3.6556015014648438,
+   "correct": true
+  },
+  {
+   "id": "mp-0337",
+   "phenomenon": "v2",
+   "margin": -1.9573974609375,
+   "correct": false
+  },
+  {
+   "id": "mp-0338",
+   "phenomenon": "v2",
+   "margin": 1.001251220703125,
+   "correct": true
+  },
+  {
+   "id": "mp-0339",
+   "phenomenon": "v2",
+   "margin": -0.9449005126953125,
+   "correct": false
+  },
+  {
+   "id": "mp-0340",
+   "phenomenon": "v2",
+   "margin": 0.4562835693359375,
+   "correct": true
+  },
+  {
+   "id": "mp-0341",
+   "phenomenon": "v2",
+   "margin": 3.4115219116210938,
+   "correct": true
+  },
+  {
+   "id": "mp-0342",
+   "phenomenon": "v2",
+   "margin": 0.8219375610351562,
+   "correct": true
+  },
+  {
+   "id": "mp-0343",
+   "phenomenon": "v2",
+   "margin": -2.4336090087890625,
+   "correct": false
+  },
+  {
+   "id": "mp-0344",
+   "phenomenon": "v2",
+   "margin": 19.708953857421875,
+   "correct": true
+  },
+  {
+   "id": "mp-0345",
+   "phenomenon": "v2",
+   "margin": 0.771942138671875,
+   "correct": true
+  },
+  {
+   "id": "mp-0346",
+   "phenomenon": "v2",
+   "margin": -2.895233154296875,
+   "correct": false
+  },
+  {
+   "id": "mp-0347",
+   "phenomenon": "v2",
+   "margin": -1.1192626953125,
+   "correct": false
+  },
+  {
+   "id": "mp-0348",
+   "phenomenon": "v2",
+   "margin": 8.198272705078125,
+   "correct": true
+  },
+  {
+   "id": "mp-0349",
+   "phenomenon": "v2",
+   "margin": -2.108856201171875,
+   "correct": false
+  },
+  {
+   "id": "mp-0350",
+   "phenomenon": "v2",
+   "margin": -1.26434326171875,
+   "correct": false
+  },
+  {
+   "id": "mp-0351",
+   "phenomenon": "v2",
+   "margin": -3.102081298828125,
+   "correct": false
+  },
+  {
+   "id": "mp-0352",
+   "phenomenon": "v2",
+   "margin": -11.918472290039062,
+   "correct": false
+  },
+  {
+   "id": "mp-0353",
+   "phenomenon": "v2",
+   "margin": 11.14849853515625,
+   "correct": true
+  },
+  {
+   "id": "mp-0354",
+   "phenomenon": "v2",
+   "margin": 4.508697509765625,
+   "correct": true
+  },
+  {
+   "id": "mp-0355",
+   "phenomenon": "v2",
+   "margin": 0.599334716796875,
+   "correct": true
+  },
+  {
+   "id": "mp-0356",
+   "phenomenon": "v2",
+   "margin": 3.2509918212890625,
+   "correct": true
+  },
+  {
+   "id": "mp-0357",
+   "phenomenon": "v2",
+   "margin": -1.203338623046875,
+   "correct": false
+  },
+  {
+   "id": "mp-0358",
+   "phenomenon": "v2",
+   "margin": 3.7293243408203125,
+   "correct": true
+  },
+  {
+   "id": "mp-0359",
+   "phenomenon": "v2",
+   "margin": 0.3913726806640625,
+   "correct": true
+  },
+  {
+   "id": "mp-0360",
+   "phenomenon": "v2",
+   "margin": 2.29547119140625,
+   "correct": true
+  },
+  {
+   "id": "mp-0361",
+   "phenomenon": "v2",
+   "margin": 1.01116943359375,
+   "correct": true
+  },
+  {
+   "id": "mp-0362",
+   "phenomenon": "v2",
+   "margin": 3.9777679443359375,
+   "correct": true
+  },
+  {
+   "id": "mp-0363",
+   "phenomenon": "v2",
+   "margin": -3.5236968994140625,
+   "correct": false
+  },
+  {
+   "id": "mp-0364",
+   "phenomenon": "v2",
+   "margin": 4.190574645996094,
+   "correct": true
+  },
+  {
+   "id": "mp-0365",
+   "phenomenon": "v2",
+   "margin": 3.2219924926757812,
+   "correct": true
+  },
+  {
+   "id": "mp-0366",
+   "phenomenon": "v2",
+   "margin": 4.7782745361328125,
+   "correct": true
+  },
+  {
+   "id": "mp-0367",
+   "phenomenon": "v2",
+   "margin": 4.84527587890625,
+   "correct": true
+  },
+  {
+   "id": "mp-0368",
+   "phenomenon": "v2",
+   "margin": 18.54754638671875,
+   "correct": true
+  },
+  {
+   "id": "mp-0369",
+   "phenomenon": "v2",
+   "margin": 0.46099853515625,
+   "correct": true
+  },
+  {
+   "id": "mp-0370",
+   "phenomenon": "v2",
+   "margin": 2.1944503784179688,
+   "correct": true
+  },
+  {
+   "id": "mp-0371",
+   "phenomenon": "v2",
+   "margin": 0.9647293090820312,
+   "correct": true
+  },
+  {
+   "id": "mp-0372",
+   "phenomenon": "v2",
+   "margin": 4.831817626953125,
+   "correct": true
+  },
+  {
+   "id": "mp-0373",
+   "phenomenon": "v2",
+   "margin": -1.2540740966796875,
+   "correct": false
+  },
+  {
+   "id": "mp-0374",
+   "phenomenon": "v2",
+   "margin": 0.7351608276367188,
+   "correct": true
+  },
+  {
+   "id": "mp-0375",
+   "phenomenon": "v2",
+   "margin": 0.6481552124023438,
+   "correct": true
+  },
+  {
+   "id": "mp-0376",
+   "phenomenon": "v2",
+   "margin": 12.965011596679688,
+   "correct": true
+  },
+  {
+   "id": "mp-0377",
+   "phenomenon": "v2",
+   "margin": 0.436492919921875,
+   "correct": true
+  },
+  {
+   "id": "mp-0378",
+   "phenomenon": "v2",
+   "margin": 1.0724029541015625,
+   "correct": true
+  },
+  {
+   "id": "mp-0379",
+   "phenomenon": "v2",
+   "margin": 6.4692535400390625,
+   "correct": true
+  },
+  {
+   "id": "mp-0380",
+   "phenomenon": "v2",
+   "margin": 11.641036987304688,
+   "correct": true
+  },
+  {
+   "id": "mp-0381",
+   "phenomenon": "v2",
+   "margin": 3.345916748046875,
+   "correct": true
+  },
+  {
+   "id": "mp-0382",
+   "phenomenon": "v2",
+   "margin": -1.036285400390625,
+   "correct": false
+  },
+  {
+   "id": "mp-0383",
+   "phenomenon": "v2",
+   "margin": 17.407745361328125,
+   "correct": true
+  },
+  {
+   "id": "mp-0384",
+   "phenomenon": "v2",
+   "margin": -5.169158935546875,
+   "correct": false
+  },
+  {
+   "id": "mp-0385",
+   "phenomenon": "v2",
+   "margin": -2.6092376708984375,
+   "correct": false
+  },
+  {
+   "id": "mp-0386",
+   "phenomenon": "v2",
+   "margin": 1.8115692138671875,
+   "correct": true
+  },
+  {
+   "id": "mp-0387",
+   "phenomenon": "v2",
+   "margin": 1.1924285888671875,
+   "correct": true
+  },
+  {
+   "id": "mp-0388",
+   "phenomenon": "v2",
+   "margin": -1.667327880859375,
+   "correct": false
+  },
+  {
+   "id": "mp-0389",
+   "phenomenon": "v2",
+   "margin": 1.6626129150390625,
+   "correct": true
+  },
+  {
+   "id": "mp-0390",
+   "phenomenon": "v2",
+   "margin": 11.454376220703125,
+   "correct": true
+  },
+  {
+   "id": "mp-0391",
+   "phenomenon": "v2",
+   "margin": -2.22796630859375,
+   "correct": false
+  },
+  {
+   "id": "mp-0392",
+   "phenomenon": "v2",
+   "margin": 1.9177093505859375,
+   "correct": true
+  },
+  {
+   "id": "mp-0393",
+   "phenomenon": "v2",
+   "margin": -1.6071014404296875,
+   "correct": false
+  },
+  {
+   "id": "mp-0394",
+   "phenomenon": "v2",
+   "margin": -0.823486328125,
+   "correct": false
+  },
+  {
+   "id": "mp-0395",
+   "phenomenon": "v2",
+   "margin": 3.8710174560546875,
+   "correct": true
+  },
+  {
+   "id": "mp-0396",
+   "phenomenon": "v2",
+   "margin": -7.1511383056640625,
+   "correct": false
+  },
+  {
+   "id": "mp-0397",
+   "phenomenon": "v2",
+   "margin": -9.303955078125,
+   "correct": false
+  },
+  {
+   "id": "mp-0398",
+   "phenomenon": "v2",
+   "margin": 2.7492446899414062,
+   "correct": true
+  },
+  {
+   "id": "mp-0399",
+   "phenomenon": "v2",
+   "margin": 0.6224517822265625,
+   "correct": true
+  },
+  {
+   "id": "mp-0400",
+   "phenomenon": "v2",
+   "margin": -9.356399536132812,
+   "correct": false
+  },
+  {
+   "id": "mp-0401",
+   "phenomenon": "v2",
+   "margin": 5.07086181640625,
+   "correct": true
+  },
+  {
+   "id": "mp-0402",
+   "phenomenon": "v2",
+   "margin": -4.9779205322265625,
+   "correct": false
+  },
+  {
+   "id": "mp-0403",
+   "phenomenon": "v2",
+   "margin": -1.7122116088867188,
+   "correct": false
+  }
+ ],
+ "nll": {
+  "sv": 5.141433349630451,
+  "en": 4.148527456020194,
+  "nb": 6.099543771376976,
+  "da": 5.7710308430165895
+ },
+ "en2sv": {
+  "chrf": 28.060781217560805,
+  "chrf_sent": 27.49563114436568,
+  "sv_rate": 0.95,
+  "repeat3": 0.026116805704814117,
+  "per100": 0.0
+ },
+ "en2sv_rows": [
+  {
+   "id": "n01084008",
+   "src": "Theoretically, a couple could open four Tesco accounts and earn 3% on £12,000 – £360.",
+   "ref": "Teoretiskt sett kan ett par öppna fyra Tesco-konton och tjäna 3 % på 12 000–360 pund.",
+   "hyp": "Theoretiskt, en couple kan få följande förbättranden: 3% på 12.000 kr, som är 360 kr.",
+   "lang": "sv",
+   "chrf": 26.57908618267785,
+   "repeat3": 0.0,
+   "n_markers": 0,
+   "n_words": 12
+  },
+  {
+   "id": "n01084023",
+   "src": "Meanwhile, Bank of Scotland customers earn 3% on balances of £3,000-£5,000 when they add the free Vantage option to their account.",
+   "ref": "Samtidigt tjänar Bank of Scotlands kunder 3 % på saldon på 3 000–5 000 pund när de lägger till det kostnadsfria Fördels-alternativet till sitt konto.",
+   "hyp": "Därmed, kunderna från Bank of Scotland ökar 3% på balansen av 3. 000-5. 000 kr när man lägger in den gratis Vantage option till k",
+   "lang": "sv",
+   "chrf": 30.644010999620864,
+   "repeat3": 0.0,
+   "n_markers": 0,
+   "n_words": 21
+  },
+  {
+   "id": "n01084036",
+   "src": "With this, in theory, you are able to access your money whenever you like.",
+   "ref": "Med detta kan du, i teorin, komma åt dina pengar när du än vill.",
+   "hyp": "Med detta, kan du hämta din kamar för att vad du vill när du vill.",
+   "lang": "sv",
+   "chrf": 33.441094664924506,
+   "repeat3": 0.0,
+   "n_markers": 0,
+   "n_words": 15
+  },
+  {
+   "id": "n01084045",
+   "src": "That 3% rate also applies to Nectar cardholders looking to borrow from £15,001-£19,999 over a period of between two and three years.",
+   "ref": "Den 3%-räntan tillämpas också på innehavare av Nectar-kort som vill låna 15 001–19 999 pund på en period mellan två och tre år.",
+   "hyp": "Detta 3% rata också används för Nectar-kontoanvändare som vill lägga till till £15. 001-£19. 999 över en period över",
+   "lang": "sv",
+   "chrf": 33.24565673684251,
+   "repeat3": 0.0,
+   "n_markers": 0,
+   "n_words": 16
+  },
+  {
+   "id": "n01085006",
+   "src": "Sulphur is a key plant nutrient vital to healthy growth, but UK soils are naturally deficient in this essential mineral.",
+   "ref": "Svavel är ett nyckelnäringsämne för växter för frisk tillväxt, men marker i Förenade kungariket har en naturlig brist på detta nödvändiga mineral.",
+   "hyp": "Sulphur är en viktig plantnutrijsnutrör, vilket är vitenskapligt för en kött, men svenska soils är naturligtvis insköttade i detta viktiga mineral.",
+   "lang": "sv",
+   "chrf": 29.790984553594228,
+   "repeat3": 0.0,
+   "n_markers": 0,
+   "n_words": 21
+  },
+  {
+   "id": "n01085008",
+   "src": "Fast forward to 2016 and this is increasingly worthy of attention.",
+   "ref": "Spola framåt till 2016 och detta är allt mer värt att uppmärksamma.",
+   "hyp": "Fast forward till 2016 och detta är viktigt för att öka att viska.",
+   "lang": "sv",
+   "chrf": 37.254488699970004,
+   "repeat3": 0.0,
+   "n_markers": 0,
+   "n_words": 12
+  },
+  {
+   "id": "n01085011",
+   "src": "Surprising as it may seem, even acid rain clouds can have a silver lining.",
+   "ref": "Fast det kan verka förvånande har även moln med surt regn sin silverkant.",
+   "hyp": "Svenska: Ändå att jag skulle säga att det skulle vara en viktiga förbättrand, har jag en vann.",
+   "lang": "sv",
+   "chrf": 20.597912760827846,
+   "repeat3": 0.0,
+   "n_markers": 0,
+   "n_words": 17
+  },
+  {
+   "id": "n01086013",
+   "src": "The world may be enraging and absurd – yet at least someone has the self-respect to keep protesting against that fact.",
+   "ref": "Världen må vara förargande och absurd – men någon har i alla fall självrespekten att fortsätta protestera mot detta faktum.",
+   "hyp": "De world är enkrat enkröd och absurd – men enanligen har en stora stöd för att keep protestera mot det.",
+   "lang": "sv",
+   "chrf": 36.96446818959352,
+   "repeat3": 0.0,
+   "n_markers": 0,
+   "n_words": 19
+  },
+  {
+   "id": "n01086016",
+   "src": "You end up listening more acutely for the next noise and getting more irritated when it comes.",
+   "ref": "Du börjar lyssna mer uppmärksamt efter nästa ljud och blir mer irriterad när det kommer.",
+   "hyp": "Du endast höll dig snabbt för den nästa sned och fick mer lämnas av när det kom till att vara mer sned.",
+   "lang": "sv",
+   "chrf": 27.525420180704067,
+   "repeat3": 0.0,
+   "n_markers": 0,
+   "n_words": 22
+  },
+  {
+   "id": "n01086031",
+   "src": "That’s just legitimately horrendous.",
+   "ref": "Det är bara rent förfärligt.",
+   "hyp": "Det är just lättare än en hela hundra.",
+   "lang": "sv",
+   "chrf": 21.079630023736225,
+   "repeat3": 0.0,
+   "n_markers": 0,
+   "n_words": 8
+  },
+  {
+   "id": "n01087005",
+   "src": "It’s fair to say that Rocco Catalano works, lives and breathes retro.",
+   "ref": "Det är rimligt att säga att Rocco Catalano arbetar, lever och andas retro.",
+   "hyp": "Det är viktigt att säga att Rocco Catalano är tillgång till retro.",
+   "lang": "sv",
+   "chrf": 52.48416876399935,
+   "repeat3": 0.0,
+   "n_markers": 0,
+   "n_words": 12
+  },
+  {
+   "id": "n01087018",
+   "src": "I think that’s why they immersed themselves in pattern and colour.",
+   "ref": "Jag tror det är därför de fördjupat sig i mönster och färg.",
+   "hyp": "Det som jag vill säga är att det är att han har inte utomnade sig i pattern och grön.",
+   "lang": "sv",
+   "chrf": 21.86106421080127,
+   "repeat3": 0.0,
+   "n_markers": 0,
+   "n_words": 19
+  },
+  {
+   "id": "n01087023",
+   "src": "Catalano moved back to the area after living in London and then Glasgow, where he had studied jewellery design at Glasgow School of Art.",
+   "ref": "Catalano flyttade tillbaka till området efter att han bott i London och sedan Glasgow, där han hade studerat smyckesdesign vid Glasgow School of Art.",
+   "hyp": "Catalano älskar att lära sig till jordiska art efter att ha livit i London och sedan i Glasgow, där han studerade jordiska järnvägdesign i Glasgow School of Art.",
+   "lang": "sv",
+   "chrf": 56.2766535453519,
+   "repeat3": 0.0,
+   "n_markers": 0,
+   "n_words": 28
+  },
+  {
+   "id": "n01087035",
+   "src": "“I loved the tropical colours,” he says.",
+   "ref": "”Jag älskade de tropiska färgerna”, säger han.",
+   "hyp": "“Jag lärde det tropicalt grön,” säger han.",
+   "lang": "sv",
+   "chrf": 37.18509743918007,
+   "repeat3": 0.0,
+   "n_markers": 0,
+   "n_words": 7
+  },
+  {
+   "id": "n01087039",
+   "src": "“I visit the degree shows at Northampton University to spot new talent,” he says.",
+   "ref": "”Jag besöker examensutställningarna vid Northampton University för att hitta nya talanger”, säger han.",
+   "hyp": "Här är det förslag till frågaens främst uttryck:",
+   "lang": "sv",
+   "chrf": 10.017231702815536,
+   "repeat3": 0.0,
+   "n_markers": 0,
+   "n_words": 8
+  },
+  {
+   "id": "n01088026",
+   "src": "But, when I suggest that she get Frank to model for her, she laughs.",
+   "ref": "Men när jag föreslår att hon ska få Frank att vara modell åt henne skrattar hon.",
+   "hyp": "Men, när jag suggerer att she get Frank till model för henne, she lämnar.",
+   "lang": "sv",
+   "chrf": 28.360094130373568,
+   "repeat3": 0.0,
+   "n_markers": 0,
+   "n_words": 14
+  },
+  {
+   "id": "n01089007",
+   "src": "Naturally, the office landscape features many clothes and little in the way of food.",
+   "ref": "Naturligtvis bjuder kontorslandskapet på många kläder men erbjuder föga i matväg.",
+   "hyp": "Några av de ökadläggande ställna är många hälsbok och en kvarna inom de andra.",
+   "lang": "sv",
+   "chrf": 18.03492053403284,
+   "repeat3": 0.0,
+   "n_markers": 0,
+   "n_words": 14
+  },
+  {
+   "id": "n01089033",
+   "src": "Wintour herself appears briefly, and is filmed putting her sunglasses on before being interviewed.",
+   "ref": "Wintour själv syns helt kort, och blir filmad när hon tar på sig sina solglasögon innan hon blir intervjuad.",
+   "hyp": "Wintour själv visar en kort film och är filmade att lära sig att lära sig sällskapet.",
+   "lang": "sv",
+   "chrf": 28.57829640253165,
+   "repeat3": 0.0714285714285714,
+   "n_markers": 0,
+   "n_words": 16
+  },
+  {
+   "id": "n01090004",
+   "src": "I looked at motocross and the more I looked, this one woman’s face kept coming up, in photographs that looked as if they were from the 1970s.",
+   "ref": "Jag tittade på motocross och ju mer jag kollade desto mer dök det upp en viss kvinnas ansikte, i fotografier som såg ut som om de var från 1970-talet.",
+   "hyp": "Vad jag lookade av motocross och det jag lookade mer och mer, detta manas röster körjade upp, i fotografer som var som om de 1970-talet.",
+   "lang": "sv",
+   "chrf": 39.69933492100931,
+   "repeat3": 0.0,
+   "n_markers": 0,
+   "n_words": 25
+  },
+  {
+   "id": "n01090037",
+   "src": "I love to play with that and I am always looking for muses that fit that bill because it is so interesting making a collection when I find one.",
+   "ref": "Jag älskar att leka med det, och jag letar alltid efter musor som passar in på beskrivningen för det är så intressant att göra en kollektion när jag hittar en.",
+   "hyp": "Jag lämnar att lära mig med det och jag är allt för att se en musi som fit för att att skapa en källkort när jag finner en.",
+   "lang": "sv",
+   "chrf": 29.213734038045107,
+   "repeat3": 0.0,
+   "n_markers": 0,
+   "n_words": 28
+  },
+  {
+   "id": "n01091013",
+   "src": "At best it is naive and at worst it would yet again let the shooting lobby off the hook.",
+   "ref": "Som bäst är det naivt och som värst skulle det återigen låta skyttelobbyn komma undan.",
+   "hyp": "I det bästa är det nöjstigt att vara nöjstigt, men det är viktigt att säga att det skulle vara nöjstigt om det skulle vara nöjstigt.",
+   "lang": "sv",
+   "chrf": 24.301107292296944,
+   "repeat3": 0.04347826086956519,
+   "n_markers": 0,
+   "n_words": 25
+  },
+  {
+   "id": "n01091017",
+   "src": "Their head of nature policy, Jeff Knott, stated: “I’d be amazed if either a ban or licensing was introduced off the back of it”.",
+   "ref": "Deras chef för miljöpolicy Jeff Knott konstaterade: ”Jag skulle bli förbluffad om antingen ett förbud eller licensiering infördes som en följd av detta”.",
+   "hyp": "Their head of nature policy, Jeff Knott, stated: \"I'd be amazed if either a ban or licensing was introduced off the back of it.\"",
+   "lang": "en",
+   "chrf": 25.14684618719919,
+   "repeat3": 0.0,
+   "n_markers": 0,
+   "n_words": 25
+  },
+  {
+   "id": "n01091019",
+   "src": "The RSPB’s stance has also brought it into conflict with many leading conservationists, from the author of the petition, Mark Avery, to the TV presenter Chris Packham.",
+   "ref": "RSPB:s ståndpunkt har även gjort att det kommit i konflikt med flera ledande naturvårdare, från namninsamlingens författare Mark Avery till TV-presentatören Chris Packham.",
+   "hyp": "RSPBens stance har också fördummitit med många av de mest världskrivas conservationisterna, från markans vänmark, Mark Avery, till tv presenter Chris Packham.",
+   "lang": "sv",
+   "chrf": 32.69487589358482,
+   "repeat3": 0.0,
+   "n_markers": 0,
+   "n_words": 22
+  },
+  {
+   "id": "n01092008",
+   "src": "Let’s just say he’s wrong.",
+   "ref": "Låt oss bara säga att han har fel.",
+   "hyp": "Jag vill just säga att han är rikt.",
+   "lang": "sv",
+   "chrf": 34.317940617205096,
+   "repeat3": 0.0,
+   "n_markers": 0,
+   "n_words": 8
+  },
+  {
+   "id": "n01092014",
+   "src": "And what about Australia’s position?",
+   "ref": "Och vad är då Australiens ståndpunkt?",
+   "hyp": "Ange att vilken position Australia har?",
+   "lang": "sv",
+   "chrf": 25.859385599202223,
+   "repeat3": 0.0,
+   "n_markers": 0,
+   "n_words": 6
+  },
+  {
+   "id": "n01092025",
+   "src": "On this, one diary point in Morocco will be the middle Saturday, when developed countries get to publicly question each other about their plans and ambitions.",
+   "ref": "Om detta kommer en dagordningspunkt i Marocko att handla mitt på lördagen när industriländer får fråga ut varandra offentligt om deras planer och ambitioner.",
+   "hyp": "I den här kommer att vara medelvågens sju månadiska punkt i Moroccens. Där kommer andra medelvågens sju månadiska punkter, när andra medelvå",
+   "lang": "sv",
+   "chrf": 23.328733558944805,
+   "repeat3": 0.050000000000000044,
+   "n_markers": 0,
+   "n_words": 22
+  },
+  {
+   "id": "n01092040",
+   "src": "“We are actively thinking of possible ways to limit the scope of litigation to only those with a real standing in a project,” he was quoted as saying.",
+   "ref": "”Vi funderar aktivt över möjliga sätt att minska lagföringens omfattning till bara de som har en verklig ställning inom ett projekt”, citerades han att ha sagt.",
+   "hyp": "“När jag är säker på att vi skulle läsa till att limita samarbeteens källkort till en del som har en reala stöd i en projen, har jag skrivit att det",
+   "lang": "sv",
+   "chrf": 24.432629066114693,
+   "repeat3": 0.0,
+   "n_markers": 0,
+   "n_words": 30
+  },
+  {
+   "id": "n01093007",
+   "src": "“Celtic Sea cod could collapse,” without the proposed limits, one EU official said.",
+   "ref": "”Keltiska havets torsk kan kollapsa,” utan de föreslagna minskningarna, sade en EU-representant.",
+   "hyp": "“Kysten på Cetilandska kyllä kan skada,” säger ett EU-utbildat person, som skrivit in.",
+   "lang": "sv",
+   "chrf": 18.811222738374408,
+   "repeat3": 0.0,
+   "n_markers": 0,
+   "n_words": 14
+  },
+  {
+   "id": "n01093024",
+   "src": "But big reductions have also been pencilled in for cod, sole, plaice, megrim and pollack in the Celtic and Irish Seas.",
+   "ref": "Men stora minskningar har redan skissats ned vad gäller torsk, sjötunga, spätta, glasvar och sej i Keltiska havet och Irländska sjön.",
+   "hyp": "Men också har en källa för att skapa en förbättrad kraft för cod, sole, plaice, megrim och pollack i den korsiska och irskiska vatten.",
+   "lang": "sv",
+   "chrf": 20.070231749738383,
+   "repeat3": 0.0,
+   "n_markers": 0,
+   "n_words": 24
+  },
+  {
+   "id": "n01093025",
+   "src": "Conservationists welcomed the commission’s announcement.",
+   "ref": "Miljövårdare välkomnar kommissionens tillkännagivande.",
+   "hyp": "Conservatorerna föreslätte kommissionen's annonsering.",
+   "lang": "sv",
+   "chrf": 28.677249638677548,
+   "repeat3": 0.0,
+   "n_markers": 0,
+   "n_words": 5
+  },
+  {
+   "id": "n01094014",
+   "src": "Only 50 were marketplaces.",
+   "ref": "Bara 50 var marknadsplatser.",
+   "hyp": "En vuxen har 50 marknader.",
+   "lang": "sv",
+   "chrf": 29.11760886241362,
+   "repeat3": 0.0,
+   "n_markers": 0,
+   "n_words": 4
+  },
+  {
+   "id": "n01094022",
+   "src": "“Agora was invitation-only but many of these marketplaces are easily accessible if you know how to search,” Dr Lee adds.",
+   "ref": "”Agora var enbart för inbjudna men många av dessa marknadsplatser är lättåtkomliga om du vet hur du ska leta”, lägger dr Lee till.",
+   "hyp": "“Nu är en invitafterande, men de här marktplatserna är relativt lämpligt om du har en känsla för att söka,” säger Dr. Lee.",
+   "lang": "sv",
+   "chrf": 23.14961470868376,
+   "repeat3": 0.0,
+   "n_markers": 0,
+   "n_words": 22
+  },
+  {
+   "id": "n01095004",
+   "src": "They didn’t have them in our day, and people without children express through their disapproval all their hatred of modern parenting.",
+   "ref": "De hade dem inte på min tid, och personer utan barn uttrycker genom sitt missnöje allt sitt hat för modern uppfostran.",
+   "hyp": "Här inte har vi de här, och de som inte har en kända kända kända kända kända kända kända kända kända kända kända k",
+   "lang": "sv",
+   "chrf": 12.678759994321675,
+   "repeat3": 0.36363636363636365,
+   "n_markers": 0,
+   "n_words": 24
+  },
+  {
+   "id": "n01095009",
+   "src": "I don’t call it a beast lightly.",
+   "ref": "Jag tar inte lätt på att kalla det för en best.",
+   "hyp": "Nu inte tar jag det för att vara ett gräv.",
+   "lang": "sv",
+   "chrf": 25.615051489588975,
+   "repeat3": 0.0,
+   "n_markers": 0,
+   "n_words": 10
+  },
+  {
+   "id": "n01095019",
+   "src": "Day three, I was back on the EMicro.",
+   "ref": "Dag tre var jag tillbaka på EMicro.",
+   "hyp": "Tämä tuntia, joka oli EMicro, oli tällä hetkellä.",
+   "lang": "fi",
+   "chrf": 19.159449865880536,
+   "repeat3": 0.0,
+   "n_markers": 0,
+   "n_words": 8
+  },
+  {
+   "id": "n01096006",
+   "src": "The world – and by extension the UK – is facing a shortage of people with the skills needed to mount an effective defence.",
+   "ref": "Världen – och i förlängningen Storbritannien – står inför en brist på personer med de färdigheter som krävs för att ordna ett effektivt försvar.",
+   "hyp": "De全世界 – och sedan – är på väg att få en viktiga person med de viktiga kvalifikationer att utveckla ett effektivt säkerhetsmiljö.",
+   "lang": "sv",
+   "chrf": 26.94117230474869,
+   "repeat3": 0.0,
+   "n_markers": 0,
+   "n_words": 20
+  },
+  {
+   "id": "n01096032",
+   "src": "Companies may try to set up a firewall between sensitive systems and foreign powers, but it does not always work.",
+   "ref": "Företag kan försöka ställa upp en brandvägg mellan känsliga system och främmande makt, men det fungerar inte alltid.",
+   "hyp": "Kommer man tryga till en firewall mellan särskiljade och andra länder, men det inte alltid fungerar.",
+   "lang": "sv",
+   "chrf": 33.2487110426413,
+   "repeat3": 0.0,
+   "n_markers": 0,
+   "n_words": 16
+  },
+  {
+   "id": "n01096040",
+   "src": "But they can at least lay booby-traps to confuse and deter – a concept known as “active defence”.",
+   "ref": "Men de kan åtminstone gillra fällor för att förvirra och avskräcka – ett koncept känt som ”aktivt försvar”.",
+   "hyp": "Men kan det inte vara en del av det stora problem, att det kan inte vara en del av det stora problem, att det kan inte vara en del av det stora problem.",
+   "lang": "sv",
+   "chrf": 17.440094838573394,
+   "repeat3": 0.5161290322580645,
+   "n_markers": 0,
+   "n_words": 33
+  },
+  {
+   "id": "n01097020",
+   "src": "After I discovered a rich seam of internet discussion on the subject, my list had grown inordinately long and covered almost every state in the union.",
+   "ref": "Efter att ha upptäckt en rik åder av internetdiskussion om ämnet hade min lista vuxit omåttligt lång och täckte nästan varje stat i unionen.",
+   "hyp": "Vad jag vann när jag vann en viktig och viktiga seck på temaet, har jag skapats en längre list, som överfler alla länder i unionen.",
+   "lang": "sv",
+   "chrf": 23.94730110036717,
+   "repeat3": 0.0,
+   "n_markers": 0,
+   "n_words": 25
+  },
+  {
+   "id": "n01097041",
+   "src": "I spotted a few.",
+   "ref": "Jag lade märke till några stycken.",
+   "hyp": "Det sände mig en del.",
+   "lang": "sv",
+   "chrf": 12.053910545437843,
+   "repeat3": 0.0,
+   "n_markers": 0,
+   "n_words": 5
+  }
+ ]
+}

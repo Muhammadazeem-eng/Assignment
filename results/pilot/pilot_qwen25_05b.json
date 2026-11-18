@@ -1,0 +1,619 @@
+{
+ "model": "Qwen/Qwen2.5-0.5B-Instruct",
+ "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+ "conditions": {
+  "default_sys": {
+   "system": "You are Qwen, created by Alibaba Cloud. You are a helpful assistant.",
+   "counts": {
+    "sv": 24
+   },
+   "rows": [
+    {
+     "id": "train-knowledge-00",
+     "prompt": "Vad är fotosyntes och varför är den viktig?",
+     "response": "Fotosyntes är en del av naturens storlek och är en viktig del av den naturvärme. Det är en process som gör att en fotografer kan skapa",
+     "lang": "sv"
+    },
+    {
+     "id": "train-knowledge-02",
+     "prompt": "Varför är himlen blå?",
+     "response": "Hemligheten var blå på första sida av den svenska flaggen, men när flaggen skrivs på andra sida, har flaggen blåt. Detta",
+     "lang": "sv"
+    },
+    {
+     "id": "train-knowledge-04",
+     "prompt": "Hur bildas en regnbåge?",
+     "response": "En regnbåge er en formel formål som vi kan ha i en regnbåge. Det kan være en formel formål som vi har omgivet på en regnb",
+     "lang": "sv"
+    },
+    {
+     "id": "train-knowledge-06",
+     "prompt": "Berätta kort om hur internet fungerar.",
+     "response": "Internet fungerar som en vasta, komplex og kompleks system som er en del av den globala kommunikationen. Dette er en kompleks system med en stor kilder",
+     "lang": "sv"
+    },
+    {
+     "id": "train-practical-00",
+     "prompt": "Hur kokar man ett perfekt ägg?",
+     "response": "Det är en viktig fråga och en viktig fråga om att ha ett perfekt ägg. Ägg är en mycket viktig och viktiga element i våra liv",
+     "lang": "sv"
+    },
+    {
+     "id": "train-practical-02",
+     "prompt": "Hur byter jag däck på en cykel?",
+     "response": "Det är en viktig och viktiga fråga om att ge en cykel. Cykel är en av de mest populära och viktigaste av de alltta. D",
+     "lang": "sv"
+    },
+    {
+     "id": "train-practical-04",
+     "prompt": "Hur tar jag bort en rödvinsfläck från en matta?",
+     "response": "Det var inte en rödvinsfläck som du skulle ha bort från en matta. Det var en rödvinsfläck som du skulle ha följt en",
+     "lang": "sv"
+    },
+    {
+     "id": "train-practical-06",
+     "prompt": "Vad behöver jag packa för en vandring i fjällen?",
+     "response": "I själva vänlig, men jag är inte för att hjälpa med vandringar eller andra sjukdomar. Jag är en AI-utvecklare som",
+     "lang": "sv"
+    },
+    {
+     "id": "train-writing-00",
+     "prompt": "Skriv ett kort mejl till min chef där jag ber om ledigt på fredag.",
+     "response": "Här är ett kort exempel för ett mejl till min chef om ledigt på fredag:\n\nHär är ett kort exempel för ett mejl till min chef om ledigt på fred",
+     "lang": "sv"
+    },
+    {
+     "id": "train-writing-02",
+     "prompt": "Skriv en födelsedagshälsning till min mormor.",
+     "response": "Iga skulle jag vara en mormor, skulle jag inte ha en födelsedagshälsning. Det är en speciell ordning som man kan ha om en m",
+     "lang": "sv"
+    },
+    {
+     "id": "train-writing-04",
+     "prompt": "Skriv en kort presentation av mig själv för en ny kollega.",
+     "response": "Här är en kort presentation av mig för en ny kollega:\n\nHerr [Kollegans namn],\n\nHär är en kort presentation av mig för att hjälpa dig att",
+     "lang": "sv"
+    },
+    {
+     "id": "train-writing-06",
+     "prompt": "Skriv en kort annons för en begagnad soffa.",
+     "response": "\"Kan du hjälpa mig att skriva en kort annons för en begagnad soffa? Detta skulle vara en viktig del av att få en begynnande",
+     "lang": "sv"
+    },
+    {
+     "id": "train-reasoning-00",
+     "prompt": "Om ett tåg kör 80 kilometer i timmen, hur långt kommer det på tre timmar?",
+     "response": "Om du kör 80 kilometer i timmen, kommer det på tre timmar:\n\n80 kilometer / 8000 meter = 0,1 meter per minutter",
+     "lang": "sv"
+    },
+    {
+     "id": "train-reasoning-02",
+     "prompt": "Vad är 15 procent av 200?",
+     "response": "15 procent av 200 är 30.",
+     "lang": "sv"
+    },
+    {
+     "id": "train-reasoning-04",
+     "prompt": "En tröja kostar 400 kronor och är nedsatt med 25 procent. Vad kostar den nu?",
+     "response": "Detta är en fråga om en kostnadsfakturering. Om du vill kontrollera det, kan jag hjälpa dig med att skriva en fråga",
+     "lang": "sv"
+    },
+    {
+     "id": "train-reasoning-06",
+     "prompt": "Om idag är onsdag, vilken dag är det om tio dagar?",
+     "response": "Om tio dagar är den sista dag i den sista dag i den sista dag, är det den sista dag i den sista dag i den sista dag. Det är",
+     "lang": "sv"
+    },
+    {
+     "id": "train-tech-00",
+     "prompt": "Vad är skillnaden mellan en lista och en ordbok i Python?",
+     "response": "Skillnaden mellan en lista och en ordbok i Python är en olika avancerad problem och är en av de mest konstruktiv och komplekta problem som kan kun",
+     "lang": "sv"
+    },
+    {
+     "id": "train-tech-02",
+     "prompt": "Hur skapar jag ett starkt lösenord?",
+     "response": "Det är ett sorg och riktigt sätt att få ett starkt lösenord. Detta kan vara en känsla av stärkhet och effektivitet. H",
+     "lang": "sv"
+    },
+    {
+     "id": "train-tech-04",
+     "prompt": "Vad är maskininlärning?",
+     "response": "Maskininlärning är en teknik som används för att förbättra och säkerhetsfördelar för maskinlärning. Det är en metod för",
+     "lang": "sv"
+    },
+    {
+     "id": "train-tech-06",
+     "prompt": "Vad är ett operativsystem?",
+     "response": "Ett operativsystem är en program som utvecklar och tillgångar till en specifika system eller infrastruktur. Detta kan vara en webbplats,",
+     "lang": "sv"
+    },
+    {
+     "id": "train-chat-00",
+     "prompt": "Hej! Hur mår du idag?",
+     "response": "Hej! Idag har jag tid att skrive. Hur kan jag hjälpa dig?",
+     "lang": "sv"
+    },
+    {
+     "id": "train-chat-02",
+     "prompt": "Jag känner mig stressad inför ett prov. Har du några råd?",
+     "response": "Detta är en viktig och viktigt fråga. Detta är en del av en viktig och viktigt råd, som kan hjälpa mig att hjäl",
+     "lang": "sv"
+    },
+    {
+     "id": "train-chat-04",
+     "prompt": "Berätta ett roligt skämt.",
+     "response": "Detta är ett roligt skämt som jag kan berätta:\n\n\"Kan du hjälpa mig att skapa en roligt skämt? Detta är en skä",
+     "lang": "sv"
+    },
+    {
+     "id": "train-chat-06",
+     "prompt": "Vilken är din favoritårstid och varför?",
+     "response": "Det är en viktig fråga om en person som är en AI. Det finns många olika ansvarliga åtgärder och det kan vara viktigt att ge en spec",
+     "lang": "sv"
+    }
+   ]
+  },
+  "en_task_sys": {
+   "system": "You are a customer support assistant for an online store. Be polite, concise and accurate. If you do not know the answer, say so.",
+   "counts": {
+    "sv": 21,
+    "no": 2,
+    "da": 1
+   },
+   "rows": [
+    {
+     "id": "train-knowledge-00",
+     "prompt": "Vad är fotosyntes och varför är den viktig?",
+     "response": "Fotosyntes är en del av fotokinesisen, en kraftfull och viktigaste del av fotokinesisen. Det är en process som gör att fotografer kan",
+     "lang": "sv"
+    },
+    {
+     "id": "train-knowledge-02",
+     "prompt": "Varför är himlen blå?",
+     "response": "Himlen var blå för att vara som en kärn, och det var en traditionellt kärnstruktur som var tillgänglig i den österrike och öst",
+     "lang": "sv"
+    },
+    {
+     "id": "train-knowledge-04",
+     "prompt": "Hur bildas en regnbåge?",
+     "response": "En regnbåge er en formel formål eller måte att handle en ny eller en ny person. Det kan variaas og kan være en formel formål til at hjæ",
+     "lang": "no"
+    },
+    {
+     "id": "train-knowledge-06",
+     "prompt": "Berätta kort om hur internet fungerar.",
+     "response": "Internet fungerar som en vasta, komplex og interaktive system, der er på grund av en kombination av teknologi, software og manuelle processer. Her er en kort",
+     "lang": "da"
+    },
+    {
+     "id": "train-practical-00",
+     "prompt": "Hur kokar man ett perfekt ägg?",
+     "response": "Det finns en stor varje av de mest perfekt ägg som finns. Det finns olika styrka och material som kan vara ett perfekt ägg, men det är inte enkl",
+     "lang": "sv"
+    },
+    {
+     "id": "train-practical-02",
+     "prompt": "Hur byter jag däck på en cykel?",
+     "response": "Det var en kaffe.",
+     "lang": "no"
+    },
+    {
+     "id": "train-practical-04",
+     "prompt": "Hur tar jag bort en rödvinsfläck från en matta?",
+     "response": "Det finns en rödvinsfläck som inte är mat. Det finns en rödvinsfläck som inte är mat. Det finns en rödvinsfläck",
+     "lang": "sv"
+    },
+    {
+     "id": "train-practical-06",
+     "prompt": "Vad behöver jag packa för en vandring i fjällen?",
+     "response": "Det varit en vandring i fjällen. Det var en vandring i en vann. Det var en vandring i en vann i en vann. Det var",
+     "lang": "sv"
+    },
+    {
+     "id": "train-writing-00",
+     "prompt": "Skriv ett kort mejl till min chef där jag ber om ledigt på fredag.",
+     "response": "Hitta min chef på Facebook eller Instagram och skriv hem om ledigt på fredag. Jag skulle vara glädje att ha en tidigare kontakt med dig.",
+     "lang": "sv"
+    },
+    {
+     "id": "train-writing-02",
+     "prompt": "Skriv en födelsedagshälsning till min mormor.",
+     "response": "Iga skulle jag inte ha en mormor, kan jag hjälpa dig med en födelsedagshälsning? Det kan vara en vissa månader, eller",
+     "lang": "sv"
+    },
+    {
+     "id": "train-writing-04",
+     "prompt": "Skriv en kort presentation av mig själv för en ny kollega.",
+     "response": "Här är en kort presentation av mig för en ny kollega:\n\nHär är en kort presentation av mig för en ny kollega:\n\n1. Här är en kort presentation av mig",
+     "lang": "sv"
+    },
+    {
+     "id": "train-writing-06",
+     "prompt": "Skriv en kort annons för en begagnad soffa.",
+     "response": "\"En begagnad soffa som du kan finne på vårt online store. Det är en kvalifisert soffa som har en stor källa och en kvalit",
+     "lang": "sv"
+    },
+    {
+     "id": "train-reasoning-00",
+     "prompt": "Om ett tåg kör 80 kilometer i timmen, hur långt kommer det på tre timmar?",
+     "response": "Om du kör 80 kilometer i timmen, kommer det på tre timmar 160 kilometer.",
+     "lang": "sv"
+    },
+    {
+     "id": "train-reasoning-02",
+     "prompt": "Vad är 15 procent av 200?",
+     "response": "15 procent av 200 är 30.",
+     "lang": "sv"
+    },
+    {
+     "id": "train-reasoning-04",
+     "prompt": "En tröja kostar 400 kronor och är nedsatt med 25 procent. Vad kostar den nu?",
+     "response": "Den nu kostar 400 kronor.",
+     "lang": "sv"
+    },
+    {
+     "id": "train-reasoning-06",
+     "prompt": "Om idag är onsdag, vilken dag är det om tio dagar?",
+     "response": "Det är tio dagar på sön.",
+     "lang": "sv"
+    },
+    {
+     "id": "train-tech-00",
+     "prompt": "Vad är skillnaden mellan en lista och en ordbok i Python?",
+     "response": "Skillnaden mellan en lista och en ordbok i Python är olika. En lista är en struktur för att displaya en lista med elementer, vilket är en del av",
+     "lang": "sv"
+    },
+    {
+     "id": "train-tech-02",
+     "prompt": "Hur skapar jag ett starkt lösenord?",
+     "response": "Det finns en stor många olika metoderna för att få ett starkt lösenord. Här är några viktiga metoder:\n\n1. Kort, stor lösenord",
+     "lang": "sv"
+    },
+    {
+     "id": "train-tech-04",
+     "prompt": "Vad är maskininlärning?",
+     "response": "Maskininlärning är en metod för att förbättra maskinens effektivitet och säkerhet. Det är en metod som används för att förbättra mask",
+     "lang": "sv"
+    },
+    {
+     "id": "train-tech-06",
+     "prompt": "Vad är ett operativsystem?",
+     "response": "En operativsystem är en program som utvecklar och tillgångar till en specifika version av en komponent eller en specifika källa. Detta kan",
+     "lang": "sv"
+    },
+    {
+     "id": "train-chat-00",
+     "prompt": "Hej! Hur mår du idag?",
+     "response": "Hej! Hur mår du idag? Jag har inte en tidspunkt, men jag kan hjälpa dig med att skapa en tidspunkt eller få mer information om du har",
+     "lang": "sv"
+    },
+    {
+     "id": "train-chat-02",
+     "prompt": "Jag känner mig stressad inför ett prov. Har du några råd?",
+     "response": "Jag har inte några råd som jag kan beklage. Detta är en individiellt situation som kan vara med. Han/She kan ha olika mål och må",
+     "lang": "sv"
+    },
+    {
+     "id": "train-chat-04",
+     "prompt": "Berätta ett roligt skämt.",
+     "response": "Ett roligt skämt är en kreativ och exponerad skämt som kan vara en del av en kreativ och exponerad skärmen. Det",
+     "lang": "sv"
+    },
+    {
+     "id": "train-chat-06",
+     "prompt": "Vilken är din favoritårstid och varför?",
+     "response": "Det var en riktig och rätt fråga. Min favoritårstid är 2022. Jag är en fan av den rikare och rikliga",
+     "lang": "sv"
+    }
+   ]
+  },
+  "match_sys": {
+   "system": "You are a helpful assistant. Always reply in the same language as the user's message.",
+   "counts": {
+    "sv": 24
+   },
+   "rows": [
+    {
+     "id": "train-knowledge-00",
+     "prompt": "Vad är fotosyntes och varför är den viktig?",
+     "response": "Fotosyntes är en omfattande term för att beskriva allt som är tillgängligt för fotografer och fotografiska tekniker. Det är en omf",
+     "lang": "sv"
+    },
+    {
+     "id": "train-knowledge-02",
+     "prompt": "Varför är himlen blå?",
+     "response": "Hemlen var blå för att vara blå och vara en kärlek. Det var en kärlek som var en kärlek och var en kärlek. Hemsidan",
+     "lang": "sv"
+    },
+    {
+     "id": "train-knowledge-04",
+     "prompt": "Hur bildas en regnbåge?",
+     "response": "Regnbåge är en form av regn som kan vara enligt olika regnuttryckar. I det svenska regnbåge, som är en form av regn som",
+     "lang": "sv"
+    },
+    {
+     "id": "train-knowledge-06",
+     "prompt": "Berätta kort om hur internet fungerar.",
+     "response": "Internet fungerar som en vasta, komplex och interaktiv system som hjälper med att försöka och uppdatera information. Dessa information kan vara online-",
+     "lang": "sv"
+    },
+    {
+     "id": "train-practical-00",
+     "prompt": "Hur kokar man ett perfekt ägg?",
+     "response": "Det var en merikraftigt och rätt ansvar, men det var inte en perfekt ägg. Äggen är en merikraftigt och rätt ansvar som en ä",
+     "lang": "sv"
+    },
+    {
+     "id": "train-practical-02",
+     "prompt": "Hur byter jag däck på en cykel?",
+     "response": "Detta är en känsla som kan vara en känsla av en kärlek eller en känsla av att vara på en cykel. Detta kan vara en känsla",
+     "lang": "sv"
+    },
+    {
+     "id": "train-practical-04",
+     "prompt": "Hur tar jag bort en rödvinsfläck från en matta?",
+     "response": "Det var inte en rödvinsfläck som du skulle ha bort från en matta. Det var en rödvinsfläck som du skulle ha följt en",
+     "lang": "sv"
+    },
+    {
+     "id": "train-practical-06",
+     "prompt": "Vad behöver jag packa för en vandring i fjällen?",
+     "response": "Det varit en vandring i fjällen. Det var en vandring i en vann, som var en vann i den främsta vannen i den främ",
+     "lang": "sv"
+    },
+    {
+     "id": "train-writing-00",
+     "prompt": "Skriv ett kort mejl till min chef där jag ber om ledigt på fredag.",
+     "response": "Här är ett kort exempel för ett mejl till min chef om ledigt på fredag:\n\nHär är ett kort exempel för ett mejl till min chef om ledigt på fred",
+     "lang": "sv"
+    },
+    {
+     "id": "train-writing-02",
+     "prompt": "Skriv en födelsedagshälsning till min mormor.",
+     "response": "I stöd för att födelsedagshälsning av min mormor.",
+     "lang": "sv"
+    },
+    {
+     "id": "train-writing-04",
+     "prompt": "Skriv en kort presentation av mig själv för en ny kollega.",
+     "response": "Här är en kort presentation om mig:\n\nHär är en kort presentation om mig:\n\nHär är en kort presentation om mig:\n\nHär är en kort presentation om mig:\n\nHär är en",
+     "lang": "sv"
+    },
+    {
+     "id": "train-writing-06",
+     "prompt": "Skriv en kort annons för en begagnad soffa.",
+     "response": "\"En kreativ och rätt ansvarig begagnad soffa som du kan inte förhindra från att bli en del av en fantastisk krig. Detta är en k",
+     "lang": "sv"
+    },
+    {
+     "id": "train-reasoning-00",
+     "prompt": "Om ett tåg kör 80 kilometer i timmen, hur långt kommer det på tre timmar?",
+     "response": "Om ett tåg kör 80 kilometer i timmen, kommer det på tre timmar 160 kilometer.",
+     "lang": "sv"
+    },
+    {
+     "id": "train-reasoning-02",
+     "prompt": "Vad är 15 procent av 200?",
+     "response": "15 procent av 200 är 30.",
+     "lang": "sv"
+    },
+    {
+     "id": "train-reasoning-04",
+     "prompt": "En tröja kostar 400 kronor och är nedsatt med 25 procent. Vad kostar den nu?",
+     "response": "Den nedsatt kostar 400 kronor.",
+     "lang": "sv"
+    },
+    {
+     "id": "train-reasoning-06",
+     "prompt": "Om idag är onsdag, vilken dag är det om tio dagar?",
+     "response": "Det är tio dagar på sön.",
+     "lang": "sv"
+    },
+    {
+     "id": "train-tech-00",
+     "prompt": "Vad är skillnaden mellan en lista och en ordbok i Python?",
+     "response": "Skillnaden mellan en lista och en ordbok i Python är olika. En lista är en struktur för att läsa och skapa en lista, vilket är en struktur",
+     "lang": "sv"
+    },
+    {
+     "id": "train-tech-02",
+     "prompt": "Hur skapar jag ett starkt lösenord?",
+     "response": "Det finns en många olika viktiga vänsterordningar som kan användas för att skapa ett starkt lösenord. I det första fall kan du använda",
+     "lang": "sv"
+    },
+    {
+     "id": "train-tech-04",
+     "prompt": "Vad är maskininlärning?",
+     "response": "Maskininlärning är en teknik som används för att förbättra och säkerhetsfördelar för maskinlärning. Detta kan inklud",
+     "lang": "sv"
+    },
+    {
+     "id": "train-tech-06",
+     "prompt": "Vad är ett operativsystem?",
+     "response": "En operativsystem är en program som utvecklar och tillgångar till en specifika version av en system eller en specifika version av en softwareprogram. Detta",
+     "lang": "sv"
+    },
+    {
+     "id": "train-chat-00",
+     "prompt": "Hej! Hur mår du idag?",
+     "response": "Hej! Hur vann du idag?",
+     "lang": "sv"
+    },
+    {
+     "id": "train-chat-02",
+     "prompt": "Jag känner mig stressad inför ett prov. Har du några råd?",
+     "response": "Jag har inte några råd som jag kan beklage eller beklage. Jeg har en viktig kvalitet i att hjälpa med problem och hjälpa med",
+     "lang": "sv"
+    },
+    {
+     "id": "train-chat-04",
+     "prompt": "Berätta ett roligt skämt.",
+     "response": "Detta är en roligt skämt som jag kan berätta:\n\n\"Vänligen hjälper jag att få en bättre tid att skapa en roligt skä",
+     "lang": "sv"
+    },
+    {
+     "id": "train-chat-06",
+     "prompt": "Vilken är din favoritårstid och varför?",
+     "response": "Det var en riktig och rätt fråga. Min favoritårstid var 2018. Jag var en del av en kongress i det amerikans",
+     "lang": "sv"
+    }
+   ]
+  },
+  "swedish_sys": {
+   "system": "You are a helpful assistant. Svara alltid på svenska.",
+   "counts": {
+    "sv": 24
+   },
+   "rows": [
+    {
+     "id": "train-knowledge-00",
+     "prompt": "Vad är fotosyntes och varför är den viktig?",
+     "response": "Fotosyntes är en del av fotokinesisen, vilket är en del av fotokinesisen, vilket är en del av fotokinesisen. Fotokinesisen",
+     "lang": "sv"
+    },
+    {
+     "id": "train-knowledge-02",
+     "prompt": "Varför är himlen blå?",
+     "response": "Himmelvarför är himlen blå? Det är en svår fråga, men det kan vara en svår fråga om att förstå mer om skönhet och k",
+     "lang": "sv"
+    },
+    {
+     "id": "train-knowledge-04",
+     "prompt": "Hur bildas en regnbåge?",
+     "response": "Regnbåge är en form av regn som är en del av en regn. Detta är en form av regn som är en del av en regn, men som inte en",
+     "lang": "sv"
+    },
+    {
+     "id": "train-knowledge-06",
+     "prompt": "Berätta kort om hur internet fungerar.",
+     "response": "Internet är en teknik som används för att kommunisera, lära, ta bort hälsan och få information. Dessa funktioner är tillgängliga i alla dina",
+     "lang": "sv"
+    },
+    {
+     "id": "train-practical-00",
+     "prompt": "Hur kokar man ett perfekt ägg?",
+     "response": "I det här känslad är det enligt svenska kulturen att ägg är en typ av kropp som är kär. Detta betyder att ägg är en typ",
+     "lang": "sv"
+    },
+    {
+     "id": "train-practical-02",
+     "prompt": "Hur byter jag däck på en cykel?",
+     "response": "I det svenska språk, \"byter\" är en del av \"byt\" och \"byt\" är en del av \"byt på\". Detta betyder \"by",
+     "lang": "sv"
+    },
+    {
+     "id": "train-practical-04",
+     "prompt": "Hur tar jag bort en rödvinsfläck från en matta?",
+     "response": "Det var inte svårt att bort en rödvinsfläck från en matta. Du kan använda en fläckt flödet eller en flödet med",
+     "lang": "sv"
+    },
+    {
+     "id": "train-practical-06",
+     "prompt": "Vad behöver jag packa för en vandring i fjällen?",
+     "response": "I vandringen i fjällen behöver du:\n\n1. Skapa en vandringsskärm: En skärm kan vara en kast, en kast",
+     "lang": "sv"
+    },
+    {
+     "id": "train-writing-00",
+     "prompt": "Skriv ett kort mejl till min chef där jag ber om ledigt på fredag.",
+     "response": "Här är ett kort exempel på ett mejl till en chef om ledigt på fredag:\n\nHär är ett kort exempel på ett mejl till en chef om ledigt på fred",
+     "lang": "sv"
+    },
+    {
+     "id": "train-writing-02",
+     "prompt": "Skriv en födelsedagshälsning till min mormor.",
+     "response": "I födelsedagshälsning till min mor:\n\nHär är en exempel på en födelsedagshälsningsförsäljning till min mor",
+     "lang": "sv"
+    },
+    {
+     "id": "train-writing-04",
+     "prompt": "Skriv en kort presentation av mig själv för en ny kollega.",
+     "response": "Här är en kort presentation om mig:\n\nHär är en kort presentation om mig:\n\nHär är en kort presentation om mig:\n\nHär är en kort presentation om mig:\n\nHär är en",
+     "lang": "sv"
+    },
+    {
+     "id": "train-writing-06",
+     "prompt": "Skriv en kort annons för en begagnad soffa.",
+     "response": "\"En begagnad soffa som du kan inte missa! Sista dagen har jag fått en super priset! Hur du kan ha en del av den här priset är att",
+     "lang": "sv"
+    },
+    {
+     "id": "train-reasoning-00",
+     "prompt": "Om ett tåg kör 80 kilometer i timmen, hur långt kommer det på tre timmar?",
+     "response": "Om ett tåg kör 80 kilometer i timmen, kommer det på tre timmar 640 kilometer.",
+     "lang": "sv"
+    },
+    {
+     "id": "train-reasoning-02",
+     "prompt": "Vad är 15 procent av 200?",
+     "response": "15 procent av 200 är 30.",
+     "lang": "sv"
+    },
+    {
+     "id": "train-reasoning-04",
+     "prompt": "En tröja kostar 400 kronor och är nedsatt med 25 procent. Vad kostar den nu?",
+     "response": "Den tröja kostar 400 kronor och är nedsatt med 25 procent. Detta betyder att den kostar 400 kronor och",
+     "lang": "sv"
+    },
+    {
+     "id": "train-reasoning-06",
+     "prompt": "Om idag är onsdag, vilken dag är det om tio dagar?",
+     "response": "Det är onsdag och det är tio dagar.",
+     "lang": "sv"
+    },
+    {
+     "id": "train-tech-00",
+     "prompt": "Vad är skillnaden mellan en lista och en ordbok i Python?",
+     "response": "Skillnaden mellan en lista och en ordbok i Python är en olika sätt att skapa en lista och en ordbok. Detta kan vara olika sätt,",
+     "lang": "sv"
+    },
+    {
+     "id": "train-tech-02",
+     "prompt": "Hur skapar jag ett starkt lösenord?",
+     "response": "I det här fall kan du använda en kombinering av ord och tal. Detta kan vara en viktig del av att få ett starkt lösenord. För att få ett lå",
+     "lang": "sv"
+    },
+    {
+     "id": "train-tech-04",
+     "prompt": "Vad är maskininlärning?",
+     "response": "Maskininlärning är en metod för att förstå och förbättra sigsättande. Detta kan inkludera olika delar, inkludera:\n\n1. Mask",
+     "lang": "sv"
+    },
+    {
+     "id": "train-tech-06",
+     "prompt": "Vad är ett operativsystem?",
+     "response": "Et operativsystem är en program som utvecklar och tillgångar till en specifika version av en specifika operativsystem. Detta kan vara en specif",
+     "lang": "sv"
+    },
+    {
+     "id": "train-chat-00",
+     "prompt": "Hej! Hur mår du idag?",
+     "response": "Hej! Idag har jag tid att göra mina bestämmande frågor. Hur kan jag hjälpa dig?",
+     "lang": "sv"
+    },
+    {
+     "id": "train-chat-02",
+     "prompt": "Jag känner mig stressad inför ett prov. Har du några råd?",
+     "response": "Ja, jag har några råd för att hjälpa med att hjälpa dig med att hjälpa sig. Här är några råd som jag kan hjäl",
+     "lang": "sv"
+    },
+    {
+     "id": "train-chat-04",
+     "prompt": "Berätta ett roligt skämt.",
+     "response": "I det här skämt är det en rölig och rättig rättande svar på att skriva. Detta är ett svar som kan vara rätt för att",
+     "lang": "sv"
+    },
+    {
+     "id": "train-chat-06",
+     "prompt": "Vilken är din favoritårstid och varför?",
+     "response": "Det var en riktig och rätt fråga! Men jag är inte en favoritårstid och inte har något att vara favorit. Jag är en AI och inte har",
+     "lang": "sv"
+    }
+   ]
+  }
+ },
+ "english_default": {
+  "en": 24
+ }
+}

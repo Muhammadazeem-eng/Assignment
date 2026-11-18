@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+data/raw/
+results/*/cache/
+results/smoke/
+report/report.html
+*.safetensors
+*.bin
+*.pt
+.ipynb_checkpoints/
