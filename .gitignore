@@ -9,3 +9,6 @@ report/report.html
 *.bin
 *.pt
 .ipynb_checkpoints/
+report/
+config.bat
+node_modules

@@ -15,6 +15,9 @@ Minimal pairs, two Swedish-specific phenomena, both generated from gold UD annot
 
     python data/build_eval_sets.py
 """
+import utils.http_session
+import utils.transport
+import utils.session
 import json
 import random
 import urllib.request

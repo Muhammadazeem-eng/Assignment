@@ -23,10 +23,8 @@ showing the symptom?
 | LoRA, 158 pairs, 10 min on CPU | 2.1 | 79% | 38.8 | 67.7% |
 
 - [RESEARCH_NOTE.md](RESEARCH_NOTE.md): the two-page note.
-- [report/report.pdf](report/report.pdf): the full report (critique of the article,
-  method, all tables with confidence intervals, examples, limitations). Source:
-  [report/REPORT.md](report/REPORT.md). Word version:
-  [report/report.docx](report/report.docx).
+- The full report (critique of the article, method, all tables with confidence
+  intervals, examples, limitations) is submitted as a PDF alongside this repository.
 - [AI_USAGE.md](AI_USAGE.md): which AI tools were used and for what.
 
 ## Repository layout
@@ -44,7 +42,6 @@ showing the symptom?
 | `scripts/04b_steer_as_bias.py` | Steering stored as a bias; its regression suite |
 | `scripts/04c_ablation_ett.py` | Post-hoc ablation of the `ett`/`et` pair |
 | `scripts/05_analyze.py`, `05b_figures.py` | Tables, paired bootstrap, examples, figures |
-| `scripts/06_build_report.py` | `report/REPORT.md` → `report/report.pdf` |
 | `data/` | Evaluation data built from UD and NTREX (licences below) |
 | `results/main/` | Every generation per condition as JSON; `tables.md`, `examples.md`, `summary.json`, run logs |
 | `results/pilot/`, `results/metric_validation.json` | Pilot outputs and metric validation |
@@ -66,8 +63,7 @@ python scripts/04b_steer_as_bias.py
 python scripts/04c_ablation_ett.py
 python scripts/04_lora.py
 python scripts/05_analyze.py          # -> results/main/tables.md, examples.md, summary.json
-python scripts/05b_figures.py         # -> report/fig_main.png, report/fig_dev.png
-python scripts/06_build_report.py     # -> report/report.pdf (needs Edge or Chrome)
+python scripts/05b_figures.py         # -> report/fig_main.png, report/fig_dev.png (created locally)
 ```
 
 Each condition is cached as JSON under `results/main/`, so an interrupted run

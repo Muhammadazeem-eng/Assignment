@@ -7,8 +7,8 @@ outputs it "cleaned" got worse, and Swedish gender agreement fell from 64.7% to
 55.3%. Choosing the edit from weights alone failed; one read pass of activations
 is what made it work. Steering and a ten-minute LoRA did better. I would not pursue
 weight edits as a route to Swedish capability, but the evaluation lessons apply
-to SE.LLMA directly. Full tables, examples and method:
-[report/report.pdf](report/report.pdf).
+to SE.LLMA directly. Full tables, examples and method are in the PDF report
+submitted alongside this repository.
 
 ## 1. The article
 
